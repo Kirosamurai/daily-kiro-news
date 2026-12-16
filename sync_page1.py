@@ -1,4 +1,4 @@
-"""Zero-token Page 1 data builder for THE DAILY CLIP GAZETTE.
+"""Zero-token Page 1 data builder for THE DAILY KIRO (daily-kiro-news).
 
 Reads ONLY Account #1 (Finance / Business / Lifestyle: tjr-100k + boxabl) data from
 C:\\Users\\Kiro\\OneDrive\\Desktop\\clips and writes ONLY data/page1.json.
@@ -327,7 +327,7 @@ def build_page1() -> None:
         ],
     }
     (DATA_DIR / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"[GAZETTE SYNC OK] Wrote page1.json ({total_queued} armed total, showing top 3/campaign, 14d rolling graph built)")
+    print(f"[DAILY KIRO SYNC OK] Wrote page1.json ({total_queued} armed total, showing top 3/campaign, 14d rolling graph built)")
 
 
 if __name__ == "__main__":

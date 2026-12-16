@@ -6,7 +6,7 @@
   "edition_date": "2026-12-16",
   "updated_at": "Awaiting agent hookup",
   "headline": "PRESSES READY FOR THE CRICKET DAILY DESK",
-  "subheadline": "Point your Cricket Daily Game agent to Desktop\\daily-clip-gazette\\AGENT_CONTRACT.md to publish live daily editions to data/page2.json.",
+  "subheadline": "Point your Cricket Daily Game agent to Desktop\\daily-kiro-news\\AGENT_CONTRACT.md (or github.com/Kirosamurai/daily-kiro-news) to publish live daily editions to data/page2.json.",
   "kpis": {
     "money_generated_usd": 0,
     "money_label": "Website Traffic Desk",

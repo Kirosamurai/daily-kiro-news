@@ -1,6 +1,6 @@
-# THE DAILY CLIP GAZETTE — Multi-Agent Publishing Contract
+# THE DAILY KIRO (`daily-kiro-news`) — Multi-Agent Publishing Contract
 
-This newspaper webapp lives on the Desktop so **multiple independent agents** can each own their own newspaper page without stepping on each other's channels.
+This newspaper webapp lives on the Desktop (`Desktop\daily-kiro-news`) and on GitHub (`https://github.com/Kirosamurai/daily-kiro-news`) so **multiple independent agents** can each own their own newspaper page without stepping on each other's channels.
 
 ## Page Ownership (STRICT ISOLATION)
 - **`data/page1.json`** — **OWNED BY Account #1 Orchestrator** (Tier-1 Finance / Business / Lifestyle: `clips.dailyharden` YT + `@daily.clipharden` IG → **TJR + BOXABL**). **Other agents: DO NOT EDIT `page1.json`.**
@@ -49,5 +49,5 @@ This newspaper webapp lives on the Desktop so **multiple independent agents** ca
 }
 ```
 
-## Running the Gazette Locally
-Double-click `start_gazette.cmd` (or run `python -m http.server 8765` inside `Desktop\daily-clip-gazette\`) and open `http://localhost:8765`.
+## Running THE DAILY KIRO Locally
+Double-click `start_news.cmd` (or run `python -m http.server 8765` inside `Desktop\daily-kiro-news\`) and open `http://localhost:8765`.
