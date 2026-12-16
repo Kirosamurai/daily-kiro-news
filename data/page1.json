@@ -1,0 +1,316 @@
+{
+  "page_number": 1,
+  "owner": "Orchestrator — Account #1",
+  "section_name": "FINANCE, BUSINESS & LIFESTYLE",
+  "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
+  "edition_date": "Wednesday, December 16, 2026",
+  "edition_number": "VOL. I · NO. 16",
+  "updated_at": "2026-12-16 14:41 IST",
+  "headline": "10 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
+  "subheadline": "Next on the wire: Liquidity Sweeps Explained in 15 Seconds 💰 #TJR · 37 clips pending on Content Rewards (0 approved, 0 rejected).",
+  "kpis": {
+    "money_generated_usd": 0.0,
+    "money_pending_est_usd": 0.86,
+    "money_label": "Approved Payout (37 Pending)",
+    "total_views_28d": 8144,
+    "cr_pending_clips": 37,
+    "cr_approved_clips": 0,
+    "cr_rejected_clips": 0,
+    "tier1_pct": 15.8,
+    "tier1_target_pct": 45.0,
+    "clips_queued": 10,
+    "storage_freed_mb": 145.7
+  },
+  "ticker_items": [
+    "TJR $100K POOL · ACTIVE",
+    "BOXABL $117,244 REMAINING · $1.00 / 1K CPM",
+    "CONTENT REWARDS: 37 PENDING · 0 REJECTED",
+    "US-AWAKE SLOTS LOCKED: 23:30 / 02:30 / 04:30 / 06:30 IST",
+    "$EMPIRE-12S ▲ +340% VELOCITY",
+    "#MOTIVATION ▼ DELISTED (NON-T1 LEAK PLUGGED)",
+    "SELF-HEALING UPLOADER v2: ANTI-SLEEP + AUTO-RETRY ONLINE"
+  ],
+  "stock_exchange": [
+    {
+      "sym": "$EMPIRE",
+      "label": "12s Tokyo Phonk",
+      "delta": "+340%",
+      "up": true
+    },
+    {
+      "sym": "$BOXABL",
+      "label": "Elon $50K House",
+      "delta": "+185%",
+      "up": true
+    },
+    {
+      "sym": "$T1GEO",
+      "label": "US Prime Slots",
+      "delta": "PIVOTING",
+      "up": true
+    },
+    {
+      "sym": "#MOTIV",
+      "label": "Generic Tags",
+      "delta": "DELISTED",
+      "up": false
+    }
+  ],
+  "rolling_daily_views": [
+    {
+      "date": "Dec 03",
+      "iso": "2026-12-03",
+      "views": 0
+    },
+    {
+      "date": "Dec 04",
+      "iso": "2026-12-04",
+      "views": 0
+    },
+    {
+      "date": "Dec 05",
+      "iso": "2026-12-05",
+      "views": 620
+    },
+    {
+      "date": "Dec 06",
+      "iso": "2026-12-06",
+      "views": 2163
+    },
+    {
+      "date": "Dec 07",
+      "iso": "2026-12-07",
+      "views": 1020
+    },
+    {
+      "date": "Dec 08",
+      "iso": "2026-12-08",
+      "views": 1266
+    },
+    {
+      "date": "Dec 09",
+      "iso": "2026-12-09",
+      "views": 1246
+    },
+    {
+      "date": "Dec 10",
+      "iso": "2026-12-10",
+      "views": 589
+    },
+    {
+      "date": "Dec 11",
+      "iso": "2026-12-11",
+      "views": 138
+    },
+    {
+      "date": "Dec 12",
+      "iso": "2026-12-12",
+      "views": 180
+    },
+    {
+      "date": "Dec 13",
+      "iso": "2026-12-13",
+      "views": 140
+    },
+    {
+      "date": "Dec 14",
+      "iso": "2026-12-14",
+      "views": 264
+    },
+    {
+      "date": "Dec 15",
+      "iso": "2026-12-15",
+      "views": 422
+    },
+    {
+      "date": "Dec 16",
+      "iso": "2026-12-16",
+      "views": 96
+    }
+  ],
+  "channels": [
+    {
+      "id": "tjr-100k",
+      "name": "TJR $100,000 Clipping Campaign",
+      "category": "Day Trading · Wall Street · Luxury Lifestyle",
+      "handle": "YT: clips.dailyharden · IG: @daily.clipharden",
+      "cpm": "$100K Pool · 50%+ T1 Req",
+      "campaign_url": "https://contentrewards.com/c/campaigns/a2730f07-3202-4e24-8b92-9d7a34e29383",
+      "queue": [
+        {
+          "slug": "tjr-liquidity-sweep-15-seconds",
+          "title": "Liquidity Sweeps Explained in 15 Seconds 💰 #TJR",
+          "scheduled_iso": "2026-12-17T02:30:00+05:30",
+          "ist_label": "Dec 17 · 02:30 IST",
+          "est_label": "04:00 PM EST",
+          "location": "Chicago IL, USA",
+          "format": "US TRADING"
+        },
+        {
+          "slug": "tjr-fair-value-gap-nasdaq",
+          "title": "How to Spot a Fair Value Gap on NASDAQ Futures 🔥 #TJR",
+          "scheduled_iso": "2026-12-17T06:30:00+05:30",
+          "ist_label": "Dec 17 · 06:30 IST",
+          "est_label": "08:00 PM EST",
+          "location": "New York NY, USA",
+          "format": "MICRO-LOOP"
+        },
+        {
+          "slug": "tjr-inverse-fvg-ny-reversal",
+          "title": "What Is an Inverse Fair Value Gap? (NY Reversal Rule) 💰 #TJR",
+          "scheduled_iso": "2026-12-18T02:30:00+05:30",
+          "ist_label": "Dec 18 · 02:30 IST",
+          "est_label": "04:00 PM EST",
+          "location": "Chicago IL, USA",
+          "format": "US TRADING"
+        }
+      ],
+      "trends": [
+        {
+          "velocity_vph": "3,255.9",
+          "views": "1,043,281",
+          "like_pct": "0.93",
+          "duration_s": 12.0,
+          "outlier_x": "182.07",
+          "title": "One day 💸 @TJRTrades",
+          "date": "20261203",
+          "url": "https://www.youtube.com/shorts/A2oMuvTEYUc"
+        },
+        {
+          "velocity_vph": "1,350.0",
+          "views": "238,174",
+          "like_pct": "1.61",
+          "duration_s": 27.0,
+          "outlier_x": "1.48",
+          "title": "Comenta Bootcamp y te enseño gratis #daytrading",
+          "date": "20261209",
+          "url": "https://www.youtube.com/shorts/kI-ytERk1cQ"
+        },
+        {
+          "velocity_vph": "438.2",
+          "views": "77,319",
+          "like_pct": "1.35",
+          "duration_s": 11.0,
+          "outlier_x": "38.85",
+          "title": "they don't see what I see @TJRTrades #Tjr #wealth #billionaire #motivation #money",
+          "date": "20261209",
+          "url": "https://www.youtube.com/shorts/qCLLmrwZ_FE"
+        }
+      ],
+      "previous_drops": [
+        {
+          "id": "FFdcIemdam8",
+          "title": "TJR's Exact 50% TradingView Gann Box Settings 🔥 #TJR",
+          "duration": "0:24",
+          "date": "16 Dec 2026",
+          "views": 4,
+          "url": "https://youtube.com/shorts/FFdcIemdam8",
+          "status": "LIVE"
+        },
+        {
+          "id": "Ogb4qTnjPys",
+          "title": "Do Not Say You Will Start Tomorrow #TJR",
+          "duration": "0:26",
+          "date": "16 Dec 2026",
+          "views": 0,
+          "url": "https://youtube.com/shorts/Ogb4qTnjPys",
+          "status": "LIVE"
+        },
+        {
+          "id": "TF4-ALOlmAk",
+          "title": "Stop Falling For This 5-Minute Chart Trap #TJR",
+          "duration": "0:20",
+          "date": "15 Dec 2026",
+          "views": 2,
+          "url": "https://youtube.com/shorts/TF4-ALOlmAk",
+          "status": "LIVE"
+        }
+      ]
+    },
+    {
+      "id": "boxabl",
+      "name": "BOXABL Official Clipping",
+      "category": "US Real Estate · Viral Tech · Business",
+      "handle": "YT: clips.dailyharden · IG: @daily.clipharden",
+      "cpm": "$1.00 / 1K · $117K Left · 40%+ T1 Req",
+      "campaign_url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
+      "queue": [
+        {
+          "slug": "boxabl-solve-housing-crisis",
+          "title": "How BOXABL Plans to Fix the US Housing Crisis 💸 @boxabl",
+          "scheduled_iso": "2026-12-16T23:30:00+05:30",
+          "ist_label": "Dec 16 · 23:30 IST",
+          "est_label": "01:00 PM EST",
+          "location": "Las Vegas NV, USA",
+          "format": "MICRO-LOOP"
+        },
+        {
+          "slug": "boxabl-elon-musk-50k-house",
+          "title": "Why Elon Musk Bought a $50,000 Foldable BOXABL House 🔥 @boxabl",
+          "scheduled_iso": "2026-12-17T04:30:00+05:30",
+          "ist_label": "Dec 17 · 04:30 IST",
+          "est_label": "06:00 PM EST",
+          "location": "Austin TX, USA",
+          "format": "VIRAL HOOK"
+        },
+        {
+          "slug": "boxabl-one-house-per-minute",
+          "title": "Can BOXABL Build 1 House Per Minute Like a Tesla Factory? 💸 @boxabl",
+          "scheduled_iso": "2026-12-17T23:30:00+05:30",
+          "ist_label": "Dec 17 · 23:30 IST",
+          "est_label": "01:00 PM EST",
+          "location": "Las Vegas NV, USA",
+          "format": "MICRO-LOOP"
+        }
+      ],
+      "trends": [
+        {
+          "velocity_vph": "7,373.5",
+          "views": "947,001",
+          "like_pct": "0.6",
+          "duration_s": 20.0,
+          "outlier_x": "1255.97",
+          "title": "Santa delivered grandpa a house 😂 @BOXABL",
+          "date": "20261211",
+          "url": "https://www.youtube.com/shorts/-Mlx7AayZTI"
+        },
+        {
+          "velocity_vph": "3,269.3",
+          "views": "1,047,613",
+          "like_pct": "0.43",
+          "duration_s": 15.0,
+          "outlier_x": "152.71",
+          "title": "Genius Space-Saving Folding Wooden Staircase. #interiordesign #shorts #trending",
+          "date": "20261203",
+          "url": "https://www.youtube.com/shorts/aSthU8FkzFI"
+        },
+        {
+          "velocity_vph": "367.4",
+          "views": "38,372",
+          "like_pct": "0.54",
+          "duration_s": 14.0,
+          "outlier_x": "1199.12",
+          "title": "He asked for a bigger dog house... 🏡 @boxabl #shorts",
+          "date": "20261212",
+          "url": "https://www.youtube.com/shorts/KT3r0A30eRk"
+        }
+      ],
+      "previous_drops": [
+        {
+          "id": "Lx7n2eJHnbQ",
+          "title": "How a Foldable BOXABL House Feels So Huge 🔥 @boxabl",
+          "duration": "0:16",
+          "date": "16 Dec 2026",
+          "views": 0,
+          "url": "https://youtube.com/shorts/Lx7n2eJHnbQ",
+          "status": "LIVE"
+        }
+      ]
+    }
+  ],
+  "editorial_notes": {
+    "forecast": "Tier-1 US Front Incoming — 14:30 IST India leak sealed; Elon Musk $50K BOXABL + 12s Tokyo EMPIRE montage primed for US evening peak.",
+    "market_brief": "Desk Dispatch: Overnight automation went 4-for-4 with zero human intervention while the laptop slept. The big strategic pivot today: we killed generic #motivation/#mindset tags and shifted all drops into India-asleep US windows. Next catalyst to watch: our 12.3s beat-synced 'ONE DAY' Tokyo drift montage and Elon Musk's $50K South Texas BOXABL reveal — both engineered directly from today's #1 high-velocity trend pulls.",
+    "algorithm_horoscope": "Mercury is in retrograde for 30-second talking-head lectures, but 12-to-19-second micro-loops with instant visual payoffs are printing 180x–1,250x subscriber outliers. Expect IG Reels to outpace YT Shorts in the first 24 hours while YouTube recalibrates out of the Indian seed cluster."
+  }
+}

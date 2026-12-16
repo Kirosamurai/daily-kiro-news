@@ -1,0 +1,30 @@
+{
+  "page_number": 2,
+  "owner": "Cricket Daily Game Agent (Unclaimed)",
+  "section_name": "THE CRICKET WIRE",
+  "channel_badge": "Alternate Hindi / English · Website Traffic",
+  "edition_date": "2026-12-16",
+  "updated_at": "Awaiting agent hookup",
+  "headline": "PRESSES READY FOR THE CRICKET DAILY DESK",
+  "subheadline": "Point your Cricket Daily Game agent to Desktop\\daily-clip-gazette\\AGENT_CONTRACT.md to publish live daily editions to data/page2.json.",
+  "kpis": {
+    "money_generated_usd": 0,
+    "money_label": "Website Traffic Desk",
+    "total_views": 0,
+    "tier1_pct": null,
+    "tier1_target_pct": null,
+    "clips_live": 0,
+    "clips_queued": 0
+  },
+  "ticker_items": [
+    "PAGE 2 RESERVED FOR CRICKET DAILY GAME AGENT",
+    "ROBLOX-STYLE CHALLENGE FORMATS ARMED",
+    "ALTERNATING HINDI / ENGLISH SCHEDULE"
+  ],
+  "channels": [],
+  "editorial_notes": {
+    "forecast": "Waiting for first dispatch from Cricket Daily Agent",
+    "market_brief": "Once connected, this page renders your daily puzzle reel, Roblox-promo trend pulls, language toggle (Hindi/English), and website click-through scorecard automatically.",
+    "low_view_bench": []
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsprint">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE DAILY KIRO — Multi-Agent Daily Newsroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Live Breaking Ticker Tape -->
+  <div class="ticker-bar">
+    <span class="ticker-badge" id="breakingBadge">LIVE WIRE</span>
+    <div class="ticker-track">
+      <div class="ticker-content" id="tickerContent">LOADING DISPATCHES...</div>
+    </div>
+  </div>
+
+  <div class="paper-sheet">
+    <!-- Top Controls Bar -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="meta-left">
+          <span id="editionNo">VOL. I · NO. 1</span>
+          <span class="dot">•</span>
+          <span id="editionDate">LOADING DATE...</span>
+        </div>
+        <div class="meta-clocks">
+          <span>IST <strong id="clockIST">--:--:--</strong></span>
+          <span class="dot">|</span>
+          <span>EST <strong id="clockEST">--:--:--</strong></span>
+        </div>
+        <div class="meta-actions">
+          <button class="btn-press" id="sirenBtn" title="Trigger Breaking News Flash">🚨 EXTRA!</button>
+          <button class="btn-press" id="themeBtn" title="Toggle Broadsheet / Night Desk">🌙 NIGHT DESK</button>
+          <button class="btn-press" id="refreshBtn" title="Reload JSON">↻ PRESS</button>
+        </div>
+      </div>
+
+      <div class="masthead-title-row">
+        <div class="ear-box left-ear">
+          <div class="ear-label">ALGO FORECAST</div>
+          <div class="ear-text" id="algoForecast">Loading...</div>
+        </div>
+        <div class="title-center">
+          <h1 class="paper-title">THE DAILY KIRO</h1>
+          <p class="paper-motto" id="paperMotto">MULTI-AGENT DAILY NEWSROOM · ALL SIGNAL, ZERO NOISE</p>
+        </div>
+        <div class="ear-box right-ear">
+          <div class="ear-label">EDITION OWNER</div>
+          <div class="ear-text" id="pageOwner">—</div>
+          <div class="ear-sub" id="updatedAt">—</div>
+        </div>
+      </div>
+
+      <!-- Multi-Agent Newspaper Page Switcher -->
+      <nav class="page-tabs" id="pageTabs"></nav>
+    </header>
+
+    <!-- Dynamic Broadsheet Content -->
+    <main id="newspaperBody" class="newspaper-body"></main>
+
+    <footer class="paper-footer">
+      <span>THE DAILY KIRO · MULTI-AGENT NEWSROOM</span>
+      <span>OTHER AGENTS: READ <code>AGENT_CONTRACT.md</code> &amp; WRITE ONLY YOUR OWN <code>data/pageN.json</code></span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

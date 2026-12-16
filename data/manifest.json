@@ -1,0 +1,16 @@
+{
+  "gazette_title": "THE DAILY KIRO",
+  "motto": "MULTI-AGENT DAILY NEWSROOM · ALL SIGNAL, ZERO NOISE",
+  "pages": [
+    {
+      "file": "data/page1.json",
+      "tab": "PAGE 1 · FINANCE & BUSINESS",
+      "owner": "Orchestrator (Account #1)"
+    },
+    {
+      "file": "data/page2.json",
+      "tab": "PAGE 2 · CRICKET DAILY",
+      "owner": "Cricket Daily Agent"
+    }
+  ]
+}
