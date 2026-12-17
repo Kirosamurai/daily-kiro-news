@@ -498,3 +498,635 @@ body {
 .chart-dot:hover { r: 6; fill: var(--accent); }
 
 .editorial-grid.two-col { grid-template-columns: 1.2fr 1fr; }
+
+/* ==========================================================================
+   PAGE 3 · SBL GYMMING & IRON SCIENCE (Strictly uses existing theme tokens)
+   ========================================================================== */
+.sbl-section {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 3px solid var(--rule);
+}
+.sbl-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.sbl-section-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 25px;
+  font-weight: 900;
+  margin: 2px 0 0;
+  line-height: 1.1;
+}
+
+/* Breaking Special Dispatch — Hevy Labs Hackathon */
+.sbl-dispatch {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: var(--paper-alt);
+  border: 2px solid var(--accent);
+  border-left: 6px solid var(--accent);
+  box-shadow: var(--card-shadow);
+}
+.sbl-dispatch-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.sbl-dispatch-headline {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(20px, 2.3vw, 28px);
+  font-weight: 900;
+  margin: 4px 0 8px;
+  line-height: 1.15;
+}
+.sbl-dispatch-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+}
+.sbl-pitch-box {
+  margin: 12px 0;
+  padding: 10px 12px;
+  background: var(--paper);
+  border: 1px dashed var(--rule);
+  font-size: 14.5px;
+}
+.sbl-pitch-box strong {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 4px;
+}
+.sbl-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.sbl-btn-link {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 5px 10px;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+}
+.sbl-btn-link:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Interactive 24-Week Bodyweight Chart */
+.sbl-chart-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sbl-toggle-btn {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+.sbl-toggle-btn.active {
+  background: var(--ink);
+  color: var(--paper);
+}
+.sbl-chart-stage {
+  position: relative;
+  width: 100%;
+}
+.sbl-bw-svg {
+  width: 100%;
+  height: 270px;
+  display: block;
+}
+.sbl-bw-rolling {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.sbl-bw-proj {
+  fill: none;
+  stroke: var(--accent-2);
+  stroke-width: 2;
+  stroke-dasharray: 6 5;
+}
+.sbl-bw-dot {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.8;
+  cursor: pointer;
+  transition: r 0.12s ease;
+}
+.sbl-bw-dot:hover {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+.sbl-bw-dot-low {
+  fill: var(--accent-2);
+  stroke: var(--accent-2);
+}
+.sbl-proj-label {
+  fill: var(--accent-2);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.sbl-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  box-shadow: var(--card-shadow);
+  padding: 7px 10px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  line-height: 1.45;
+  z-index: 20;
+  max-width: 260px;
+  display: none;
+}
+.sbl-tooltip strong {
+  color: var(--accent);
+}
+
+/* Sync & Diff Ledger */
+.sbl-sync-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.sbl-sync-card {
+  background: var(--paper-alt);
+  border: 1px solid var(--rule);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.sbl-sync-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.sbl-sync-title {
+  font-weight: 700;
+  font-size: 15px;
+}
+.sbl-sync-title a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--rule);
+}
+.sbl-sync-title a:hover {
+  color: var(--accent);
+}
+.sbl-sync-meta {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+.sbl-badge {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border: 1px solid var(--rule);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sbl-badge.good { border-color: var(--accent-2); color: var(--accent-2); }
+.sbl-badge.warn { border-color: var(--gold); color: var(--gold); }
+.sbl-badge.alert { border-color: var(--accent); color: var(--accent); }
+.sbl-badge.muted { border-color: var(--rule-light); color: var(--ink-muted); }
+
+/* Iron Desk 3-Column Layout */
+.sbl-iron-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 20px;
+}
+.sbl-day-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+.sbl-day-btn {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+.sbl-day-btn.rest {
+  border-style: dashed;
+  color: var(--ink-muted);
+}
+.sbl-day-btn.active {
+  background: var(--ink);
+  color: var(--paper);
+  border-style: solid;
+}
+.sbl-day-banner {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed var(--rule-light);
+}
+.sbl-ex-card {
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-light);
+  border-left: 3px solid var(--rule);
+}
+.sbl-ex-card.incomplete {
+  border-left-color: var(--accent);
+}
+.sbl-ex-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14.5px;
+}
+.sbl-ex-specs {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.sbl-ex-notes {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin: 3px 0 0;
+}
+.sbl-ex-logged {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  color: var(--accent-2);
+  margin-top: 4px;
+}
+.sbl-ex-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+.sbl-ex-links a {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+.sbl-ex-links a:hover {
+  color: var(--accent);
+}
+
+/* Nutrition & Supplements Column */
+.sbl-nutr-block {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dotted var(--rule-light);
+}
+.sbl-nutr-block:last-child { border-bottom: none; }
+.sbl-nutr-slot {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.sbl-nutr-text {
+  font-size: 13.5px;
+  margin: 2px 0;
+}
+.sbl-nutr-swap {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  color: var(--gold);
+}
+.sbl-rule-list {
+  margin: 6px 0 0;
+  padding-left: 16px;
+  font-size: 13px;
+}
+.sbl-rule-list li { margin-bottom: 4px; }
+.sbl-tape-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+.sbl-tape-cell {
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-light);
+  padding: 5px 7px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  text-align: center;
+}
+.sbl-tape-cell strong { display: block; font-size: 12.5px; color: var(--ink); }
+
+/* Hevy 12W Summary, Dropzone, and Fractional Volume Bars */
+.sbl-mini-kpis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.sbl-mini-kpi {
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-light);
+  padding: 7px 9px;
+}
+.sbl-mini-kpi .lbl {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9.5px;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+.sbl-mini-kpi .val {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+.sbl-mini-kpi .sub {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+}
+
+.sbl-dropzone {
+  display: block;
+  width: 100%;
+  border: 1.5px dashed var(--rule);
+  background: var(--paper-alt);
+  padding: 10px 12px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 12px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  color: var(--ink);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.sbl-dropzone:hover, .sbl-dropzone.dragover {
+  border-color: var(--accent);
+  background: var(--paper);
+}
+.sbl-dropzone input[type="file"] {
+  display: none;
+}
+.sbl-drop-sub {
+  display: block;
+  font-size: 10px;
+  color: var(--ink-muted);
+  margin-top: 3px;
+}
+.sbl-api-bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.sbl-api-input {
+  flex: 1;
+  min-width: 0;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule-light);
+  padding: 4px 8px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+}
+
+.sbl-vol-row {
+  margin-bottom: 8px;
+}
+.sbl-vol-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  margin-bottom: 3px;
+}
+.sbl-vol-track {
+  height: 8px;
+  background: var(--rule-light);
+  position: relative;
+}
+.sbl-vol-fill {
+  height: 100%;
+  background: var(--accent-2);
+}
+.sbl-vol-fill.low { background: var(--gold); }
+.sbl-vol-fill.under { background: var(--accent); }
+.sbl-vol-target-mark {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--ink);
+}
+
+/* Scrollable Broadsheet Data Tables (High Contrast in Newsprint & Noir) */
+.sbl-two-col {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 20px;
+}
+.sbl-table-scroll {
+  max-height: 410px;
+  overflow: auto;
+  border: 1px solid var(--rule);
+  background: var(--paper-alt);
+}
+.sbl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.sbl-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: left;
+  padding: 8px 9px;
+  border-bottom: 2px solid var(--rule);
+  white-space: nowrap;
+}
+.sbl-table td {
+  padding: 7px 9px;
+  border-bottom: 1px solid var(--rule-light);
+  vertical-align: top;
+  color: var(--ink);
+}
+.sbl-table tbody tr:hover {
+  background: var(--paper);
+}
+.sbl-table a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  font-weight: 600;
+}
+.sbl-table a:hover {
+  color: var(--accent);
+}
+.sbl-mono {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+.sbl-pos, .sbl-table td.sbl-pos { color: var(--accent-2); font-weight: 700; }
+.sbl-neg, .sbl-table td.sbl-neg { color: var(--accent); font-weight: 700; }
+.sbl-muted, .sbl-table td.sbl-muted { color: var(--ink-muted); }
+
+/* Recommendations Grid */
+.sbl-rec-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.sbl-rec-card {
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-light);
+  border-left: 4px solid var(--rule);
+  padding: 11px 13px;
+  margin-bottom: 10px;
+}
+.sbl-rec-card.good { border-left-color: var(--accent-2); }
+.sbl-rec-card.warn { border-left-color: var(--gold); }
+.sbl-rec-card.alert { border-left-color: var(--accent); }
+.sbl-rec-card h4 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 16.5px;
+  margin: 4px 0 5px;
+  line-height: 1.2;
+}
+.sbl-rec-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+/* SBL Literature Desk */
+.sbl-lit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.sbl-lit-card {
+  background: var(--paper-alt);
+  border: 1px solid var(--rule);
+  padding: 15px 17px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sbl-lit-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+  font-weight: 900;
+  margin: 2px 0;
+  line-height: 1.2;
+}
+.sbl-lit-title a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--rule);
+}
+.sbl-lit-title a:hover {
+  color: var(--accent);
+}
+.sbl-lit-cite {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+.sbl-lit-part {
+  font-size: 13.5px;
+  line-height: 1.45;
+  padding-top: 6px;
+  border-top: 1px dotted var(--rule-light);
+}
+.sbl-lit-part strong {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 2px;
+}
+.sbl-lit-applied {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  padding: 8px 10px;
+  font-size: 13.5px;
+  margin-top: auto;
+}
+.sbl-lit-applied strong {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-2);
+  display: block;
+  margin-bottom: 2px;
+}
+
+@media (max-width: 1040px) {
+  .sbl-iron-grid, .sbl-two-col, .sbl-rec-grid, .sbl-lit-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -11,6 +11,11 @@
       "file": "data/page2.json",
       "tab": "PAGE 2 · CRICKET DAILY",
       "owner": "Cricket Daily Agent"
+    },
+    {
+      "file": "data/page3.json",
+      "tab": "PAGE 3 · SBL GYMMING",
+      "owner": "SBL Gymming Editor"
     }
   ]
 }

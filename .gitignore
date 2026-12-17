@@ -1,5 +1,6 @@
 data/yt_live_stats.json
 data/cr_live_stats.json
+data/_sbl_cache/
 __pycache__/
 *.pyc
 .DS_Store

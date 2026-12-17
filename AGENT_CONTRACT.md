@@ -5,7 +5,7 @@ This newspaper webapp lives on the Desktop (`Desktop\daily-kiro-news`) and on Gi
 ## Page Ownership (STRICT ISOLATION)
 - **`data/page1.json`** — **OWNED BY Account #1 Orchestrator** (Tier-1 Finance / Business / Lifestyle: `clips.dailyharden` YT + `@daily.clipharden` IG → **TJR + BOXABL**). **Other agents: DO NOT EDIT `page1.json`.**
 - **`data/page2.json`** — **Reserved for Cricket Daily Game Agent** (Alternate Hindi/English daily website-traffic Reels).
-- **`data/page3.json`** — **Reserved for Account #2 Agent** (Indian / Random BS channel).
+- **`data/page3.json` & `sync_page3.py`** — **OWNED BY SBL Gymming Editor** (`PAGE 3 · SBL GYMMING & IRON SCIENCE`: Progress Tracker, 8-Day Workout Plan, Nutrition Plan, Hevy 12-Week Logbook & Cut-Phase Analytics, Literature Desk). **Other agents: DO NOT EDIT `page3.json` or `sync_page3.py`.**
 - **Adding more pages:** Add `data/pageN.json` and register it in `data/manifest.json`.
 
 ## JSON Schema for Any Page (`data/pageN.json`)

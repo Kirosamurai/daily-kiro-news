@@ -1,0 +1,2816 @@
+{
+  "page_number": 3,
+  "layout": "sbl_gymming",
+  "owner": "SBL Gymming Editor",
+  "section_name": "SBL GYMMING & IRON SCIENCE",
+  "channel_badge": "W7/W24 CUT · HEVY 12W LIVE · 4 DRIVE SOURCES",
+  "edition_date": "Thursday, December 17, 2026",
+  "edition_number": "PAGE 3 · WEEK 7 OF 24",
+  "updated_at": "2026-12-17 20:08 IST",
+  "headline": "7-DAY AVG HITS 73.41 KG (-0.95 KG VS W1) AS CUT-PHASE LIFTS SURGE UP TO +39%",
+  "subheadline": "Cycle low 72.30 kg (Dec 10) · -0.15 kg/wk cut rate · 46 Hevy sessions (280,622 kg tonnage) over the last 12 weeks · Quads & Calves flagged under-dosed by Pelland et al. (2026) fractional accounting.",
+  "ticker_items": [
+    "7D ROLLING WEIGHT: 73.41 KG (-0.95 KG VS W1)",
+    "CYCLE LOW: 72.30 KG (Dec 10) · RATE -0.15 KG/WK",
+    "7D MACROS: 1789 KCAL · 146G P (1.99 G/KG)",
+    "7D STEPS: 13,930 / 14,000 TARGET",
+    "HEVY 12W: 46 SESSIONS · 736 SETS · 280,622 KG TONNAGE",
+    "BREAKING: HEVY LABS €11,000 HACKATHON OPEN DEC 16 – JAN 16",
+    "ALERT: QUADS & CALVES UNDER-DOSED — SEE FRACTIONAL VOLUME AUDIT"
+  ],
+  "editorial_notes": {
+    "forecast": "W7 Cut Steady (-0.15 kg/wk) · Watch Cardio Fatigue & Lock 150g+ Protein Floor."
+  },
+  "kpis": {
+    "rolling_7d_kg": 73.41,
+    "latest_scale_kg": 73.2,
+    "latest_scale_date": "Dec 17",
+    "w1_avg_kg": 74.36,
+    "delta_vs_w1_kg": -0.95,
+    "cycle_low_kg": 72.3,
+    "cycle_low_date": "Dec 10",
+    "cycle_high_kg": 75.4,
+    "weekly_rate_kg": -0.15,
+    "elapsed_weeks": 6.4,
+    "avg_kcal_7d": 1789,
+    "avg_protein_7d": 146,
+    "avg_carbs_7d": 151,
+    "avg_fat_7d": 58,
+    "protein_g_per_kg": 1.99,
+    "avg_steps_7d": 13930,
+    "step_target": 14000,
+    "steps_delta": -70,
+    "steps_20k_days": 12,
+    "cardio_60m_days": 8
+  },
+  "hackathon": {
+    "kicker": "BREAKING SPECIAL DISPATCH · DEVELOPER BOUNTY",
+    "headline": "HEVY LABS €11,000 HACKATHON OPENS — 'BUILD THE THING YOU WISH HEVY HAD'",
+    "prize_pool": "€11,000 (up to €5,000/project across 8 categories)",
+    "window": "Dec 16, 2026 – Jan 16, 2027 (23:59 PST)",
+    "winners_date": "Jan 20, 2027",
+    "summary": "Hevy just opened Hevy Labs with €11,000 in prizes across 8 categories (main categories + Community Choice + Staff Favorite). Existing projects are eligible, shared judge-testable apps authenticate via Hevy OAuth (read-workout scope), and personal prototypes can use the Hevy Pro API (api.hevyapp.com/v1/workouts with api-key header).",
+    "pitch_angle": "SBL × HEVY IRON SCIENCE ENGINE: Turn our live Page 3 analytics engine into a public Hevy OAuth web app — 'Cut-Phase Progressive Overload & Pelland Fractional Volume Auditor'. Lifters log in with Hevy OAuth, pick their cut/bulk start date (eliminating pre-phase gym/stack unit noise), and instantly get: (1) Pelland et al. (2026) fractional weekly set volume (1.0 direct + 0.5 indirect) vs evidence-based bands, (2) phase-filtered e1RM progression + automatic 4-rep isolation overshoot detector, and (3) a 15-second shareable broadsheet progress card.",
+    "links": [
+      {
+        "label": "Hevy Labs Portal",
+        "url": "https://www.hevyapp.com/labs/"
+      },
+      {
+        "label": "Official Rules",
+        "url": "https://www.hevyapp.com/labs/rules/"
+      },
+      {
+        "label": "Promotion Guide",
+        "url": "https://www.hevyapp.com/labs/promotion-guide/"
+      },
+      {
+        "label": "Hevy Discord",
+        "url": "https://discord.gg/AresedXFSe"
+      }
+    ]
+  },
+  "progress": {
+    "week1_monday": "2026-11-02",
+    "max_weeks": 24,
+    "current_week": 7,
+    "logged_days_count": 46,
+    "weighed_days_count": 43,
+    "days": [
+      {
+        "day_index": 1,
+        "week": 1,
+        "dow": "MON",
+        "date": "2026-11-02",
+        "date_short": "Nov 02",
+        "weight_kg": 74.2,
+        "rolling_7d_kg": 74.2,
+        "kcal": 2842,
+        "protein_g": 201,
+        "carbs_g": 343,
+        "fat_g": 62,
+        "macros_raw": "2841.7 - 201, 343, 62",
+        "steps": 15635,
+        "cardio": "33min incline 110-120BPM",
+        "notes": "a lotta food, kinda hard to eat ngl. gym good, thought i'd die but it wasnt that bad"
+      },
+      {
+        "day_index": 2,
+        "week": 1,
+        "dow": "TUE",
+        "date": "2026-11-03",
+        "date_short": "Nov 03",
+        "weight_kg": 74.15,
+        "rolling_7d_kg": 74.18,
+        "kcal": 2547,
+        "protein_g": 196,
+        "carbs_g": 271,
+        "fat_g": 63,
+        "macros_raw": "2546.6 - 196, 271, 63",
+        "steps": 14556,
+        "cardio": "nay",
+        "notes": "one diet coke"
+      },
+      {
+        "day_index": 3,
+        "week": 1,
+        "dow": "WED",
+        "date": "2026-11-04",
+        "date_short": "Nov 04",
+        "weight_kg": 74.45,
+        "rolling_7d_kg": 74.27,
+        "kcal": 2774,
+        "protein_g": 196,
+        "carbs_g": 352,
+        "fat_g": 53,
+        "macros_raw": "2773.9 - 196, 352, 53",
+        "steps": 13633,
+        "cardio": "30min incline 110-120BPM",
+        "notes": "sleep kinda off"
+      },
+      {
+        "day_index": 4,
+        "week": 1,
+        "dow": "THU",
+        "date": "2026-11-05",
+        "date_short": "Nov 05",
+        "weight_kg": 74.95,
+        "rolling_7d_kg": 74.44,
+        "kcal": 2683,
+        "protein_g": 186,
+        "carbs_g": 266,
+        "fat_g": 68,
+        "macros_raw": "2682.9 - 186, 266, 68",
+        "steps": 13471,
+        "cardio": "nay",
+        "notes": "60ml vodka"
+      },
+      {
+        "day_index": 5,
+        "week": 1,
+        "dow": "FRI",
+        "date": "2026-11-06",
+        "date_short": "Nov 06",
+        "weight_kg": 74.15,
+        "rolling_7d_kg": 74.38,
+        "kcal": 2694,
+        "protein_g": 181,
+        "carbs_g": 365,
+        "fat_g": 42,
+        "macros_raw": "2694 - 181, 365, 42",
+        "steps": 17000,
+        "cardio": "45min incline",
+        "notes": "one scoop icecweam :)"
+      },
+      {
+        "day_index": 6,
+        "week": 1,
+        "dow": "SAT",
+        "date": "2026-11-07",
+        "date_short": "Nov 07",
+        "weight_kg": 74.8,
+        "rolling_7d_kg": 74.45,
+        "kcal": 2819,
+        "protein_g": 180,
+        "carbs_g": 377,
+        "fat_g": 54,
+        "macros_raw": "2819 - 180, 377, 54",
+        "steps": 15056,
+        "cardio": "53min incline",
+        "notes": "one slice dominos (tracked from website numbers)"
+      },
+      {
+        "day_index": 7,
+        "week": 1,
+        "dow": "SUN",
+        "date": "2026-11-08",
+        "date_short": "Nov 08",
+        "weight_kg": 73.85,
+        "rolling_7d_kg": 74.36,
+        "kcal": 3183,
+        "protein_g": 100,
+        "carbs_g": 461,
+        "fat_g": 91,
+        "macros_raw": "3183 - 100, 461, 91",
+        "steps": 12722,
+        "cardio": "20min inlcine",
+        "notes": "gpt told me this much idk"
+      },
+      {
+        "day_index": 8,
+        "week": 2,
+        "dow": "MON",
+        "date": "2026-11-09",
+        "date_short": "Nov 09",
+        "weight_kg": 75.4,
+        "rolling_7d_kg": 74.54,
+        "kcal": 2331,
+        "protein_g": 184,
+        "carbs_g": 254,
+        "fat_g": 265,
+        "macros_raw": "2331 - 184, 254, 265",
+        "steps": 7486,
+        "cardio": "nay",
+        "notes": "recovery day"
+      },
+      {
+        "day_index": 9,
+        "week": 2,
+        "dow": "TUE",
+        "date": "2026-11-10",
+        "date_short": "Nov 10",
+        "weight_kg": 75.2,
+        "rolling_7d_kg": 74.69,
+        "kcal": 2786,
+        "protein_g": 185,
+        "carbs_g": 344,
+        "fat_g": 62,
+        "macros_raw": "2786 - 185, 344, 62",
+        "steps": 22540,
+        "cardio": "25min incline",
+        "notes": "#Wwalks"
+      },
+      {
+        "day_index": 10,
+        "week": 2,
+        "dow": "WED",
+        "date": "2026-11-11",
+        "date_short": "Nov 11",
+        "weight_kg": 74.9,
+        "rolling_7d_kg": 74.75,
+        "kcal": 2428,
+        "protein_g": 186,
+        "carbs_g": 249,
+        "fat_g": 63,
+        "macros_raw": "2428 - 186, 249, 63",
+        "steps": 13540,
+        "cardio": "nay",
+        "notes": ""
+      },
+      {
+        "day_index": 11,
+        "week": 2,
+        "dow": "THU",
+        "date": "2026-11-12",
+        "date_short": "Nov 12",
+        "weight_kg": 75.2,
+        "rolling_7d_kg": 74.79,
+        "kcal": 2811,
+        "protein_g": 198,
+        "carbs_g": 330,
+        "fat_g": 63,
+        "macros_raw": "2811 - 198, 330, 63",
+        "steps": 14190,
+        "cardio": "25min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 12,
+        "week": 2,
+        "dow": "FRI",
+        "date": "2026-11-13",
+        "date_short": "Nov 13",
+        "weight_kg": 75.2,
+        "rolling_7d_kg": 74.94,
+        "kcal": 2527,
+        "protein_g": 164,
+        "carbs_g": 301,
+        "fat_g": 65,
+        "macros_raw": "2527 - 164, 301, 65",
+        "steps": 20112,
+        "cardio": "nay",
+        "notes": ""
+      },
+      {
+        "day_index": 13,
+        "week": 2,
+        "dow": "SAT",
+        "date": "2026-11-14",
+        "date_short": "Nov 14",
+        "weight_kg": 75.4,
+        "rolling_7d_kg": 75.02,
+        "kcal": 2405,
+        "protein_g": 160,
+        "carbs_g": 286,
+        "fat_g": 59,
+        "macros_raw": "2405 - 160, 286, 59",
+        "steps": 16913,
+        "cardio": "45min incline",
+        "notes": "Brutal Cardio after a quad day"
+      },
+      {
+        "day_index": 14,
+        "week": 2,
+        "dow": "SUN",
+        "date": "2026-11-15",
+        "date_short": "Nov 15",
+        "weight_kg": 74.6,
+        "rolling_7d_kg": 75.13,
+        "kcal": 4055,
+        "protein_g": 233,
+        "carbs_g": 309,
+        "fat_g": 128,
+        "macros_raw": "4055 - 233, 309, 128",
+        "steps": 17604,
+        "cardio": "45min incline",
+        "notes": "#SorryCoach"
+      },
+      {
+        "day_index": 15,
+        "week": 3,
+        "dow": "MON",
+        "date": "2026-11-16",
+        "date_short": "Nov 16",
+        "weight_kg": 75.3,
+        "rolling_7d_kg": 75.11,
+        "kcal": 2384,
+        "protein_g": 182,
+        "carbs_g": 254,
+        "fat_g": 58,
+        "macros_raw": "2384 - 182, 254, 58",
+        "steps": 19739,
+        "cardio": "45min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 16,
+        "week": 3,
+        "dow": "TUE",
+        "date": "2026-11-17",
+        "date_short": "Nov 17",
+        "weight_kg": 75.2,
+        "rolling_7d_kg": 75.11,
+        "kcal": 2106,
+        "protein_g": 180,
+        "carbs_g": 193,
+        "fat_g": 57,
+        "macros_raw": "2106 - 180, 193, 57",
+        "steps": 14128,
+        "cardio": "nay",
+        "notes": ""
+      },
+      {
+        "day_index": 17,
+        "week": 3,
+        "dow": "WED",
+        "date": "2026-11-18",
+        "date_short": "Nov 18",
+        "weight_kg": 75.05,
+        "rolling_7d_kg": 75.14,
+        "kcal": 2390,
+        "protein_g": 183,
+        "carbs_g": 259,
+        "fat_g": 58,
+        "macros_raw": "2390 - 183, 259, 58",
+        "steps": 21347,
+        "cardio": "45min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 18,
+        "week": 3,
+        "dow": "THU",
+        "date": "2026-11-19",
+        "date_short": "Nov 19",
+        "weight_kg": 74.8,
+        "rolling_7d_kg": 75.08,
+        "kcal": 2866,
+        "protein_g": 175,
+        "carbs_g": 260,
+        "fat_g": 134,
+        "macros_raw": "2,866 - 175, 260, 134",
+        "steps": 17762,
+        "cardio": "5k fasted run",
+        "notes": "gf made banana bread..."
+      },
+      {
+        "day_index": 19,
+        "week": 3,
+        "dow": "FRI",
+        "date": "2026-11-20",
+        "date_short": "Nov 20",
+        "weight_kg": 74.5,
+        "rolling_7d_kg": 74.98,
+        "kcal": 2374,
+        "protein_g": 185,
+        "carbs_g": 252,
+        "fat_g": 58,
+        "macros_raw": "2,374 - 185, 252, 58",
+        "steps": 21241,
+        "cardio": "45min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 20,
+        "week": 3,
+        "dow": "SAT",
+        "date": "2026-11-21",
+        "date_short": "Nov 21",
+        "weight_kg": 74.8,
+        "rolling_7d_kg": 74.89,
+        "kcal": 2118,
+        "protein_g": 182,
+        "carbs_g": 193,
+        "fat_g": 58,
+        "macros_raw": "2118 - 182, 193, 58",
+        "steps": 11742,
+        "cardio": "nay",
+        "notes": ""
+      },
+      {
+        "day_index": 21,
+        "week": 3,
+        "dow": "SUN",
+        "date": "2026-11-22",
+        "date_short": "Nov 22",
+        "weight_kg": 74.9,
+        "rolling_7d_kg": 74.94,
+        "kcal": 2160,
+        "protein_g": 180,
+        "carbs_g": 212,
+        "fat_g": 56,
+        "macros_raw": "2160 - 180, 212, 56",
+        "steps": 19963,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 22,
+        "week": 4,
+        "dow": "MON",
+        "date": "2026-11-23",
+        "date_short": "Nov 23",
+        "weight_kg": 74.5,
+        "rolling_7d_kg": 74.82,
+        "kcal": 2100,
+        "protein_g": 178,
+        "carbs_g": 197,
+        "fat_g": 56,
+        "macros_raw": "2100 - 178, 197, 56",
+        "steps": 22949,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 23,
+        "week": 4,
+        "dow": "TUE",
+        "date": "2026-11-24",
+        "date_short": "Nov 24",
+        "weight_kg": 74.6,
+        "rolling_7d_kg": 74.74,
+        "kcal": 2431,
+        "protein_g": 195,
+        "carbs_g": 247,
+        "fat_g": 61,
+        "macros_raw": "2431 - 195, 247, 61",
+        "steps": 25080,
+        "cardio": "45min incline",
+        "notes": "had to take a office call also, forgot soya chunks got carbs"
+      },
+      {
+        "day_index": 24,
+        "week": 4,
+        "dow": "WED",
+        "date": "2026-11-25",
+        "date_short": "Nov 25",
+        "weight_kg": 74.6,
+        "rolling_7d_kg": 74.67,
+        "kcal": 1824,
+        "protein_g": 178,
+        "carbs_g": 150,
+        "fat_g": 47,
+        "macros_raw": "1824 - 178, 150, 47",
+        "steps": 15011,
+        "cardio": "nay",
+        "notes": "rest"
+      },
+      {
+        "day_index": 25,
+        "week": 4,
+        "dow": "THU",
+        "date": "2026-11-26",
+        "date_short": "Nov 26",
+        "weight_kg": 74.3,
+        "rolling_7d_kg": 74.6,
+        "kcal": 2155,
+        "protein_g": 178,
+        "carbs_g": 215,
+        "fat_g": 56,
+        "macros_raw": "2155 - 178, 215, 56",
+        "steps": 21342,
+        "cardio": "60min incline",
+        "notes": "would rather go on a run than treadmill ts boring ah"
+      },
+      {
+        "day_index": 26,
+        "week": 4,
+        "dow": "FRI",
+        "date": "2026-11-27",
+        "date_short": "Nov 27",
+        "weight_kg": 73.8,
+        "rolling_7d_kg": 74.5,
+        "kcal": 1936,
+        "protein_g": 175,
+        "carbs_g": 174,
+        "fat_g": 51,
+        "macros_raw": "1936 - 175, 174, 51",
+        "steps": 15590,
+        "cardio": "5k run",
+        "notes": ""
+      },
+      {
+        "day_index": 27,
+        "week": 4,
+        "dow": "SAT",
+        "date": "2026-11-28",
+        "date_short": "Nov 28",
+        "weight_kg": 74.3,
+        "rolling_7d_kg": 74.43,
+        "kcal": 2158,
+        "protein_g": 136,
+        "carbs_g": 257,
+        "fat_g": 60,
+        "macros_raw": "2158 - 136, 257, 60",
+        "steps": 17921,
+        "cardio": "60min incline",
+        "notes": "dyin on the breadmill twin"
+      },
+      {
+        "day_index": 28,
+        "week": 4,
+        "dow": "SUN",
+        "date": "2026-11-29",
+        "date_short": "Nov 29",
+        "weight_kg": null,
+        "rolling_7d_kg": 74.35,
+        "kcal": 1745,
+        "protein_g": 154,
+        "carbs_g": 161,
+        "fat_g": 45,
+        "macros_raw": "1745 - 154, 161, 45",
+        "steps": 16231,
+        "cardio": "rest",
+        "notes": "forgot to weigh in oops"
+      },
+      {
+        "day_index": 29,
+        "week": 5,
+        "dow": "MON",
+        "date": "2026-11-30",
+        "date_short": "Nov 30",
+        "weight_kg": 74.9,
+        "rolling_7d_kg": 74.42,
+        "kcal": 2188,
+        "protein_g": 184,
+        "carbs_g": 211,
+        "fat_g": 53,
+        "macros_raw": "2188 - 184, 211, 53",
+        "steps": 22469,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 30,
+        "week": 5,
+        "dow": "TUE",
+        "date": "2026-12-01",
+        "date_short": "Dec 01",
+        "weight_kg": 74.4,
+        "rolling_7d_kg": 74.38,
+        "kcal": 2091,
+        "protein_g": 174,
+        "carbs_g": 201,
+        "fat_g": 57,
+        "macros_raw": "2091 - 174, 201, 57",
+        "steps": 18169,
+        "cardio": "30min incline",
+        "notes": "had to run"
+      },
+      {
+        "day_index": 31,
+        "week": 5,
+        "dow": "WED",
+        "date": "2026-12-02",
+        "date_short": "Dec 02",
+        "weight_kg": 73.85,
+        "rolling_7d_kg": 74.26,
+        "kcal": 2054,
+        "protein_g": 172,
+        "carbs_g": 211,
+        "fat_g": 58,
+        "macros_raw": "2054 - 172, 211, 58",
+        "steps": 21630,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 32,
+        "week": 5,
+        "dow": "THU",
+        "date": "2026-12-03",
+        "date_short": "Dec 03",
+        "weight_kg": 74.2,
+        "rolling_7d_kg": 74.24,
+        "kcal": 1737,
+        "protein_g": 110,
+        "carbs_g": 203,
+        "fat_g": 48,
+        "macros_raw": "1737 - 110, 203, 48",
+        "steps": 15824,
+        "cardio": "nay",
+        "notes": "offtrack day"
+      },
+      {
+        "day_index": 33,
+        "week": 5,
+        "dow": "FRI",
+        "date": "2026-12-04",
+        "date_short": "Dec 04",
+        "weight_kg": 73.45,
+        "rolling_7d_kg": 74.18,
+        "kcal": 2029,
+        "protein_g": 177,
+        "carbs_g": 202,
+        "fat_g": 57,
+        "macros_raw": "2029 - 177, 202, 57",
+        "steps": 23778,
+        "cardio": "30min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 34,
+        "week": 5,
+        "dow": "SAT",
+        "date": "2026-12-05",
+        "date_short": "Dec 05",
+        "weight_kg": 73.6,
+        "rolling_7d_kg": 74.07,
+        "kcal": 2039,
+        "protein_g": 190,
+        "carbs_g": 177,
+        "fat_g": 63,
+        "macros_raw": "2039 - 190, 177, 63",
+        "steps": 8055,
+        "cardio": "nay",
+        "notes": "cat surgery, had to stay home and take care"
+      },
+      {
+        "day_index": 35,
+        "week": 5,
+        "dow": "SUN",
+        "date": "2026-12-06",
+        "date_short": "Dec 06",
+        "weight_kg": 72.95,
+        "rolling_7d_kg": 73.91,
+        "kcal": 1921,
+        "protein_g": 164,
+        "carbs_g": 169,
+        "fat_g": 56,
+        "macros_raw": "1921 - 164, 169, 56",
+        "steps": 19453,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 36,
+        "week": 6,
+        "dow": "MON",
+        "date": "2026-12-07",
+        "date_short": "Dec 07",
+        "weight_kg": 73.1,
+        "rolling_7d_kg": 73.65,
+        "kcal": 1907,
+        "protein_g": 172,
+        "carbs_g": 156,
+        "fat_g": 55,
+        "macros_raw": "1907 - 172, 156, 55",
+        "steps": 15172,
+        "cardio": "nay",
+        "notes": ""
+      },
+      {
+        "day_index": 37,
+        "week": 6,
+        "dow": "TUE",
+        "date": "2026-12-08",
+        "date_short": "Dec 08",
+        "weight_kg": 73.2,
+        "rolling_7d_kg": 73.48,
+        "kcal": 2028,
+        "protein_g": 164,
+        "carbs_g": 161,
+        "fat_g": 72,
+        "macros_raw": "2028 - 164, 161, 72",
+        "steps": 23357,
+        "cardio": "55min incline",
+        "notes": "light went out in gy"
+      },
+      {
+        "day_index": 38,
+        "week": 6,
+        "dow": "WED",
+        "date": "2026-12-09",
+        "date_short": "Dec 09",
+        "weight_kg": 72.5,
+        "rolling_7d_kg": 73.29,
+        "kcal": 1780,
+        "protein_g": 132,
+        "carbs_g": 149,
+        "fat_g": 59,
+        "macros_raw": "1780 - 132, 149, 59",
+        "steps": 20428,
+        "cardio": "30min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 39,
+        "week": 6,
+        "dow": "THU",
+        "date": "2026-12-10",
+        "date_short": "Dec 10",
+        "weight_kg": 72.3,
+        "rolling_7d_kg": 73.01,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 15133,
+        "cardio": "60min inlcine",
+        "notes": "drank"
+      },
+      {
+        "day_index": 40,
+        "week": 6,
+        "dow": "FRI",
+        "date": "2026-12-11",
+        "date_short": "Dec 11",
+        "weight_kg": 73.3,
+        "rolling_7d_kg": 72.99,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 10477,
+        "cardio": "no",
+        "notes": "RL"
+      },
+      {
+        "day_index": 41,
+        "week": 6,
+        "dow": "SAT",
+        "date": "2026-12-12",
+        "date_short": "Dec 12",
+        "weight_kg": null,
+        "rolling_7d_kg": 72.89,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 17955,
+        "cardio": "no",
+        "notes": "RL"
+      },
+      {
+        "day_index": 42,
+        "week": 6,
+        "dow": "SUN",
+        "date": "2026-12-13",
+        "date_short": "Dec 13",
+        "weight_kg": null,
+        "rolling_7d_kg": 72.88,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 14641,
+        "cardio": "no",
+        "notes": "RL"
+      },
+      {
+        "day_index": 43,
+        "week": 7,
+        "dow": "MON",
+        "date": "2026-12-14",
+        "date_short": "Dec 14",
+        "weight_kg": 74.34,
+        "rolling_7d_kg": 73.13,
+        "kcal": 1445,
+        "protein_g": 124,
+        "carbs_g": 134,
+        "fat_g": 39,
+        "macros_raw": "1445 - 124,134, 39",
+        "steps": 16758,
+        "cardio": "30min stairmaster",
+        "notes": "mostly water weight i hope"
+      },
+      {
+        "day_index": 44,
+        "week": 7,
+        "dow": "TUE",
+        "date": "2026-12-15",
+        "date_short": "Dec 15",
+        "weight_kg": 73.3,
+        "rolling_7d_kg": 73.15,
+        "kcal": 1660,
+        "protein_g": 158,
+        "carbs_g": 88,
+        "fat_g": 66,
+        "macros_raw": "1660 - 158, 88, 66",
+        "steps": 7918,
+        "cardio": "no",
+        "notes": "sick"
+      },
+      {
+        "day_index": 45,
+        "week": 7,
+        "dow": "WED",
+        "date": "2026-12-16",
+        "date_short": "Dec 16",
+        "weight_kg": 72.9,
+        "rolling_7d_kg": 73.23,
+        "kcal": 1779,
+        "protein_g": 105,
+        "carbs_g": 197,
+        "fat_g": 61,
+        "macros_raw": "1779 - 105, 197, 61",
+        "steps": 14628,
+        "cardio": "30min stairmaster",
+        "notes": ""
+      },
+      {
+        "day_index": 46,
+        "week": 7,
+        "dow": "THU",
+        "date": "2026-12-17",
+        "date_short": "Dec 17",
+        "weight_kg": 73.2,
+        "rolling_7d_kg": 73.41,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "",
+        "steps": null,
+        "cardio": "",
+        "notes": ""
+      }
+    ],
+    "latest_21_days": [
+      {
+        "day_index": 46,
+        "week": 7,
+        "dow": "THU",
+        "date": "2026-12-17",
+        "date_short": "Dec 17",
+        "weight_kg": 73.2,
+        "rolling_7d_kg": 73.41,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "",
+        "steps": null,
+        "cardio": "",
+        "notes": ""
+      },
+      {
+        "day_index": 45,
+        "week": 7,
+        "dow": "WED",
+        "date": "2026-12-16",
+        "date_short": "Dec 16",
+        "weight_kg": 72.9,
+        "rolling_7d_kg": 73.23,
+        "kcal": 1779,
+        "protein_g": 105,
+        "carbs_g": 197,
+        "fat_g": 61,
+        "macros_raw": "1779 - 105, 197, 61",
+        "steps": 14628,
+        "cardio": "30min stairmaster",
+        "notes": ""
+      },
+      {
+        "day_index": 44,
+        "week": 7,
+        "dow": "TUE",
+        "date": "2026-12-15",
+        "date_short": "Dec 15",
+        "weight_kg": 73.3,
+        "rolling_7d_kg": 73.15,
+        "kcal": 1660,
+        "protein_g": 158,
+        "carbs_g": 88,
+        "fat_g": 66,
+        "macros_raw": "1660 - 158, 88, 66",
+        "steps": 7918,
+        "cardio": "no",
+        "notes": "sick"
+      },
+      {
+        "day_index": 43,
+        "week": 7,
+        "dow": "MON",
+        "date": "2026-12-14",
+        "date_short": "Dec 14",
+        "weight_kg": 74.34,
+        "rolling_7d_kg": 73.13,
+        "kcal": 1445,
+        "protein_g": 124,
+        "carbs_g": 134,
+        "fat_g": 39,
+        "macros_raw": "1445 - 124,134, 39",
+        "steps": 16758,
+        "cardio": "30min stairmaster",
+        "notes": "mostly water weight i hope"
+      },
+      {
+        "day_index": 42,
+        "week": 6,
+        "dow": "SUN",
+        "date": "2026-12-13",
+        "date_short": "Dec 13",
+        "weight_kg": null,
+        "rolling_7d_kg": 72.88,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 14641,
+        "cardio": "no",
+        "notes": "RL"
+      },
+      {
+        "day_index": 41,
+        "week": 6,
+        "dow": "SAT",
+        "date": "2026-12-12",
+        "date_short": "Dec 12",
+        "weight_kg": null,
+        "rolling_7d_kg": 72.89,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 17955,
+        "cardio": "no",
+        "notes": "RL"
+      },
+      {
+        "day_index": 40,
+        "week": 6,
+        "dow": "FRI",
+        "date": "2026-12-11",
+        "date_short": "Dec 11",
+        "weight_kg": 73.3,
+        "rolling_7d_kg": 72.99,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 10477,
+        "cardio": "no",
+        "notes": "RL"
+      },
+      {
+        "day_index": 39,
+        "week": 6,
+        "dow": "THU",
+        "date": "2026-12-10",
+        "date_short": "Dec 10",
+        "weight_kg": 72.3,
+        "rolling_7d_kg": 73.01,
+        "kcal": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "macros_raw": "no clue",
+        "steps": 15133,
+        "cardio": "60min inlcine",
+        "notes": "drank"
+      },
+      {
+        "day_index": 38,
+        "week": 6,
+        "dow": "WED",
+        "date": "2026-12-09",
+        "date_short": "Dec 09",
+        "weight_kg": 72.5,
+        "rolling_7d_kg": 73.29,
+        "kcal": 1780,
+        "protein_g": 132,
+        "carbs_g": 149,
+        "fat_g": 59,
+        "macros_raw": "1780 - 132, 149, 59",
+        "steps": 20428,
+        "cardio": "30min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 37,
+        "week": 6,
+        "dow": "TUE",
+        "date": "2026-12-08",
+        "date_short": "Dec 08",
+        "weight_kg": 73.2,
+        "rolling_7d_kg": 73.48,
+        "kcal": 2028,
+        "protein_g": 164,
+        "carbs_g": 161,
+        "fat_g": 72,
+        "macros_raw": "2028 - 164, 161, 72",
+        "steps": 23357,
+        "cardio": "55min incline",
+        "notes": "light went out in gy"
+      },
+      {
+        "day_index": 36,
+        "week": 6,
+        "dow": "MON",
+        "date": "2026-12-07",
+        "date_short": "Dec 07",
+        "weight_kg": 73.1,
+        "rolling_7d_kg": 73.65,
+        "kcal": 1907,
+        "protein_g": 172,
+        "carbs_g": 156,
+        "fat_g": 55,
+        "macros_raw": "1907 - 172, 156, 55",
+        "steps": 15172,
+        "cardio": "nay",
+        "notes": ""
+      },
+      {
+        "day_index": 35,
+        "week": 5,
+        "dow": "SUN",
+        "date": "2026-12-06",
+        "date_short": "Dec 06",
+        "weight_kg": 72.95,
+        "rolling_7d_kg": 73.91,
+        "kcal": 1921,
+        "protein_g": 164,
+        "carbs_g": 169,
+        "fat_g": 56,
+        "macros_raw": "1921 - 164, 169, 56",
+        "steps": 19453,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 34,
+        "week": 5,
+        "dow": "SAT",
+        "date": "2026-12-05",
+        "date_short": "Dec 05",
+        "weight_kg": 73.6,
+        "rolling_7d_kg": 74.07,
+        "kcal": 2039,
+        "protein_g": 190,
+        "carbs_g": 177,
+        "fat_g": 63,
+        "macros_raw": "2039 - 190, 177, 63",
+        "steps": 8055,
+        "cardio": "nay",
+        "notes": "cat surgery, had to stay home and take care"
+      },
+      {
+        "day_index": 33,
+        "week": 5,
+        "dow": "FRI",
+        "date": "2026-12-04",
+        "date_short": "Dec 04",
+        "weight_kg": 73.45,
+        "rolling_7d_kg": 74.18,
+        "kcal": 2029,
+        "protein_g": 177,
+        "carbs_g": 202,
+        "fat_g": 57,
+        "macros_raw": "2029 - 177, 202, 57",
+        "steps": 23778,
+        "cardio": "30min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 32,
+        "week": 5,
+        "dow": "THU",
+        "date": "2026-12-03",
+        "date_short": "Dec 03",
+        "weight_kg": 74.2,
+        "rolling_7d_kg": 74.24,
+        "kcal": 1737,
+        "protein_g": 110,
+        "carbs_g": 203,
+        "fat_g": 48,
+        "macros_raw": "1737 - 110, 203, 48",
+        "steps": 15824,
+        "cardio": "nay",
+        "notes": "offtrack day"
+      },
+      {
+        "day_index": 31,
+        "week": 5,
+        "dow": "WED",
+        "date": "2026-12-02",
+        "date_short": "Dec 02",
+        "weight_kg": 73.85,
+        "rolling_7d_kg": 74.26,
+        "kcal": 2054,
+        "protein_g": 172,
+        "carbs_g": 211,
+        "fat_g": 58,
+        "macros_raw": "2054 - 172, 211, 58",
+        "steps": 21630,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 30,
+        "week": 5,
+        "dow": "TUE",
+        "date": "2026-12-01",
+        "date_short": "Dec 01",
+        "weight_kg": 74.4,
+        "rolling_7d_kg": 74.38,
+        "kcal": 2091,
+        "protein_g": 174,
+        "carbs_g": 201,
+        "fat_g": 57,
+        "macros_raw": "2091 - 174, 201, 57",
+        "steps": 18169,
+        "cardio": "30min incline",
+        "notes": "had to run"
+      },
+      {
+        "day_index": 29,
+        "week": 5,
+        "dow": "MON",
+        "date": "2026-11-30",
+        "date_short": "Nov 30",
+        "weight_kg": 74.9,
+        "rolling_7d_kg": 74.42,
+        "kcal": 2188,
+        "protein_g": 184,
+        "carbs_g": 211,
+        "fat_g": 53,
+        "macros_raw": "2188 - 184, 211, 53",
+        "steps": 22469,
+        "cardio": "60min incline",
+        "notes": ""
+      },
+      {
+        "day_index": 28,
+        "week": 4,
+        "dow": "SUN",
+        "date": "2026-11-29",
+        "date_short": "Nov 29",
+        "weight_kg": null,
+        "rolling_7d_kg": 74.35,
+        "kcal": 1745,
+        "protein_g": 154,
+        "carbs_g": 161,
+        "fat_g": 45,
+        "macros_raw": "1745 - 154, 161, 45",
+        "steps": 16231,
+        "cardio": "rest",
+        "notes": "forgot to weigh in oops"
+      },
+      {
+        "day_index": 27,
+        "week": 4,
+        "dow": "SAT",
+        "date": "2026-11-28",
+        "date_short": "Nov 28",
+        "weight_kg": 74.3,
+        "rolling_7d_kg": 74.43,
+        "kcal": 2158,
+        "protein_g": 136,
+        "carbs_g": 257,
+        "fat_g": 60,
+        "macros_raw": "2158 - 136, 257, 60",
+        "steps": 17921,
+        "cardio": "60min incline",
+        "notes": "dyin on the breadmill twin"
+      },
+      {
+        "day_index": 26,
+        "week": 4,
+        "dow": "FRI",
+        "date": "2026-11-27",
+        "date_short": "Nov 27",
+        "weight_kg": 73.8,
+        "rolling_7d_kg": 74.5,
+        "kcal": 1936,
+        "protein_g": 175,
+        "carbs_g": 174,
+        "fat_g": 51,
+        "macros_raw": "1936 - 175, 174, 51",
+        "steps": 15590,
+        "cardio": "5k run",
+        "notes": ""
+      }
+    ],
+    "weekly_summary": [
+      {
+        "week": 1,
+        "avg_weight_kg": 74.36,
+        "avg_kcal": 2792,
+        "avg_steps": 14582,
+        "days_logged": 7
+      },
+      {
+        "week": 2,
+        "avg_weight_kg": 75.13,
+        "avg_kcal": 2763,
+        "avg_steps": 16055,
+        "days_logged": 7
+      },
+      {
+        "week": 3,
+        "avg_weight_kg": 74.94,
+        "avg_kcal": 2343,
+        "avg_steps": 17989,
+        "days_logged": 7
+      },
+      {
+        "week": 4,
+        "avg_weight_kg": 74.35,
+        "avg_kcal": 2050,
+        "avg_steps": 19161,
+        "days_logged": 7
+      },
+      {
+        "week": 5,
+        "avg_weight_kg": 73.91,
+        "avg_kcal": 2008,
+        "avg_steps": 18483,
+        "days_logged": 7
+      },
+      {
+        "week": 6,
+        "avg_weight_kg": 72.88,
+        "avg_kcal": 1905,
+        "avg_steps": 16738,
+        "days_logged": 7
+      },
+      {
+        "week": 7,
+        "avg_weight_kg": 73.44,
+        "avg_kcal": 1628,
+        "avg_steps": 13101,
+        "days_logged": 4
+      }
+    ],
+    "tape_measurements": [
+      {
+        "week": 2,
+        "date": "2026-11-11",
+        "neck_cm": 38.0,
+        "chest_cm": 92.5,
+        "waist_cm": 88.5,
+        "hips_cm": 95.4,
+        "thighs_cm": 58.2,
+        "biceps_cm": 36.3
+      }
+    ],
+    "kpis": {
+      "rolling_7d_kg": 73.41,
+      "latest_scale_kg": 73.2,
+      "latest_scale_date": "Dec 17",
+      "w1_avg_kg": 74.36,
+      "delta_vs_w1_kg": -0.95,
+      "cycle_low_kg": 72.3,
+      "cycle_low_date": "Dec 10",
+      "cycle_high_kg": 75.4,
+      "weekly_rate_kg": -0.15,
+      "elapsed_weeks": 6.4,
+      "avg_kcal_7d": 1789,
+      "avg_protein_7d": 146,
+      "avg_carbs_7d": 151,
+      "avg_fat_7d": 58,
+      "protein_g_per_kg": 1.99,
+      "avg_steps_7d": 13930,
+      "step_target": 14000,
+      "steps_delta": -70,
+      "steps_20k_days": 12,
+      "cardio_60m_days": 8
+    }
+  },
+  "sync_ledger": [
+    {
+      "key": "progress_tracker",
+      "label": "Progress Tracker (.xlsx)",
+      "name": "Rhitvik progress tracker .xlsx",
+      "file_id": "18qx4TBoEy0vA0xaWnMl2sysX1-nk-Iv3",
+      "url": "https://docs.google.com/spreadsheets/d/18qx4TBoEy0vA0xaWnMl2sysX1-nk-Iv3/edit",
+      "modified_time": "2026-12-17T06:43:52.043Z",
+      "modified_human": "Dec 17, 2026 · 12:13 IST",
+      "row_count": 46,
+      "status": "SYNCED",
+      "diff_note": "No changes since last press · 46 records",
+      "live_synced": false
+    },
+    {
+      "key": "workout_plan",
+      "label": "Workout Plan (.xlsx)",
+      "name": "RHITVIK workout plan .xlsx",
+      "file_id": "1KPAs2Q_EHk3JSVThKiOmlxvse34FX_TP",
+      "url": "https://docs.google.com/spreadsheets/d/1KPAs2Q_EHk3JSVThKiOmlxvse34FX_TP/edit",
+      "modified_time": "2026-12-12T08:59:38.508Z",
+      "modified_human": "Dec 12, 2026 · 14:29 IST",
+      "row_count": 36,
+      "status": "SYNCED",
+      "diff_note": "No changes since last press · 36 records",
+      "live_synced": false
+    },
+    {
+      "key": "nutrition_plan",
+      "label": "Nutrition Plan (GSheet)",
+      "name": "Rhitvik nutrition plan",
+      "file_id": "1bJM7d8tuAfBHOMqpia8Z_C2ZhnVi_0dJ2gvseNStEY4",
+      "url": "https://docs.google.com/spreadsheets/d/1bJM7d8tuAfBHOMqpia8Z_C2ZhnVi_0dJ2gvseNStEY4/edit",
+      "modified_time": "2026-12-09T18:19:26.643Z",
+      "modified_human": "Dec 09, 2026 · 23:49 IST",
+      "row_count": 8,
+      "status": "SYNCED",
+      "diff_note": "No changes since last press · 8 records",
+      "live_synced": false
+    },
+    {
+      "key": "hevy_logbook",
+      "label": "Hevy Logbook (workouts.csv)",
+      "name": "workouts.csv",
+      "file_id": "1sBNy17Kt1C6FDhTp1dAXac3ADIwbMNlB",
+      "url": "https://drive.google.com/file/d/1sBNy17Kt1C6FDhTp1dAXac3ADIwbMNlB/view",
+      "modified_time": "2026-12-16T09:27:21.055Z",
+      "modified_human": "Dec 16, 2026 · 14:57 IST",
+      "row_count": 736,
+      "status": "SYNCED",
+      "diff_note": "No changes since last press · 736 records",
+      "live_synced": false
+    }
+  ],
+  "workout_plan": {
+    "split_name": "8-Day Rotating Full-Body × Hybrid Split (5 Train / 3 Rest)",
+    "training_days": 5,
+    "rest_days": 3,
+    "total_exercises": 36,
+    "flagged_incomplete": [
+      "D1: Tricep overhead extension"
+    ],
+    "days": [
+      {
+        "code": "D1",
+        "sheet_name": "DAY1- chest starts",
+        "title": "Chest Starts · Full-Body A",
+        "is_rest": false,
+        "exercise_count": 10,
+        "exercises": [
+          {
+            "name": "Low incline smith machine press",
+            "sets": "6",
+            "reps": "6-10",
+            "rest": "120 sec",
+            "notes": "2 warm up for 5 reps, 2 prep for 5-6 reps and 2 working sets for 6-10 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/p3wNYF2qFUQ"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Pec fly",
+            "sets": "2",
+            "reps": "10-12",
+            "rest": "120 sec",
+            "notes": "2 working sets for 8-10reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/fgXSA2-o0NM"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Cable cuff lateral raises",
+            "sets": "3",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "2 working sets for 10-12reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/f_OGBg2KxgY?si=cL439kGBOj4FjOng"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Shoulder press machine",
+            "sets": "2",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "2 working sets for 10-12 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Heel elevated squats",
+            "sets": "5",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "2 warmup sets for 5 reps , 2 prep sets for 5 reps and 2 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/4YpqpFwCnBY?si=98I1LU9XAiXbRx7R"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Prone leg curl",
+            "sets": "3",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "1 prep set for 8-10 and 2 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/S5S0Eus4mDo?si=jZuH5gxA7pmy9eVW"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Calf raises",
+            "sets": "3",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "1 prep set for 5-10 and 2 working sets for 12-15",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/wlqTemUXPXY?si=hanFVfUMahIEt_Xo"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Chest supported rows",
+            "sets": "4",
+            "reps": "8-10",
+            "rest": "90 sec",
+            "notes": "1 warmup set for 5 reps , 1 prep set for 8 reps , 2 working sets for 8-10",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/6odiVKtcYsQ?si=8VdvFYKtBdSAsEaC"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Incline DB curls",
+            "sets": "2",
+            "reps": "8-10",
+            "rest": "120 sec",
+            "notes": "2 working sets for 8-10 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/fXFN8_1Bh6k?si=vDApXZXkrCXs-ygz"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Tricep overhead extension",
+            "sets": "—",
+            "reps": "—",
+            "rest": "—",
+            "notes": "",
+            "logged": "",
+            "links": [],
+            "incomplete": true
+          }
+        ]
+      },
+      {
+        "code": "D2",
+        "sheet_name": "Day 2- Rest day",
+        "title": "Active Recovery / Rest Day",
+        "is_rest": true,
+        "exercise_count": 0,
+        "exercises": []
+      },
+      {
+        "code": "D3",
+        "sheet_name": "Day 3 back starts",
+        "title": "Back Starts · Full-Body B",
+        "is_rest": false,
+        "exercise_count": 9,
+        "exercises": [
+          {
+            "name": "Neutral grip lat pulldown",
+            "sets": "5",
+            "reps": "6",
+            "rest": "120 sec",
+            "notes": "1 warm up set with bodyweight for6 reps, 2 prep for 2 reps and 1 working set for 6 reps and 2 back off sets for 8-10 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/watch?v=LHVdmbKc-cE&pp=ygUlTmV1dHJhbCBncmlwIGR1YWwgY2FibGUgbGF0IHB1bGwgZG93btIHCQmtCQGHKiGM7w%3D%3D"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Reverse pec deck",
+            "sets": "4",
+            "reps": "10-12",
+            "rest": "120 sec",
+            "notes": "1 prep for 10 reps and 3 working sets for 10-12 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Cross cable shrugs",
+            "sets": "2",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "2 working sets for 12-15 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Recline curls",
+            "sets": "2",
+            "reps": "8-10",
+            "rest": "90 sec",
+            "notes": "1 prep for 5 reps and  2 working sets for 8-10 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/nuwQj1S2zK4?si=iGebm9KWVrHQaUa6"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Single arm push down",
+            "sets": "2",
+            "reps": "10-12",
+            "rest": "60 sec",
+            "notes": "2 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/W63xA4QEo-k?si=Bc1iaT9IU4kFcHkk"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Decline chest flies",
+            "sets": "3",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "1 prep for 8!reps and 2 working sets for 10-12",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/EOKbusjoNtM?si=YlG8lOFMGGjCuz80"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Heavy leg extension",
+            "sets": "2W",
+            "reps": "—",
+            "rest": "90 sec",
+            "notes": "2 warmup sets for 5-8 , 2 prep sets for 5 and 2 working sets for 10",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/uM86QE59Tgc?si=-jZZ8xSaWiPYuD32"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Heavy RDL",
+            "sets": "2W",
+            "reps": "—",
+            "rest": "90-120sec",
+            "notes": "2 prep sets for 5-7 and 2 working sets for 10-12 · 2 warmup sets for 5-8 , 2 prep sets for 5 and 2 working sets for 10",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/5rIqP63yWFg?si=IdvZZcfSmakUxmI8"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Calf raises",
+            "sets": "3W",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "2 warmup sets for 5-8 ,3 working sets for 12-15",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://youtube.com/shorts/wlqTemUXPXY?si=bGmQrb_hQoUfy-JH"
+              }
+            ],
+            "incomplete": false
+          }
+        ]
+      },
+      {
+        "code": "D4",
+        "sheet_name": "Day 4- rest day",
+        "title": "Active Recovery / Rest Day",
+        "is_rest": true,
+        "exercise_count": 0,
+        "exercises": []
+      },
+      {
+        "code": "D5",
+        "sheet_name": "Day 5 -Legs quad dominant",
+        "title": "Legs · Quad Dominant",
+        "is_rest": false,
+        "exercise_count": 5,
+        "exercises": [
+          {
+            "name": "Leg press",
+            "sets": "5",
+            "reps": "10-12",
+            "rest": "120 sec",
+            "notes": "warm up set for 15 reps, 2 prep set for 6-8reps and 2 main sets for 10-12 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Db quad lunges",
+            "sets": "2",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "First warm up set for 15 rep and 1 main sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/watch?v=t0VrqG0qqcY&pp=ygUORGIgcXVhZCBsdW5nZXM%3D"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Adductor machine",
+            "sets": "4",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "1 prep for 12 reps and 3 main sets  for 12-15 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Single Leg extension",
+            "sets": "2",
+            "reps": "18-20",
+            "rest": "90 sec",
+            "notes": "2 working sets for 18-20 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Prone leg curl",
+            "sets": "5",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "First warm up set for 15 reps, 1 prep set for 12 reps and 3 main sets for 12-15 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          }
+        ]
+      },
+      {
+        "code": "D6",
+        "sheet_name": "DAY 6- Upper body",
+        "title": "Upper Body · Density & Supersets",
+        "is_rest": false,
+        "exercise_count": 7,
+        "exercises": [
+          {
+            "name": "Dual axis incline bench press",
+            "sets": "6",
+            "reps": "10-12",
+            "rest": "120 sec",
+            "notes": "First warm up set  for 15 reps, 2 prep set  for 6-8 reps and 3 working sets for 10-12 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Flat bench db press",
+            "sets": "4",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "2 prep set for 10 reps and 3 working sets for 6-8 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Wide grip lat pull down machine",
+            "sets": "5",
+            "reps": "8-10",
+            "rest": "90 sec",
+            "notes": "1 warm up for 6 reps, 1 prep set for 5 reps and 3 working sets for 8-10 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Low cable rows",
+            "sets": "4",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "1 prep for 10 reps and 3 working sets for 10-12 reps",
+            "logged": "",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Reverse pec fly super set it with Standing lateral raise machine",
+            "sets": "3",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "3 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/PCayEMxH084"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Incline bench db shrugs  super set it with weighted back extension",
+            "sets": "3",
+            "reps": "10-12",
+            "rest": "—",
+            "notes": "3 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/xEkIB8PeNv0"
+              },
+              {
+                "label": "Superset Video",
+                "url": "https://www.youtube.com/shorts/9XN23dIEqLE"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Rope crunch super set it with Seated calf raise",
+            "sets": "4",
+            "reps": "10-12",
+            "rest": "120 sec",
+            "notes": "4 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/dkGwcfo9zto"
+              },
+              {
+                "label": "Superset Video",
+                "url": "https://www.youtube.com/shorts/60XGTGOjdXA"
+              }
+            ],
+            "incomplete": false
+          }
+        ]
+      },
+      {
+        "code": "D7",
+        "sheet_name": "Day 7- Ham & arms",
+        "title": "Hamstrings & Arms · Supersets",
+        "is_rest": false,
+        "exercise_count": 5,
+        "exercises": [
+          {
+            "name": "Standing leg curl on leg extension",
+            "sets": "6",
+            "reps": "8",
+            "rest": "120 sec",
+            "notes": "1 warm up set for 12 reps, 2 prep for 8 reps and 1 main set for 8 reps and 1 back off set for 10-12  reps",
+            "logged": "use stepper, if required. · 80-10,110-12,  120-10, 130-10",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/S5S0Eus4mDo"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Prone leg curl machine",
+            "sets": "4",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "1 warm up set for 8-10 reps and 3 working sets for 10-12 reps.",
+            "logged": "22.7-12, 24.9-11, main set - 29.5-9, 27.2-10",
+            "links": [],
+            "incomplete": false
+          },
+          {
+            "name": "Single arm Cross cable extension super set it with Preacher machine curls",
+            "sets": "4",
+            "reps": "10-12",
+            "rest": "90 sec",
+            "notes": "2 warm up for 12-15 reps and 3 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/HCc3kDzTyTQ"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Single arm cable kick back super set it with db recline curls",
+            "sets": "3",
+            "reps": "12-15",
+            "rest": "90 sec",
+            "notes": "3 working sets for 12-15 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/7_C9_SWHZbo"
+              },
+              {
+                "label": "Superset Video",
+                "url": "https://youtube.com/shorts/nuwQj1S2zK4?si=kAfQkElfubptF60Y"
+              }
+            ],
+            "incomplete": false
+          },
+          {
+            "name": "Katana tricep cable extension super set it with reverse cable curls",
+            "sets": "2",
+            "reps": "10-12",
+            "rest": "120 sec",
+            "notes": "2 working sets for 10-12 reps",
+            "logged": "",
+            "links": [
+              {
+                "label": "Form Video",
+                "url": "https://www.youtube.com/shorts/3UbUoDcmSsU"
+              },
+              {
+                "label": "Superset Video",
+                "url": "https://www.youtube.com/shorts/_3OFwnQhqWs"
+              }
+            ],
+            "incomplete": false
+          }
+        ]
+      },
+      {
+        "code": "D8",
+        "sheet_name": "Rest day and then repeat split",
+        "title": "Rest Day & Repeat 8-Day Split",
+        "is_rest": true,
+        "exercise_count": 0,
+        "exercises": []
+      }
+    ]
+  },
+  "nutrition_plan": {
+    "meals": [
+      {
+        "slot": "Breakfast (Post-Walk)",
+        "items": "2 whole eggs 1 scoop whey + 30g oats cooked in 300ml water + 10g almonds",
+        "swap": "60 mins empty stomach walking"
+      },
+      {
+        "slot": "Lunch",
+        "items": "* Chicken breast — 200g (uncooked) * Mixed vegetables — 200g(any veggies u like). *100g cooked white rice * Extra-virgin olive oil — 5 g",
+        "swap": "Or 250g low fat panner"
+      },
+      {
+        "slot": "Pre-Workout (-90m)",
+        "items": "* Banana — 200g",
+        "swap": "Can add jam instead of honey"
+      },
+      {
+        "slot": "Dinner",
+        "items": "* Chicken breast — 150 g (cooked) * rice — 150g (cooked) * Whole eggs — 3 * Egg whites — 2 * Mixed vegetables — 200 g(any veggies u like) * Extra-virgin olive oil — 5 g. 100g low fat Dahi",
+        "swap": "100g soya chunks(dry weight instead of 150g chicken)"
+      }
+    ],
+    "supplements": [
+      {
+        "timing": "AM Empty Stomach",
+        "items": "10g L-glumatine in 500 mL water + 2 serving apple cider vinegar +juice of 1 lemon + 2 tablespoon black coffee",
+        "brand_note": "Get L-glutamine and apple cider vinegar from RippedUP Nutrition(code YJ10)"
+      },
+      {
+        "timing": "Post-Breakfast",
+        "items": "2 Multivitamin tablet ,1 Fish oil tablet (3x strength) , Vitamin D3 ( 1 time a week) , Vitamin C (Celin)500mg (1 tablet).alpha lipoitic acid 600mg",
+        "brand_note": "Multivitamin tablet from RippedUp Nutrition (code YJ10) , fish oil (3x strength) from Wellcore (code YJ10) , D3(uprise) from chemist shop , vitamin c (celin) from chemist shop"
+      },
+      {
+        "timing": "Pre-Workout (-30m)",
+        "items": "1/2 scoop of conquer pre workout (from RippedUp nutrition) and 7g scoops creatine from wellcore ,",
+        "brand_note": "Get pre workout from RippedUp nutrition (conquer) watermelon and mango flavours are very good (use code YJ10) , Get creatine from wellcore(code YJ10)"
+      },
+      {
+        "timing": "Before Bed (PM)",
+        "items": "2000mg magnesium glycinate , 1 fish oil tablet (3x strength) , 1 tablet curcumin , 1 tablet KSM-66 ashwagandha , 1 tablet berberine(1000mg)",
+        "brand_note": "Magnesium glycinate from tata 1mg , Fish oil from Wellcore (3x strength) (use code - YJ10), 1 tablet curcumin from rasayanam , berberine from nutrija brand on amazon"
+      }
+    ],
+    "cardio": [
+      "Fasted Walk: 60 mins empty stomach walking",
+      "Post-Gym Cardio: 60 minutes cardio post gym (treadmill/cycle/stairmaster): 110-120bpm",
+      "Daily Steps Target: Daily 14k steps"
+    ],
+    "rules": [
+      "Hydration: 4L water daily (carry 2L bottle in gym)",
+      "Sleep: 8 hours non-negotiable; no caffeine within 8h of bed",
+      "Cooking Fats: Strict 5g EVOO / ghee cap per meal",
+      "Cardio: 60m fasted walk + 60m post-gym cardio (110–120 bpm) + 14k steps",
+      "Swaps: Lunch 250g low-fat paneer | Dinner 100g dry soya chunks (watch +33g carbs!)",
+      "Flexibility: 1 cheat meal/wk (+500 kcal max); max 2 zero-cal sodas/day"
+    ],
+    "raw_notes_count": 14
+  },
+  "hevy": {
+    "summary": {
+      "window_start": "Sep 23, 2026",
+      "window_end": "Dec 16, 2026",
+      "total_sessions": 46,
+      "sessions_per_week": 3.83,
+      "working_sets": 736,
+      "sets_per_week": 61.3,
+      "total_tonnage_kg": 280622,
+      "avg_duration_min": 70.1
+    },
+    "last_10_sessions": [
+      {
+        "date": "2026-12-16",
+        "date_short": "Dec 16",
+        "title": "Morning workout ☀️",
+        "duration_min": 71,
+        "working_sets": 17,
+        "tonnage_kg": 9034,
+        "exercise_count": 9,
+        "top_exercises": "Lat Pulldown (Cable), Rear Delt Reverse Fly (Machine), Shrug (Cable), Preacher Curl (Dumbbell) +5"
+      },
+      {
+        "date": "2026-12-14",
+        "date_short": "Dec 14",
+        "title": "Evening workout 🏋️",
+        "duration_min": 70,
+        "working_sets": 17,
+        "tonnage_kg": 6401,
+        "exercise_count": 9,
+        "top_exercises": "Incline Bench Press (Smith Machine), Chest Fly (Machine), Lateral Raise (Cable), Seated Shoulder Press (Machine) +5"
+      },
+      {
+        "date": "2026-12-10",
+        "date_short": "Dec 10",
+        "title": "Morning workout ☀️",
+        "duration_min": 58,
+        "working_sets": 16,
+        "tonnage_kg": 3221,
+        "exercise_count": 8,
+        "top_exercises": "Standing Leg Curls, Seated Leg Curl (Machine), Cross Cable Extension, Preacher Curl (Machine) +4"
+      },
+      {
+        "date": "2026-12-09",
+        "date_short": "Dec 09",
+        "title": "Evening workout 🏋️",
+        "duration_min": 60,
+        "working_sets": 20,
+        "tonnage_kg": 8496,
+        "exercise_count": 10,
+        "top_exercises": "Incline Chest Press (Machine), Chest Press (Machine), Lat Pulldown (Cable), Seated Cable Row - V Grip (Cable) +6"
+      },
+      {
+        "date": "2026-12-08",
+        "date_short": "Dec 08",
+        "title": "Afternoon workout 💪",
+        "duration_min": 52,
+        "working_sets": 10,
+        "tonnage_kg": 4108,
+        "exercise_count": 5,
+        "top_exercises": "Single Leg Press (Machine), Bulgarian Split Squat (Dumbbell), Hip Abduction (Machine), Single Leg Extensions +1"
+      },
+      {
+        "date": "2026-12-06",
+        "date_short": "Dec 06",
+        "title": "Afternoon workout 💪",
+        "duration_min": 71,
+        "working_sets": 18,
+        "tonnage_kg": 9249,
+        "exercise_count": 9,
+        "top_exercises": "Lat Pulldown (Cable), Rear Delt Reverse Fly (Machine), Shrug (Cable), Preacher Curl (Dumbbell) +5"
+      },
+      {
+        "date": "2026-12-04",
+        "date_short": "Dec 04",
+        "title": "Afternoon workout 💪",
+        "duration_min": 86,
+        "working_sets": 18,
+        "tonnage_kg": 6479,
+        "exercise_count": 9,
+        "top_exercises": "Incline Bench Press (Smith Machine), Chest Fly (Machine), Lateral Raise (Cable), Seated Shoulder Press (Machine) +5"
+      },
+      {
+        "date": "2026-12-02",
+        "date_short": "Dec 02",
+        "title": "Evening workout 🏋️",
+        "duration_min": 52,
+        "working_sets": 17,
+        "tonnage_kg": 4080,
+        "exercise_count": 8,
+        "top_exercises": "Standing Leg Curls, Seated Leg Curl (Machine), Cross Cable Extension, Preacher Curl (Machine) +4"
+      },
+      {
+        "date": "2026-12-01",
+        "date_short": "Dec 01",
+        "title": "Afternoon workout 💪",
+        "duration_min": 83,
+        "working_sets": 25,
+        "tonnage_kg": 10691,
+        "exercise_count": 10,
+        "top_exercises": "Incline Chest Press (Machine), Chest Press (Machine), Lat Pulldown (Cable), Seated Cable Row - V Grip (Cable) +6"
+      },
+      {
+        "date": "2026-11-30",
+        "date_short": "Nov 30",
+        "title": "Afternoon workout 💪",
+        "duration_min": 59,
+        "working_sets": 12,
+        "tonnage_kg": 4494,
+        "exercise_count": 5,
+        "top_exercises": "Single Leg Press (Machine), Bulgarian Split Squat (Dumbbell), Hip Abduction (Machine), Single Leg Extensions +1"
+      }
+    ],
+    "fractional_volume": [
+      {
+        "muscle": "Back (Lats & Upper)",
+        "direct_per_wk": 11.8,
+        "indirect_per_wk": 2.8,
+        "fractional_per_wk": 14.6,
+        "target_min": 12,
+        "target_max": 18,
+        "status": "OPTIMAL"
+      },
+      {
+        "muscle": "Biceps",
+        "direct_per_wk": 6.6,
+        "indirect_per_wk": 5.0,
+        "fractional_per_wk": 11.6,
+        "target_min": 8,
+        "target_max": 14,
+        "status": "OPTIMAL"
+      },
+      {
+        "muscle": "Triceps",
+        "direct_per_wk": 6.4,
+        "indirect_per_wk": 3.2,
+        "fractional_per_wk": 9.6,
+        "target_min": 8,
+        "target_max": 14,
+        "status": "OPTIMAL"
+      },
+      {
+        "muscle": "Chest",
+        "direct_per_wk": 8.2,
+        "indirect_per_wk": 0.2,
+        "fractional_per_wk": 8.4,
+        "target_min": 10,
+        "target_max": 16,
+        "status": "LOW"
+      },
+      {
+        "muscle": "Side & Front Delts",
+        "direct_per_wk": 5.2,
+        "indirect_per_wk": 2.7,
+        "fractional_per_wk": 7.9,
+        "target_min": 8,
+        "target_max": 14,
+        "status": "LOW"
+      },
+      {
+        "muscle": "Hamstrings",
+        "direct_per_wk": 7.5,
+        "indirect_per_wk": 0.1,
+        "fractional_per_wk": 7.6,
+        "target_min": 8,
+        "target_max": 12,
+        "status": "LOW"
+      },
+      {
+        "muscle": "Glutes & Adductors",
+        "direct_per_wk": 5.3,
+        "indirect_per_wk": 1.0,
+        "fractional_per_wk": 6.3,
+        "target_min": 6,
+        "target_max": 12,
+        "status": "OPTIMAL"
+      },
+      {
+        "muscle": "Rear Delts",
+        "direct_per_wk": 3.1,
+        "indirect_per_wk": 2.8,
+        "fractional_per_wk": 5.9,
+        "target_min": 6,
+        "target_max": 12,
+        "status": "LOW"
+      },
+      {
+        "muscle": "Quads",
+        "direct_per_wk": 5.2,
+        "indirect_per_wk": 0.0,
+        "fractional_per_wk": 5.2,
+        "target_min": 10,
+        "target_max": 14,
+        "status": "UNDER-DOSED"
+      },
+      {
+        "muscle": "Calves",
+        "direct_per_wk": 3.2,
+        "indirect_per_wk": 0.0,
+        "fractional_per_wk": 3.2,
+        "target_min": 8,
+        "target_max": 12,
+        "status": "UNDER-DOSED"
+      },
+      {
+        "muscle": "Abs & Core",
+        "direct_per_wk": 2.0,
+        "indirect_per_wk": 0.0,
+        "fractional_per_wk": 2.0,
+        "target_min": 6,
+        "target_max": 12,
+        "status": "UNDER-DOSED"
+      }
+    ],
+    "cut_overload": [
+      {
+        "exercise": "Standing Calf Raise (Smith)",
+        "sessions": 17,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 16",
+        "first_set": "63×12",
+        "latest_set": "68×10",
+        "peak_set": "68×10",
+        "first_e1rm": 88.2,
+        "latest_e1rm": 90.7,
+        "e1rm_delta_pct": 2.8,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Seated Leg Curl (Machine)",
+        "sessions": 16,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "41×15",
+        "latest_set": "52×12",
+        "peak_set": "52×12",
+        "first_e1rm": 61.5,
+        "latest_e1rm": 72.8,
+        "e1rm_delta_pct": 18.4,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Lat Pulldown (Cable)",
+        "sessions": 11,
+        "first_date": "Nov 04",
+        "latest_date": "Dec 16",
+        "first_set": "65×7",
+        "latest_set": "65×8",
+        "peak_set": "65×8",
+        "first_e1rm": 80.2,
+        "latest_e1rm": 82.3,
+        "e1rm_delta_pct": 2.7,
+        "min_reps": 5,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Preacher Curl (Dumbbell)",
+        "sessions": 11,
+        "first_date": "Nov 04",
+        "latest_date": "Dec 16",
+        "first_set": "20×10",
+        "latest_set": "25×4",
+        "peak_set": "25×6",
+        "first_e1rm": 26.7,
+        "latest_e1rm": 28.3,
+        "e1rm_delta_pct": 6.3,
+        "min_reps": 4,
+        "overshoot": true,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Rear Delt Reverse Fly (Machine)",
+        "sessions": 11,
+        "first_date": "Nov 04",
+        "latest_date": "Dec 16",
+        "first_set": "45×9",
+        "latest_set": "40×7",
+        "peak_set": "45×9",
+        "first_e1rm": 58.5,
+        "latest_e1rm": 49.3,
+        "e1rm_delta_pct": -15.7,
+        "min_reps": 5,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Single Leg Press (Machine)",
+        "sessions": 11,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "35×15",
+        "latest_set": "55×9",
+        "peak_set": "55×9",
+        "first_e1rm": 52.5,
+        "latest_e1rm": 71.5,
+        "e1rm_delta_pct": 36.2,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Chest Fly (Machine)",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "50×8",
+        "latest_set": "55×9",
+        "peak_set": "55×9",
+        "first_e1rm": 63.3,
+        "latest_e1rm": 71.5,
+        "e1rm_delta_pct": 12.9,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Incline Bench Press (Smith Machine)",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "48×8",
+        "latest_set": "48×7",
+        "peak_set": "48×8",
+        "first_e1rm": 60.8,
+        "latest_e1rm": 59.2,
+        "e1rm_delta_pct": -2.6,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Lateral Raise (Cable)",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "28×9",
+        "latest_set": "18×13",
+        "peak_set": "28×9",
+        "first_e1rm": 36.4,
+        "latest_e1rm": 25.8,
+        "e1rm_delta_pct": -29.1,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Leg Extension (Machine)",
+        "sessions": 6,
+        "first_date": "Nov 04",
+        "latest_date": "Dec 16",
+        "first_set": "59×11",
+        "latest_set": "64×12",
+        "peak_set": "64×12",
+        "first_e1rm": 80.6,
+        "latest_e1rm": 89.6,
+        "e1rm_delta_pct": 11.1,
+        "min_reps": 9,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Seated Incline Curl (Dumbbell)",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "25×9",
+        "latest_set": "25×8",
+        "peak_set": "25×9",
+        "first_e1rm": 32.5,
+        "latest_e1rm": 31.7,
+        "e1rm_delta_pct": -2.6,
+        "min_reps": 4,
+        "overshoot": true,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Seated Shoulder Press (Machine)",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "32×10",
+        "latest_set": "34×10",
+        "peak_set": "34×10",
+        "first_e1rm": 42.7,
+        "latest_e1rm": 45.3,
+        "e1rm_delta_pct": 6.2,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Shrug (Cable)",
+        "sessions": 6,
+        "first_date": "Nov 04",
+        "latest_date": "Dec 16",
+        "first_set": "110×10",
+        "latest_set": "130×10",
+        "peak_set": "130×10",
+        "first_e1rm": 146.7,
+        "latest_e1rm": 173.3,
+        "e1rm_delta_pct": 18.2,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Single Arm Tricep Extension (Dumbbell)",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 10",
+        "first_set": "28×9",
+        "latest_set": "20×5",
+        "peak_set": "28×9",
+        "first_e1rm": 36.4,
+        "latest_e1rm": 23.3,
+        "e1rm_delta_pct": -35.9,
+        "min_reps": 4,
+        "overshoot": true,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Single Arm Triceps Pushdown (Cable)",
+        "sessions": 6,
+        "first_date": "Nov 04",
+        "latest_date": "Dec 16",
+        "first_set": "46×10",
+        "latest_set": "54×4",
+        "peak_set": "46×13",
+        "first_e1rm": 61.3,
+        "latest_e1rm": 61.2,
+        "e1rm_delta_pct": -0.2,
+        "min_reps": 3,
+        "overshoot": true,
+        "status": "STALLED"
+      },
+      {
+        "exercise": "T Bar Row",
+        "sessions": 6,
+        "first_date": "Nov 02",
+        "latest_date": "Dec 14",
+        "first_set": "40×8",
+        "latest_set": "40×9",
+        "peak_set": "40×9",
+        "first_e1rm": 50.7,
+        "latest_e1rm": 52.0,
+        "e1rm_delta_pct": 2.6,
+        "min_reps": 8,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Back Extension (Weighted Hyperextension)",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "30×9",
+        "latest_set": "30×7",
+        "peak_set": "30×10",
+        "first_e1rm": 39.0,
+        "latest_e1rm": 37.0,
+        "e1rm_delta_pct": -5.1,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Cable Crunch",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "64×12",
+        "latest_set": "73×9",
+        "peak_set": "68×13",
+        "first_e1rm": 89.6,
+        "latest_e1rm": 94.9,
+        "e1rm_delta_pct": 5.9,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Chest Press (Machine)",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "64×7",
+        "latest_set": "64×8",
+        "peak_set": "64×8",
+        "first_e1rm": 78.9,
+        "latest_e1rm": 81.1,
+        "e1rm_delta_pct": 2.7,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Chest Supported Incline Row (Dumbbell)",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "40×14",
+        "latest_set": "50×10",
+        "peak_set": "50×10",
+        "first_e1rm": 58.7,
+        "latest_e1rm": 66.7,
+        "e1rm_delta_pct": 13.6,
+        "min_reps": 8,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Cross Cable Extension",
+        "sessions": 5,
+        "first_date": "Nov 08",
+        "latest_date": "Dec 10",
+        "first_set": "20×11",
+        "latest_set": "30×7",
+        "peak_set": "30×8",
+        "first_e1rm": 27.3,
+        "latest_e1rm": 37.0,
+        "e1rm_delta_pct": 35.4,
+        "min_reps": 5,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Decline Chest Fly (Dumbbell)",
+        "sessions": 5,
+        "first_date": "Nov 12",
+        "latest_date": "Dec 16",
+        "first_set": "60×13",
+        "latest_set": "75×9",
+        "peak_set": "75×9",
+        "first_e1rm": 86.0,
+        "latest_e1rm": 97.5,
+        "e1rm_delta_pct": 13.4,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Hip Abduction (Machine)",
+        "sessions": 5,
+        "first_date": "Nov 06",
+        "latest_date": "Dec 08",
+        "first_set": "40×12",
+        "latest_set": "40×8",
+        "peak_set": "40×12",
+        "first_e1rm": 56.0,
+        "latest_e1rm": 50.7,
+        "e1rm_delta_pct": -9.5,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Incline Chest Press (Machine)",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "70×8",
+        "latest_set": "70×10",
+        "peak_set": "70×10",
+        "first_e1rm": 88.7,
+        "latest_e1rm": 93.3,
+        "e1rm_delta_pct": 5.3,
+        "min_reps": 5,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Lateral Raise (Machine)",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "30×11",
+        "latest_set": "30×8",
+        "peak_set": "40×8",
+        "first_e1rm": 41.0,
+        "latest_e1rm": 38.0,
+        "e1rm_delta_pct": -7.3,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Preacher Curl (Machine)",
+        "sessions": 5,
+        "first_date": "Nov 08",
+        "latest_date": "Dec 10",
+        "first_set": "20×12",
+        "latest_set": "25×8",
+        "peak_set": "25×9",
+        "first_e1rm": 28.0,
+        "latest_e1rm": 31.7,
+        "e1rm_delta_pct": 13.1,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Reverse Curl (Cable)",
+        "sessions": 5,
+        "first_date": "Nov 08",
+        "latest_date": "Dec 10",
+        "first_set": "15×11",
+        "latest_set": "20×9",
+        "peak_set": "20×9",
+        "first_e1rm": 20.5,
+        "latest_e1rm": 26.0,
+        "e1rm_delta_pct": 26.8,
+        "min_reps": 8,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Romanian Deadlift (Smith Machine)",
+        "sessions": 5,
+        "first_date": "Nov 12",
+        "latest_date": "Dec 16",
+        "first_set": "73×8",
+        "latest_set": "83×6",
+        "peak_set": "73×11",
+        "first_e1rm": 92.5,
+        "latest_e1rm": 99.6,
+        "e1rm_delta_pct": 7.7,
+        "min_reps": 5,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Seated Cable Row - V Grip (Cable)",
+        "sessions": 5,
+        "first_date": "Nov 07",
+        "latest_date": "Dec 09",
+        "first_set": "45×9",
+        "latest_set": "50×8",
+        "peak_set": "45×14",
+        "first_e1rm": 58.5,
+        "latest_e1rm": 63.3,
+        "e1rm_delta_pct": 8.3,
+        "min_reps": 7,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Single Leg Extensions",
+        "sessions": 5,
+        "first_date": "Nov 06",
+        "latest_date": "Dec 08",
+        "first_set": "32×21",
+        "latest_set": "54×12",
+        "peak_set": "54×12",
+        "first_e1rm": 54.4,
+        "latest_e1rm": 75.6,
+        "e1rm_delta_pct": 39.0,
+        "min_reps": 10,
+        "overshoot": false,
+        "status": "GAINING"
+      },
+      {
+        "exercise": "Standing Leg Curls",
+        "sessions": 5,
+        "first_date": "Nov 08",
+        "latest_date": "Dec 10",
+        "first_set": "28×7",
+        "latest_set": "24×7",
+        "peak_set": "28×7",
+        "first_e1rm": 34.5,
+        "latest_e1rm": 29.6,
+        "e1rm_delta_pct": -14.3,
+        "min_reps": 6,
+        "overshoot": false,
+        "status": "REGRESSING"
+      },
+      {
+        "exercise": "Triceps Kickback (Cable)",
+        "sessions": 5,
+        "first_date": "Nov 08",
+        "latest_date": "Dec 10",
+        "first_set": "28×9",
+        "latest_set": "28×9",
+        "peak_set": "28×10",
+        "first_e1rm": 36.4,
+        "latest_e1rm": 36.4,
+        "e1rm_delta_pct": 0.0,
+        "min_reps": 8,
+        "overshoot": false,
+        "status": "STALLED"
+      },
+      {
+        "exercise": "Bulgarian Split Squat (Dumbbell)",
+        "sessions": 2,
+        "first_date": "Nov 30",
+        "latest_date": "Dec 08",
+        "first_set": "10×10",
+        "latest_set": "12.5×10",
+        "peak_set": "12.5×10",
+        "first_e1rm": 13.3,
+        "latest_e1rm": 16.7,
+        "e1rm_delta_pct": 25.0,
+        "min_reps": 9,
+        "overshoot": false,
+        "status": "GAINING"
+      }
+    ],
+    "isolation_overshoots": [
+      "Preacher Curl (Dumbbell) (25×4, min 4 reps)",
+      "Seated Incline Curl (Dumbbell) (25×8, min 4 reps)",
+      "Single Arm Tricep Extension (Dumbbell) (20×5, min 4 reps)",
+      "Single Arm Triceps Pushdown (Cable) (54×4, min 3 reps)"
+    ],
+    "total_csv_rows": 8210
+  },
+  "recommendations": {
+    "diet": [
+      {
+        "tag": "CUT PACE",
+        "severity": "good",
+        "title": "On-Track Deficit Rate (-0.15 kg/wk vs W1)",
+        "body": "7-day rolling weight is 73.41 kg (-0.95 kg vs W1 avg 74.36 kg over 6.4 wks; cycle low 72.30 kg on Dec 10). A -0.25 to -0.45 kg/wk clip preserves lean tissue while keeping gym e1RMs climbing. Hold ~1,900–2,050 kcal on normal training days rather than panic-dropping below 1,600 kcal."
+      },
+      {
+        "tag": "SICK / BOUNCE",
+        "severity": "warn",
+        "title": "Post-Weekend Water Bounce & Sick-Day Protein Floor",
+        "body": "W7 Mon bounced to 74.34 kg after W6 Thu–Sun ('drank' / 'RL'), then dropped straight back to 72.9 kg by Wed despite a sick Tue (1,660 kcal, 7,918 steps) and 105g protein Wed. Your trailing 7D protein dipped to 146g (1.99 g/kg). During illness or water-retention rebounds, never slash protein below 2.0 g/kg (~150g/day) — keep whey/egg whites locked even if carbs drop."
+      },
+      {
+        "tag": "CARDIO AUDIT",
+        "severity": "alert",
+        "title": "120m Cardio + 12 Days ≥20k Steps = Systemic Fatigue Risk",
+        "body": "Your nutrition sheet stacks 60m fasted walking + 60m post-gym cardio (110–120 bpm) + 14k steps, and your log shows 12 days ≥20k steps (peaking at 25,080 steps) plus 8 × 60m incline sessions ('dyin on the breadmill'). Trimming post-gym cardio to 30–40m on heavy leg/upper days while holding 14k–16k total steps preserves local quad/pressing recovery without stalling fat loss."
+      },
+      {
+        "tag": "MACRO SWAP",
+        "severity": "warn",
+        "title": "Soya Chunks Swap Adds ~33g Hidden Carbs (+100 kcal)",
+        "body": "Dinner allows swapping 150g cooked chicken breast for 100g dry soya chunks — which logged a +33g carb surprise on W4 Tue ('forgot soya chunks got carbs'). 100g dry soya chunks delivers ~52g P / ~33g C / ~345 kcal vs ~46g P / 0g C / ~248 kcal in 150g chicken. Whenever you run the soya swap, pull 90–100g cooked white rice from Dinner so daily calories stay flat."
+      }
+    ],
+    "training": [
+      {
+        "tag": "VOLUME GAP",
+        "severity": "alert",
+        "title": "Under-Dosed Lower Body: Quads 5.2/wk & Calves 3.2/wk",
+        "body": "Per Pelland et al. (2026) fractional accounting (1.0 direct + 0.5 indirect), your actual 12-week volume averages only 5.2 fractional sets/wk for Quads (target 10–14) and 3.2 sets/wk for Calves (target 8–12), while Back (14.6/wk) and Biceps (11.6/wk) sit comfortably inside the optimal band. Add +2 working sets to D1/D5 quad work and apply lengthened partials beyond failure on Smith calf raises (Goli et al., 2026) to double per-set calf ROI."
+      },
+      {
+        "tag": "CUT STALLS",
+        "severity": "warn",
+        "title": "Press & Rear-Delt Stalls: Incline Smith (48×8 → 48×7 (-2.6%)) & Rear Delt Fly (45×9 → 40×7 (-15.7%))",
+        "body": "Cut-phase Hevy logs (Nov 2 onward) show 15+ lifts gaining strongly (+11% to +39% e1RM), but Incline Smith Press (48×8 → 48×7 (-2.6%)) and Rear Delt Reverse Fly (45×9 → 40×7 (-15.7%)) have flatlined/slipped under cumulative cardio fatigue. Run a 1-session top-set deload (-10% load, crisp 8–10 reps at 1–2 RIR) on Incline Smith and anchor Rear Delt Fly at 10–14 clean reps with zero scapular heave."
+      },
+      {
+        "tag": "REP OVERSHOOT",
+        "severity": "warn",
+        "title": "4-Rep Load Overshoots on Arm Isolations",
+        "body": "Cut-phase logs flag 3–4 rep grind sets on isolation movements programmed for 8–12 reps: Preacher Curl DB (25×4), Single Arm Triceps Pushdown (54×4, min 3 reps), Seated Incline Curl (min 4 reps), and Single Arm Tricep Ext DB (min 4 reps). Drop load 10–15% on these isolations so every working set lands cleanly inside 8–12 reps at 1 RIR — same mechanical tension, far less elbow tendon tax."
+      },
+      {
+        "tag": "PLAN BUG",
+        "severity": "alert",
+        "title": "Missing Prescription: Day 1 Tricep Overhead Extension",
+        "body": "Row 11 on `DAY1- chest starts` lists 'Tricep overhead extension' with completely blank Sets, Rest, Reps, and Notes (and zero form link). Confirm with coach Yash or lock in a clean default: 2–3 working sets × 10–12 reps (90s rest, full stretched-position pause) to capitalize on long-head stretch-mediated hypertrophy."
+      }
+    ]
+  },
+  "literature": [
+    {
+      "id": "pelland-2026",
+      "citation": "Pelland, Remmert, Robinson, Hinson & Zourdos · Sports Medicine (Feb 2026)",
+      "title": "The Resistance Training Dose-Response: Meta-Regressions on Weekly Volume & Frequency",
+      "badge": "META-REGRESSION · 67 STUDIES",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pelland+Resistance+Training+Dose+Response+Sports+Medicine",
+      "what_they_did": "Quantified the continuous dose-response relationships between weekly resistance training set volume, weekly training frequency, muscle hypertrophy, and maximal strength gains — while rigorously testing how indirect compound sets should be counted.",
+      "how_they_did_it": "Ran multi-level Bayesian meta-regressions across 67 peer-reviewed studies (2,058 participants; 79.1% male, mean age 25.2 yrs). Compared three set-accounting models: Direct-only (indirect = 0), Total (indirect = 1.0), and Fractional (direct = 1.0, indirect = 0.5).",
+      "results": "100% posterior probability that higher weekly volume increases both hypertrophy and strength, following a smooth diminishing-returns curve (steepest ROI on initial sets, continuing upward at higher volumes). The Fractional model (1.0 direct + 0.5 indirect) had the strongest statistical fit. Crucially, frequency showed negligible independent hypertrophy benefit when volume was equated, but 100% probability of improving strength (flattening past ~3–4x/wk).",
+      "conclusion": "Total weekly fractional volume is the primary lever for muscle growth, whereas higher frequency mainly benefits neurological strength expression. Counting compound overlaps as 0.5 sets avoids both under-counting arms/delts and over-prescribing fatiguing junk volume.",
+      "applied_to_plan": "Directly powers our 12W Fractional Volume Audit on this page: your Back (14.6/wk) and Biceps (11.6/wk) are right in the high-ROI zone, while Quads (5.2/wk) and Calves (3.2/wk) are leaving steep 'cheap-set' growth on the table. Adding 4–5 weekly sets to Quads/Calves yields far more tissue retention on your cut than adding extra back or bicep work."
+    },
+    {
+      "id": "goli-2026",
+      "citation": "Goli, Attarieh, Nunes, Khani, Negahdar, Fashi & Ahmadizad · Int J Exerc Sci 19(4):4003 (2026) · PMC13075556",
+      "title": "Partial Repetitions Beyond Momentary Failure in Volume-Load-Equated Calf-Raise Training",
+      "badge": "RCT · PMC13075556",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13075556/",
+      "what_they_did": "Tested whether extending traditional full-ROM sets with lengthened partial repetitions immediately after hitting momentary failure enhances gastrocnemius hypertrophy when total volume-load is equated.",
+      "how_they_did_it": "10-week within-subject unilateral RCT in 16 young men performing standing calf raises 2x/wk. Leg A (MF) performed 4–6 traditional full-ROM sets to failure; Leg B (PBF) performed half as many sets (2–3 sets) to full-ROM failure, immediately followed by stretched/dorsiflexed partial reps to a second failure, matching total volume-load between legs. Muscle thickness was measured via ultrasound.",
+      "results": "Both protocols produced equivalent total medial and lateral gastrocnemius hypertrophy (~8% thickness increase over 10 weeks). However, on a per-set basis, Partials Beyond Failure (PBF) was 2× more efficient (+0.16% growth per set vs +0.08% per set for standard MF).",
+      "conclusion": "Extending sets with lengthened partials past full-ROM failure compresses the same stretched-position mechanical tension and hypertrophy into half the working sets, making it a highly time-efficient tool for stubborn or low-volume muscle groups.",
+      "applied_to_plan": "Your Smith Standing Calf Raises are your lowest-volume group (3.2 sets/wk) and have only nudged +2.8% e1RM during the cut. Instead of adding 20 minutes to already long 70m sessions + 60m cardio, tack 4–6 slow dorsiflexed bottom-half partials onto the end of your last 2 calf sets on D1, D3, and D6."
+    },
+    {
+      "id": "wolf-2025",
+      "citation": "Wolf, Androulakis-Korakakis, Piñero, Nippard, Swinton, Schoenfeld et al. · PeerJ 13:e18904 (Feb 2025)",
+      "title": "Lengthened Partial Repetitions vs Full ROM in Resistance-Trained Individuals",
+      "badge": "TRAINED RCT · n=30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wolf+Lengthened+partial+repetitions+elicit+similar+muscular+adaptations+PeerJ+2025",
+      "what_they_did": "Investigated whether upper-body resistance training using exclusively lengthened partial reps produces superior or equivalent hypertrophy and strength-endurance compared to traditional full-ROM training in already resistance-trained lifters.",
+      "how_they_did_it": "8-week within-participant unilateral RCT in 30 resistance-trained adults (2 sessions/wk, 4 upper-body exercises/session, 4 sets/exercise). One arm trained exclusively with lengthened partials (bottom/stretched half) while the contralateral arm performed full ROM, matching load, sets, and failure proximity. B-mode ultrasound measured elbow flexor/extensor thickness alongside 10RM strength-endurance testing.",
+      "results": "Bayesian analysis showed similar improvements in both muscle thickness and 10RM strength-endurance between lengthened partials and full ROM, with moderate evidence supporting the null hypothesis of equal adaptations in trained populations.",
+      "conclusion": "For experienced lifters, the stretched portion of the lift drives the overwhelming majority of hypertrophic stimulus — both full ROM (with full stretch) and lengthened partials work equally well, so you never need to cut depth short at the bottom.",
+      "applied_to_plan": "On your lagging Incline Smith Press (-2.6% e1RM) and D1 Tricep Overhead Extension / Incline DB Curls, prioritize a controlled 1-second pause at the deepest stretched position rather than chasing heavier partial lockouts (which caused 4-rep overshoots on Preacher Curls & Pushdowns)."
+    },
+    {
+      "id": "coleman-2025",
+      "citation": "Coleman, Androulakis-Korakakis, Wolf, Refalo, Swinton & Schoenfeld · Med Sci Sports Exerc (2025)",
+      "title": "Without Fail: Single-Set Resistance Training to Momentary Failure vs 2-RIR",
+      "badge": "TRAINED RCT · n=42",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Coleman+Without+Fail+Single-Set+Resistance+Training+2025",
+      "what_they_did": "Examined how proximity to failure (0 RIR momentary failure vs 2 RIR) affects hypertrophy, strength, power, and endurance in resistance-trained men and women running a low-volume, time-efficient program.",
+      "how_they_did_it": "8-week parallel-group RCT in 42 resistance-trained adults randomized to either momentary failure (FAIL) or stopping 2 reps shy of failure (2-RIR) on single-set routines across compound and isolation lifts. Assessed biceps, triceps, and quadriceps thickness via ultrasound plus bench/squat strength and CMJ power.",
+      "results": "Both FAIL and 2-RIR drove substantial, statistically meaningful hypertrophy and strength gains even when stepping down from higher prior volumes. Muscle thickness modestly favored FAIL on several ultrasound sites, whereas bench/squat strength and local endurance gains were virtually identical between 0 RIR and 2 RIR.",
+      "conclusion": "Even minimal high-effort sets preserve and grow muscle in trained lifters. Pushing to 0 RIR offers a small hypertrophy edge on low-set isolations, while keeping heavy compounds at 1–2 RIR matches strength retention with far lower systemic fatigue.",
+      "applied_to_plan": "Your cut pairs 70m lifting sessions with 60–120m daily cardio. Keep heavy compounds (Incline Smith, Leg Press, RDL) at 1–2 RIR to protect recovery and strength, and reserve true 0 RIR (plus lengthened partials) strictly for safe machine/cable isolations (Calf Raise, Leg Extension, Pec Fly, Lateral Raise)."
+    }
+  ]
+}
