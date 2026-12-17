@@ -36,6 +36,7 @@ DATA_DIR = GAZETTE_DIR / "data"
 CACHE_DIR = DATA_DIR / "_sbl_cache"
 PAGE3_PATH = DATA_DIR / "page3.json"
 META_CACHE_PATH = CACHE_DIR / "drive_meta.json"
+SNAPSHOT_PATH = CACHE_DIR / "program_snapshot.json"
 
 # Week 1 Monday = Nov 2, 2026 (header cell 46064 was DD/MM parsed as Feb 11)
 WEEK1_MONDAY = dt.date(2026, 11, 2)
@@ -1046,92 +1047,60 @@ def build_recommendations(progress: dict, workout: dict, hevy: dict) -> dict[str
 
     inc_smith = ov_map.get("Incline Bench Press (Smith Machine)")
     rear_delt = ov_map.get("Rear Delt Reverse Fly (Machine)")
-    inc_str = f"{inc_smith['first_set']} → {inc_smith['latest_set']} ({inc_smith['e1rm_delta_pct']:+.1f}%)" if inc_smith else "stalled"
-    rear_str = f"{rear_delt['first_set']} → {rear_delt['latest_set']} ({rear_delt['e1rm_delta_pct']:+.1f}%)" if rear_delt else "regressing"
+    inc_str = f"{inc_smith['first_set']}→{inc_smith['latest_set']} ({inc_smith['e1rm_delta_pct']:+.1f}%)" if inc_smith else "stalled"
+    rear_str = f"{rear_delt['first_set']}→{rear_delt['latest_set']} ({rear_delt['e1rm_delta_pct']:+.1f}%)" if rear_delt else "down"
 
     diet_recs = [
         {
-            "tag": "CUT PACE",
+            "tag": "PACE",
             "severity": "good",
-            "title": f"On-Track Deficit Rate ({k['weekly_rate_kg']:+.2f} kg/wk vs W1)",
-            "body": (
-                f"7-day rolling weight is {k['rolling_7d_kg']:.2f} kg ({k['delta_vs_w1_kg']:+.2f} kg vs W1 avg {k['w1_avg_kg']:.2f} kg over {k['elapsed_weeks']} wks; "
-                f"cycle low {k['cycle_low_kg']:.2f} kg on {k['cycle_low_date']}). A -0.25 to -0.45 kg/wk clip preserves lean tissue while keeping gym e1RMs climbing. "
-                f"Hold ~1,900–2,050 kcal on normal training days rather than panic-dropping below 1,600 kcal."
-            ),
+            "title": f"Cut on track ({k['weekly_rate_kg']:+.2f} kg/wk vs W1)",
+            "body": f"7D avg {k['rolling_7d_kg']:.2f} kg (low {k['cycle_low_kg']:.2f} on {k['cycle_low_date']}). Hold 1,900–2,050 kcal on normal days instead of crash-dropping below 1,600.",
         },
         {
-            "tag": "SICK / BOUNCE",
+            "tag": "PROTEIN",
             "severity": "warn",
-            "title": "Post-Weekend Water Bounce & Sick-Day Protein Floor",
-            "body": (
-                f"W7 Mon bounced to 74.34 kg after W6 Thu–Sun ('drank' / 'RL'), then dropped straight back to 72.9 kg by Wed despite a sick Tue (1,660 kcal, 7,918 steps) "
-                f"and 105g protein Wed. Your trailing 7D protein dipped to {k['avg_protein_7d']}g ({k['protein_g_per_kg']:.2f} g/kg). "
-                f"During illness or water-retention rebounds, never slash protein below 2.0 g/kg (~150g/day) — keep whey/egg whites locked even if carbs drop."
-            ),
+            "title": f"Lock ≥150g protein floor on sick / bounce days (7D: {k['avg_protein_7d']}g = {k['protein_g_per_kg']:.2f} g/kg)",
+            "body": "W7 Mon water bounce (74.34 kg) already cleared to 72.9 kg by Wed, but protein dipped to 105g. Keep whey/egg whites fixed ≥2.0 g/kg.",
         },
         {
-            "tag": "CARDIO AUDIT",
+            "tag": "CARDIO",
             "severity": "alert",
-            "title": f"120m Cardio + {k['steps_20k_days']} Days ≥20k Steps = Systemic Fatigue Risk",
-            "body": (
-                f"Your nutrition sheet stacks 60m fasted walking + 60m post-gym cardio (110–120 bpm) + 14k steps, and your log shows {k['steps_20k_days']} days ≥20k steps "
-                f"(peaking at 25,080 steps) plus {k['cardio_60m_days']} × 60m incline sessions ('dyin on the breadmill'). "
-                f"Trimming post-gym cardio to 30–40m on heavy leg/upper days while holding 14k–16k total steps preserves local quad/pressing recovery without stalling fat loss."
-            ),
+            "title": f"Audit 120m cardio + {k['steps_20k_days']} days ≥20k steps",
+            "body": f"{k['cardio_60m_days']}× 60m incline days + 25k peaks risk leg/press fatigue. Cap post-gym cardio at 30–40m on heavy days while holding 14k–16k steps.",
         },
         {
-            "tag": "MACRO SWAP",
+            "tag": "SOYA SWAP",
             "severity": "warn",
-            "title": "Soya Chunks Swap Adds ~33g Hidden Carbs (+100 kcal)",
-            "body": (
-                "Dinner allows swapping 150g cooked chicken breast for 100g dry soya chunks — which logged a +33g carb surprise on W4 Tue ('forgot soya chunks got carbs'). "
-                "100g dry soya chunks delivers ~52g P / ~33g C / ~345 kcal vs ~46g P / 0g C / ~248 kcal in 150g chicken. "
-                "Whenever you run the soya swap, pull 90–100g cooked white rice from Dinner so daily calories stay flat."
-            ),
+            "title": "100g dry soya chunks adds +33g carbs (+100 kcal) vs chicken",
+            "body": "When swapping dinner chicken for soya chunks, pull 90–100g cooked white rice so daily calories stay flat.",
         },
     ]
 
     training_recs = [
         {
-            "tag": "VOLUME GAP",
+            "tag": "VOLUME",
             "severity": "alert",
-            "title": f"Under-Dosed Lower Body: Quads {vol_map.get('Quads', 0)}/wk & Calves {vol_map.get('Calves', 0)}/wk",
-            "body": (
-                f"Per Pelland et al. (2026) fractional accounting (1.0 direct + 0.5 indirect), your actual 12-week volume averages only "
-                f"{vol_map.get('Quads', 0)} fractional sets/wk for Quads (target 10–14) and {vol_map.get('Calves', 0)} sets/wk for Calves (target 8–12), "
-                f"while Back ({vol_map.get('Back (Lats & Upper)', 0)}/wk) and Biceps ({vol_map.get('Biceps', 0)}/wk) sit comfortably inside the optimal band. "
-                f"Add +2 working sets to D1/D5 quad work and apply lengthened partials beyond failure on Smith calf raises (Goli et al., 2026) to double per-set calf ROI."
-            ),
+            "title": f"Under-dosed legs: Quads {vol_map.get('Quads', 0)}/wk & Calves {vol_map.get('Calves', 0)}/wk",
+            "body": "Pelland (2026) fractional audit: add +2 quad sets on D1/D5 and tack 4–6 stretched partials past failure on Smith calves (Goli 2026).",
         },
         {
-            "tag": "CUT STALLS",
+            "tag": "STALLS",
             "severity": "warn",
-            "title": f"Press & Rear-Delt Stalls: Incline Smith ({inc_str}) & Rear Delt Fly ({rear_str})",
-            "body": (
-                f"Cut-phase Hevy logs (Nov 2 onward) show 15+ lifts gaining strongly (+11% to +39% e1RM), but Incline Smith Press ({inc_str}) "
-                f"and Rear Delt Reverse Fly ({rear_str}) have flatlined/slipped under cumulative cardio fatigue. "
-                f"Run a 1-session top-set deload (-10% load, crisp 8–10 reps at 1–2 RIR) on Incline Smith and anchor Rear Delt Fly at 10–14 clean reps with zero scapular heave."
-            ),
+            "title": f"Incline Smith ({inc_str}) & Rear Delt Fly ({rear_str})",
+            "body": "Take a 1-session -10% crisp reset (8–10 reps @ 1–2 RIR) on Incline Smith; keep Rear Delt Fly strict at 10–14 reps.",
         },
         {
-            "tag": "REP OVERSHOOT",
+            "tag": "≤4R GRIND",
             "severity": "warn",
-            "title": "4-Rep Load Overshoots on Arm Isolations",
-            "body": (
-                "Cut-phase logs flag 3–4 rep grind sets on isolation movements programmed for 8–12 reps: "
-                "Preacher Curl DB (25×4), Single Arm Triceps Pushdown (54×4, min 3 reps), Seated Incline Curl (min 4 reps), and Single Arm Tricep Ext DB (min 4 reps). "
-                "Drop load 10–15% on these isolations so every working set lands cleanly inside 8–12 reps at 1 RIR — same mechanical tension, far less elbow tendon tax."
-            ),
+            "title": "Drop 10–15% on 4-rep arm isolation overshoots",
+            "body": "Preacher Curl DB (25×4), Single Arm Pushdown (54×4), Incline Curl & Tricep Ext DB hit 3–4 reps. Bring back into 8–12 reps @ 1 RIR.",
         },
         {
             "tag": "PLAN BUG",
             "severity": "alert",
-            "title": "Missing Prescription: Day 1 Tricep Overhead Extension",
-            "body": (
-                "Row 11 on `DAY1- chest starts` lists 'Tricep overhead extension' with completely blank Sets, Rest, Reps, and Notes (and zero form link). "
-                "Confirm with coach Yash or lock in a clean default: 2–3 working sets × 10–12 reps (90s rest, full stretched-position pause) to capitalize on long-head stretch-mediated hypertrophy."
-            ),
+            "title": "D1 Tricep Overhead Extension is blank in sheet",
+            "body": "Row 11 has no sets/reps/rest. Confirm with coach or default to 2–3 × 10–12 (90s rest, stretched pause).",
         },
     ]
 
@@ -1140,27 +1109,154 @@ def build_recommendations(progress: dict, workout: dict, hevy: dict) -> dict[str
 
 def build_hevy_hackathon() -> dict[str, Any]:
     return {
-        "kicker": "BREAKING SPECIAL DISPATCH · DEVELOPER BOUNTY",
-        "headline": "HEVY LABS €11,000 HACKATHON OPENS — 'BUILD THE THING YOU WISH HEVY HAD'",
-        "prize_pool": "€11,000 (up to €5,000/project across 8 categories)",
+        "kicker": "HEVY LABS €11,000 HACKATHON · WHAT IT IS & HOW TO SHIP",
+        "headline": "BUILD THE THING YOU WISH HEVY HAD — €11K POOL (HEVY PRO WAIVED)",
+        "prize_pool": "€11,000 (max €5,000 / project across up to 3 awards)",
         "window": "Dec 16, 2026 – Jan 16, 2027 (23:59 PST)",
         "winners_date": "Jan 20, 2027",
-        "summary": (
-            "Hevy just opened Hevy Labs with €11,000 in prizes across 8 categories (main categories + Community Choice + Staff Favorite). "
-            "Existing projects are eligible, shared judge-testable apps authenticate via Hevy OAuth (read-workout scope), and personal prototypes can use the Hevy Pro API (api.hevyapp.com/v1/workouts with api-key header)."
-        ),
-        "pitch_angle": (
-            "SBL × HEVY IRON SCIENCE ENGINE: Turn our live Page 3 analytics engine into a public Hevy OAuth web app — "
-            "'Cut-Phase Progressive Overload & Pelland Fractional Volume Auditor'. Lifters log in with Hevy OAuth, pick their cut/bulk start date (eliminating pre-phase gym/stack unit noise), "
-            "and instantly get: (1) Pelland et al. (2026) fractional weekly set volume (1.0 direct + 0.5 indirect) vs evidence-based bands, "
-            "(2) phase-filtered e1RM progression + automatic 4-rep isolation overshoot detector, and (3) a 15-second shareable broadsheet progress card."
-        ),
+        "best_category": "Best Insight (or Best Data Visualization) + Auto-entered in Staff Favorite & Community Choice",
+        "categories": [
+            "Best Insight (actionable block decisions — OUR #1 PICK)",
+            "Best Data Visualization (broadsheet telemetry UI)",
+            "Best Utility · Best Niche Solution · Best AI & Agents · Funniest Idea",
+            "Auto Awards: Staff Favorite (craft) + Community Choice (most unique OAuth users — not votes!)",
+        ],
+        "steps": [
+            {
+                "step": "01 · OAUTH APP",
+                "title": "Register at developers.hevy.com (Pro fee waived during contest)",
+                "detail": "Create an OAuth app → copy client_id & client_secret, set redirect_uri. Instant 10 test accounts; request public review early so unlimited users can connect for Community Choice.",
+            },
+            {
+                "step": "02 · BACKEND",
+                "title": "Deploy tiny serverless OAuth proxy (Vercel / Cloudflare Workers)",
+                "detail": "Redirect to hevy.com/oauth/authorize → server POST hevy.com/api/token (keep client_secret off frontend) → GET api.hevyapp.com/v1/workouts with Bearer token & minimal read-workout scope.",
+            },
+            {
+                "step": "03 · PRODUCT",
+                "title": "Ship 'Iron Science Auditor' using our Page 3 engine",
+                "detail": "User connects Hevy + picks cut/bulk start date → gets Pelland (2026) Fractional Sets/Wk, phase-filtered e1RM overload, ≤4R isolation overshoot alerts, and a 1-click Broadsheet Share Card (plus CSV/Demo mode).",
+            },
+            {
+                "step": "04 · SUBMIT & GROW",
+                "title": "Submit on hevyapp.com/labs by Jan 16 + launch 15s trailer",
+                "detail": "Follow Promotion Guide: 10–15s vertical clip (0–3s hook, 3–7s live app, 7–10s link) on r/Hevy, X (@hevyapp), & Discord to stack unique OAuth connects. Hard rule: never train AI on Hevy user data.",
+            },
+        ],
         "links": [
             {"label": "Hevy Labs Portal", "url": "https://www.hevyapp.com/labs/"},
+            {"label": "Developer Portal (OAuth)", "url": "https://developers.hevy.com/"},
             {"label": "Official Rules", "url": "https://www.hevyapp.com/labs/rules/"},
             {"label": "Promotion Guide", "url": "https://www.hevyapp.com/labs/promotion-guide/"},
             {"label": "Hevy Discord", "url": "https://discord.gg/AresedXFSe"},
         ],
+    }
+
+
+def compute_program_changes(
+    workout: dict[str, Any],
+    nutrition: dict[str, Any],
+    drive_info: dict[str, dict[str, Any]],
+) -> dict[str, Any]:
+    """Compare current workout & nutrition sheets against saved snapshot; report ONLY real diffs."""
+    cur_snap = {
+        "workout_mod": drive_info["workout_plan"].get("modified_time", ""),
+        "nutrition_mod": drive_info["nutrition_plan"].get("modified_time", ""),
+        "workout": {
+            d["code"]: {
+                ex["name"].strip().lower(): {
+                    "name": ex["name"],
+                    "sets": ex["sets"],
+                    "reps": ex["reps"],
+                    "rest": ex["rest"],
+                    "notes": ex["notes"],
+                    "logged": ex["logged"],
+                }
+                for ex in d.get("exercises", [])
+            }
+            for d in workout.get("days", [])
+        },
+        "nutrition": {
+            "meals": {m["slot"]: {"items": m["items"], "swap": m["swap"]} for m in nutrition.get("meals", [])},
+            "supplements": {s["timing"]: s["items"] for s in nutrition.get("supplements", [])},
+        },
+    }
+
+    prev_snap: dict[str, Any] = {}
+    if SNAPSHOT_PATH.exists():
+        try:
+            prev_snap = json.loads(SNAPSHOT_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            prev_snap = {}
+
+    changes: list[dict[str, str]] = []
+    if prev_snap:
+        # Diff workout exercises
+        prev_w = prev_snap.get("workout", {})
+        cur_w = cur_snap["workout"]
+        for day_code, ex_map in cur_w.items():
+            old_map = prev_w.get(day_code, {})
+            for k, ex in ex_map.items():
+                if k not in old_map:
+                    changes.append({
+                        "source": "WORKOUT",
+                        "scope": day_code,
+                        "kind": "ADDED",
+                        "detail": f"Added {ex['name']} ({ex['sets']}×{ex['reps']}, {ex['rest']})",
+                    })
+                else:
+                    old = old_map[k]
+                    diffs = []
+                    for field in ("sets", "reps", "rest", "notes", "logged"):
+                        if old.get(field) != ex.get(field):
+                            diffs.append(f"{field}: {old.get(field) or '—'} → {ex.get(field) or '—'}")
+                    if diffs:
+                        changes.append({
+                            "source": "WORKOUT",
+                            "scope": day_code,
+                            "kind": "MODIFIED",
+                            "detail": f"{ex['name']}: " + "; ".join(diffs),
+                        })
+            for k, old in old_map.items():
+                if k not in ex_map:
+                    changes.append({
+                        "source": "WORKOUT",
+                        "scope": day_code,
+                        "kind": "REMOVED",
+                        "detail": f"Removed {old['name']}",
+                    })
+
+        # Diff nutrition meals & supplements
+        prev_n = prev_snap.get("nutrition", {})
+        for slot, m in cur_snap["nutrition"]["meals"].items():
+            old_m = prev_n.get("meals", {}).get(slot)
+            if not old_m:
+                changes.append({"source": "NUTRITION", "scope": slot, "kind": "ADDED", "detail": m["items"]})
+            elif old_m.get("items") != m["items"] or old_m.get("swap") != m["swap"]:
+                changes.append({"source": "NUTRITION", "scope": slot, "kind": "MODIFIED", "detail": f"Updated: {m['items']}"})
+        for timing, txt in cur_snap["nutrition"]["supplements"].items():
+            old_txt = prev_n.get("supplements", {}).get(timing)
+            if old_txt is None:
+                changes.append({"source": "NUTRITION", "scope": timing, "kind": "ADDED", "detail": txt})
+            elif old_txt != txt:
+                changes.append({"source": "NUTRITION", "scope": timing, "kind": "MODIFIED", "detail": f"Updated: {txt}"})
+
+    # Always persist latest snapshot so future edits by coach Yash show up immediately
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    SNAPSHOT_PATH.write_text(json.dumps(cur_snap, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    # Compact active flags worth keeping visible even when 0 sheet edits occurred
+    active_flags = [
+        {"tag": "PLAN GAP", "severity": "alert", "text": f"Missing prescription: {', '.join(workout.get('flagged_incomplete', [])) or 'None'}"},
+        {"tag": "SOYA SWAP", "severity": "warn", "text": "Dinner 100g dry soya chunks swap adds +33g carbs (~100 kcal) — pull ~95g cooked rice"},
+    ]
+
+    return {
+        "has_changes": len(changes) > 0,
+        "change_count": len(changes),
+        "baseline_initialized": not bool(prev_snap),
+        "changes": changes,
+        "active_flags": active_flags,
     }
 
 
@@ -1363,6 +1459,7 @@ def build_page3(use_cached: bool = False) -> None:
         "hevy_logbook": hevy["summary"].get("working_sets", 0),
     }
     sync_ledger = build_sync_ledger(drive_info, prev_page, counts)
+    program_changes = compute_program_changes(workout, nutrition, drive_info)
     recs = build_recommendations(progress, workout, hevy)
     hackathon = build_hevy_hackathon()
     literature = build_literature_desk(progress, hevy)
@@ -1404,6 +1501,7 @@ def build_page3(use_cached: bool = False) -> None:
         "hackathon": hackathon,
         "progress": progress,
         "sync_ledger": sync_ledger,
+        "program_changes": program_changes,
         "workout_plan": workout,
         "nutrition_plan": nutrition,
         "hevy": hevy,

@@ -6,7 +6,7 @@
   "channel_badge": "W7/W24 CUT · HEVY 12W LIVE · 4 DRIVE SOURCES",
   "edition_date": "Thursday, December 17, 2026",
   "edition_number": "PAGE 3 · WEEK 7 OF 24",
-  "updated_at": "2026-12-17 20:08 IST",
+  "updated_at": "2026-12-17 20:33 IST",
   "headline": "7-DAY AVG HITS 73.41 KG (-0.95 KG VS W1) AS CUT-PHASE LIFTS SURGE UP TO +39%",
   "subheadline": "Cycle low 72.30 kg (Dec 10) · -0.15 kg/wk cut rate · 46 Hevy sessions (280,622 kg tonnage) over the last 12 weeks · Quads & Calves flagged under-dosed by Pelland et al. (2026) fractional accounting.",
   "ticker_items": [
@@ -44,17 +44,48 @@
     "cardio_60m_days": 8
   },
   "hackathon": {
-    "kicker": "BREAKING SPECIAL DISPATCH · DEVELOPER BOUNTY",
-    "headline": "HEVY LABS €11,000 HACKATHON OPENS — 'BUILD THE THING YOU WISH HEVY HAD'",
-    "prize_pool": "€11,000 (up to €5,000/project across 8 categories)",
+    "kicker": "HEVY LABS €11,000 HACKATHON · WHAT IT IS & HOW TO SHIP",
+    "headline": "BUILD THE THING YOU WISH HEVY HAD — €11K POOL (HEVY PRO WAIVED)",
+    "prize_pool": "€11,000 (max €5,000 / project across up to 3 awards)",
     "window": "Dec 16, 2026 – Jan 16, 2027 (23:59 PST)",
     "winners_date": "Jan 20, 2027",
-    "summary": "Hevy just opened Hevy Labs with €11,000 in prizes across 8 categories (main categories + Community Choice + Staff Favorite). Existing projects are eligible, shared judge-testable apps authenticate via Hevy OAuth (read-workout scope), and personal prototypes can use the Hevy Pro API (api.hevyapp.com/v1/workouts with api-key header).",
-    "pitch_angle": "SBL × HEVY IRON SCIENCE ENGINE: Turn our live Page 3 analytics engine into a public Hevy OAuth web app — 'Cut-Phase Progressive Overload & Pelland Fractional Volume Auditor'. Lifters log in with Hevy OAuth, pick their cut/bulk start date (eliminating pre-phase gym/stack unit noise), and instantly get: (1) Pelland et al. (2026) fractional weekly set volume (1.0 direct + 0.5 indirect) vs evidence-based bands, (2) phase-filtered e1RM progression + automatic 4-rep isolation overshoot detector, and (3) a 15-second shareable broadsheet progress card.",
+    "best_category": "Best Insight (or Best Data Visualization) + Auto-entered in Staff Favorite & Community Choice",
+    "categories": [
+      "Best Insight (actionable block decisions — OUR #1 PICK)",
+      "Best Data Visualization (broadsheet telemetry UI)",
+      "Best Utility · Best Niche Solution · Best AI & Agents · Funniest Idea",
+      "Auto Awards: Staff Favorite (craft) + Community Choice (most unique OAuth users — not votes!)"
+    ],
+    "steps": [
+      {
+        "step": "01 · OAUTH APP",
+        "title": "Register at developers.hevy.com (Pro fee waived during contest)",
+        "detail": "Create an OAuth app → copy client_id & client_secret, set redirect_uri. Instant 10 test accounts; request public review early so unlimited users can connect for Community Choice."
+      },
+      {
+        "step": "02 · BACKEND",
+        "title": "Deploy tiny serverless OAuth proxy (Vercel / Cloudflare Workers)",
+        "detail": "Redirect to hevy.com/oauth/authorize → server POST hevy.com/api/token (keep client_secret off frontend) → GET api.hevyapp.com/v1/workouts with Bearer token & minimal read-workout scope."
+      },
+      {
+        "step": "03 · PRODUCT",
+        "title": "Ship 'Iron Science Auditor' using our Page 3 engine",
+        "detail": "User connects Hevy + picks cut/bulk start date → gets Pelland (2026) Fractional Sets/Wk, phase-filtered e1RM overload, ≤4R isolation overshoot alerts, and a 1-click Broadsheet Share Card (plus CSV/Demo mode)."
+      },
+      {
+        "step": "04 · SUBMIT & GROW",
+        "title": "Submit on hevyapp.com/labs by Jan 16 + launch 15s trailer",
+        "detail": "Follow Promotion Guide: 10–15s vertical clip (0–3s hook, 3–7s live app, 7–10s link) on r/Hevy, X (@hevyapp), & Discord to stack unique OAuth connects. Hard rule: never train AI on Hevy user data."
+      }
+    ],
     "links": [
       {
         "label": "Hevy Labs Portal",
         "url": "https://www.hevyapp.com/labs/"
+      },
+      {
+        "label": "Developer Portal (OAuth)",
+        "url": "https://developers.hevy.com/"
       },
       {
         "label": "Official Rules",
@@ -1359,6 +1390,24 @@
       "live_synced": false
     }
   ],
+  "program_changes": {
+    "has_changes": false,
+    "change_count": 0,
+    "baseline_initialized": true,
+    "changes": [],
+    "active_flags": [
+      {
+        "tag": "PLAN GAP",
+        "severity": "alert",
+        "text": "Missing prescription: D1: Tricep overhead extension"
+      },
+      {
+        "tag": "SOYA SWAP",
+        "severity": "warn",
+        "text": "Dinner 100g dry soya chunks swap adds +33g carbs (~100 kcal) — pull ~95g cooked rice"
+      }
+    ]
+  },
   "workout_plan": {
     "split_name": "8-Day Rotating Full-Body × Hybrid Split (5 Train / 3 Rest)",
     "training_days": 5,
@@ -2712,54 +2761,54 @@
   "recommendations": {
     "diet": [
       {
-        "tag": "CUT PACE",
+        "tag": "PACE",
         "severity": "good",
-        "title": "On-Track Deficit Rate (-0.15 kg/wk vs W1)",
-        "body": "7-day rolling weight is 73.41 kg (-0.95 kg vs W1 avg 74.36 kg over 6.4 wks; cycle low 72.30 kg on Dec 10). A -0.25 to -0.45 kg/wk clip preserves lean tissue while keeping gym e1RMs climbing. Hold ~1,900–2,050 kcal on normal training days rather than panic-dropping below 1,600 kcal."
+        "title": "Cut on track (-0.15 kg/wk vs W1)",
+        "body": "7D avg 73.41 kg (low 72.30 on Dec 10). Hold 1,900–2,050 kcal on normal days instead of crash-dropping below 1,600."
       },
       {
-        "tag": "SICK / BOUNCE",
+        "tag": "PROTEIN",
         "severity": "warn",
-        "title": "Post-Weekend Water Bounce & Sick-Day Protein Floor",
-        "body": "W7 Mon bounced to 74.34 kg after W6 Thu–Sun ('drank' / 'RL'), then dropped straight back to 72.9 kg by Wed despite a sick Tue (1,660 kcal, 7,918 steps) and 105g protein Wed. Your trailing 7D protein dipped to 146g (1.99 g/kg). During illness or water-retention rebounds, never slash protein below 2.0 g/kg (~150g/day) — keep whey/egg whites locked even if carbs drop."
+        "title": "Lock ≥150g protein floor on sick / bounce days (7D: 146g = 1.99 g/kg)",
+        "body": "W7 Mon water bounce (74.34 kg) already cleared to 72.9 kg by Wed, but protein dipped to 105g. Keep whey/egg whites fixed ≥2.0 g/kg."
       },
       {
-        "tag": "CARDIO AUDIT",
+        "tag": "CARDIO",
         "severity": "alert",
-        "title": "120m Cardio + 12 Days ≥20k Steps = Systemic Fatigue Risk",
-        "body": "Your nutrition sheet stacks 60m fasted walking + 60m post-gym cardio (110–120 bpm) + 14k steps, and your log shows 12 days ≥20k steps (peaking at 25,080 steps) plus 8 × 60m incline sessions ('dyin on the breadmill'). Trimming post-gym cardio to 30–40m on heavy leg/upper days while holding 14k–16k total steps preserves local quad/pressing recovery without stalling fat loss."
+        "title": "Audit 120m cardio + 12 days ≥20k steps",
+        "body": "8× 60m incline days + 25k peaks risk leg/press fatigue. Cap post-gym cardio at 30–40m on heavy days while holding 14k–16k steps."
       },
       {
-        "tag": "MACRO SWAP",
+        "tag": "SOYA SWAP",
         "severity": "warn",
-        "title": "Soya Chunks Swap Adds ~33g Hidden Carbs (+100 kcal)",
-        "body": "Dinner allows swapping 150g cooked chicken breast for 100g dry soya chunks — which logged a +33g carb surprise on W4 Tue ('forgot soya chunks got carbs'). 100g dry soya chunks delivers ~52g P / ~33g C / ~345 kcal vs ~46g P / 0g C / ~248 kcal in 150g chicken. Whenever you run the soya swap, pull 90–100g cooked white rice from Dinner so daily calories stay flat."
+        "title": "100g dry soya chunks adds +33g carbs (+100 kcal) vs chicken",
+        "body": "When swapping dinner chicken for soya chunks, pull 90–100g cooked white rice so daily calories stay flat."
       }
     ],
     "training": [
       {
-        "tag": "VOLUME GAP",
+        "tag": "VOLUME",
         "severity": "alert",
-        "title": "Under-Dosed Lower Body: Quads 5.2/wk & Calves 3.2/wk",
-        "body": "Per Pelland et al. (2026) fractional accounting (1.0 direct + 0.5 indirect), your actual 12-week volume averages only 5.2 fractional sets/wk for Quads (target 10–14) and 3.2 sets/wk for Calves (target 8–12), while Back (14.6/wk) and Biceps (11.6/wk) sit comfortably inside the optimal band. Add +2 working sets to D1/D5 quad work and apply lengthened partials beyond failure on Smith calf raises (Goli et al., 2026) to double per-set calf ROI."
+        "title": "Under-dosed legs: Quads 5.2/wk & Calves 3.2/wk",
+        "body": "Pelland (2026) fractional audit: add +2 quad sets on D1/D5 and tack 4–6 stretched partials past failure on Smith calves (Goli 2026)."
       },
       {
-        "tag": "CUT STALLS",
+        "tag": "STALLS",
         "severity": "warn",
-        "title": "Press & Rear-Delt Stalls: Incline Smith (48×8 → 48×7 (-2.6%)) & Rear Delt Fly (45×9 → 40×7 (-15.7%))",
-        "body": "Cut-phase Hevy logs (Nov 2 onward) show 15+ lifts gaining strongly (+11% to +39% e1RM), but Incline Smith Press (48×8 → 48×7 (-2.6%)) and Rear Delt Reverse Fly (45×9 → 40×7 (-15.7%)) have flatlined/slipped under cumulative cardio fatigue. Run a 1-session top-set deload (-10% load, crisp 8–10 reps at 1–2 RIR) on Incline Smith and anchor Rear Delt Fly at 10–14 clean reps with zero scapular heave."
+        "title": "Incline Smith (48×8→48×7 (-2.6%)) & Rear Delt Fly (45×9→40×7 (-15.7%))",
+        "body": "Take a 1-session -10% crisp reset (8–10 reps @ 1–2 RIR) on Incline Smith; keep Rear Delt Fly strict at 10–14 reps."
       },
       {
-        "tag": "REP OVERSHOOT",
+        "tag": "≤4R GRIND",
         "severity": "warn",
-        "title": "4-Rep Load Overshoots on Arm Isolations",
-        "body": "Cut-phase logs flag 3–4 rep grind sets on isolation movements programmed for 8–12 reps: Preacher Curl DB (25×4), Single Arm Triceps Pushdown (54×4, min 3 reps), Seated Incline Curl (min 4 reps), and Single Arm Tricep Ext DB (min 4 reps). Drop load 10–15% on these isolations so every working set lands cleanly inside 8–12 reps at 1 RIR — same mechanical tension, far less elbow tendon tax."
+        "title": "Drop 10–15% on 4-rep arm isolation overshoots",
+        "body": "Preacher Curl DB (25×4), Single Arm Pushdown (54×4), Incline Curl & Tricep Ext DB hit 3–4 reps. Bring back into 8–12 reps @ 1 RIR."
       },
       {
         "tag": "PLAN BUG",
         "severity": "alert",
-        "title": "Missing Prescription: Day 1 Tricep Overhead Extension",
-        "body": "Row 11 on `DAY1- chest starts` lists 'Tricep overhead extension' with completely blank Sets, Rest, Reps, and Notes (and zero form link). Confirm with coach Yash or lock in a clean default: 2–3 working sets × 10–12 reps (90s rest, full stretched-position pause) to capitalize on long-head stretch-mediated hypertrophy."
+        "title": "D1 Tricep Overhead Extension is blank in sheet",
+        "body": "Row 11 has no sets/reps/rest. Confirm with coach or default to 2–3 × 10–12 (90s rest, stretched pause)."
       }
     ]
   },

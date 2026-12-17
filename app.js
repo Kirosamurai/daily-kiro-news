@@ -298,6 +298,8 @@ let sblState = {
   data: null,
   chartMode: "w1",
   activeDayIdx: 0,
+  ledgerTab: "overload",
+  stallsOnly: false,
   hevyOverride: null,
 };
 
@@ -781,16 +783,76 @@ function bindSblChartEvents(progress) {
   });
 }
 
+function renderSblLedgerTable(hevy, progress) {
+  const tab = sblState.ledgerTab;
+  if (tab === "overload") {
+    let list = hevy.cut_overload || [];
+    if (sblState.stallsOnly) {
+      list = list.filter(o => o.e1rm_delta_pct <= 0 || o.overshoot);
+    }
+    const rows = list.length ? list.map(o => {
+      const cls = o.e1rm_delta_pct > 0 ? "sbl-pos" : o.e1rm_delta_pct < 0 ? "sbl-neg" : "sbl-muted";
+      const sign = o.e1rm_delta_pct > 0 ? "+" : "";
+      return `
+        <tr>
+          <td>
+            <strong>${esc(o.exercise)}</strong>
+            <div class="sbl-mono sbl-muted">${o.sessions}x${o.overshoot ? ` · <span class="sbl-badge alert">≤4R OVERSHOOT</span>` : ""}</div>
+          </td>
+          <td class="sbl-mono">${esc(o.first_set)} → ${esc(o.latest_set)}</td>
+          <td class="sbl-mono">${esc(o.peak_set)}</td>
+          <td class="sbl-mono ${cls}">${sign}${o.e1rm_delta_pct.toFixed(1)}%</td>
+        </tr>`;
+    }).join("") : `<tr><td colspan="4" class="sbl-muted">No matching lifts.</td></tr>`;
+    return `
+      <table class="sbl-table">
+        <thead><tr><th>Exercise (Nov 2 Onward)</th><th>First → Latest</th><th>Peak</th><th>e1RM Δ%</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>`;
+  }
+  if (tab === "sessions") {
+    const rows = (hevy.last_10_sessions || []).map(s => `
+      <tr>
+        <td class="sbl-mono">${esc(s.date_short)}</td>
+        <td><strong>${esc(s.title)}</strong><div class="sbl-muted" style="font-size:11.5px;">${esc(s.top_exercises)}</div></td>
+        <td class="sbl-mono">${s.duration_min}m</td>
+        <td class="sbl-mono">${s.working_sets}</td>
+        <td class="sbl-mono">${Number(s.tonnage_kg || 0).toLocaleString()} kg</td>
+      </tr>`).join("");
+    return `
+      <table class="sbl-table">
+        <thead><tr><th>Date</th><th>Session &amp; Lifts</th><th>Dur</th><th>Sets</th><th>Tonnage</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>`;
+  }
+  const rows = (progress.latest_21_days || []).map(d => {
+    const macroStr = d.kcal != null ? `${d.kcal} · ${d.protein_g ?? "—"}P/${d.carbs_g ?? "—"}C/${d.fat_g ?? "—"}F` : (d.macros_raw || "—");
+    const stepCls = (d.steps || 0) >= 20000 ? "sbl-neg" : (d.steps || 0) >= 14000 ? "sbl-pos" : "sbl-muted";
+    return `
+      <tr>
+        <td class="sbl-mono"><strong>${esc(d.date_short)}</strong> <span class="sbl-muted">W${d.week}</span></td>
+        <td class="sbl-mono">${d.weight_kg != null ? d.weight_kg.toFixed(2) : "—"}</td>
+        <td class="sbl-mono"><strong>${d.rolling_7d_kg != null ? d.rolling_7d_kg.toFixed(2) : "—"}</strong></td>
+        <td class="sbl-mono">${esc(macroStr)}</td>
+        <td class="sbl-mono ${stepCls}">${d.steps != null ? Number(d.steps).toLocaleString() : "—"}</td>
+        <td>${esc(d.cardio || "—")}${d.notes ? ` · <span class="sbl-muted">${esc(d.notes)}</span>` : ""}</td>
+      </tr>`;
+  }).join("");
+  return `
+    <table class="sbl-table">
+      <thead><tr><th>Date</th><th>Scale</th><th>7D</th><th>Kcal · P/C/F</th><th>Steps</th><th>Cardio &amp; Notes</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+
 function updateSblHevyDom(hevy) {
   const parts = renderSblHevyWidgets(hevy);
   const sumEl = document.getElementById("sblHevySummary");
   const volEl = document.getElementById("sblFractionalVol");
-  const ovEl = document.getElementById("sblCutOverloadBody");
-  const sessEl = document.getElementById("sblLast10Body");
+  const ledgerEl = document.getElementById("sblLedgerWrap");
   if (sumEl) sumEl.innerHTML = parts.summaryHtml;
   if (volEl) volEl.innerHTML = parts.volHtml;
-  if (ovEl) ovEl.innerHTML = parts.ovRows;
-  if (sessEl) sessEl.innerHTML = parts.sessRows;
+  if (ledgerEl) ledgerEl.innerHTML = renderSblLedgerTable(hevy, sblState.data?.progress || {});
 }
 
 function renderSblPage(data) {
@@ -810,6 +872,7 @@ function renderSblPage(data) {
   const plan = data.workout_plan || {};
   const nutr = data.nutrition_plan || {};
   const hevy = data.hevy || {};
+  const pchanges = data.program_changes || { has_changes: false, changes: [], active_flags: [] };
   const recs = data.recommendations || { diet: [], training: [] };
   const lit = data.literature || [];
   const hevyParts = renderSblHevyWidgets(hevy);
@@ -827,62 +890,35 @@ function renderSblPage(data) {
           <span class="sbl-sync-title"><a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.label)}</a></span>
           <span class="sbl-badge ${bCls}">${esc(item.status)}</span>
         </div>
-        <div class="sbl-sync-meta">${esc(item.name)} · Modified: ${esc(item.modified_human)}</div>
-        <div class="sbl-sync-meta">${esc(item.diff_note)}</div>
+        <div class="sbl-sync-meta">Mod: ${esc(item.modified_human)} · ${esc(item.diff_note)}</div>
       </div>`;
   }).join("");
+
+  const diffFeedHtml = pchanges.has_changes
+    ? pchanges.changes.map(ch => `
+        <div class="sbl-diff-item">
+          <span class="sbl-badge alert">${esc(ch.source)} · ${esc(ch.scope)}</span>
+          <span class="sbl-badge warn">${esc(ch.kind)}</span>
+          <span>${esc(ch.detail)}</span>
+        </div>`).join("")
+    : `<div class="sbl-mono" style="font-size:12px;"><strong>0 program edits since last sync</strong> — Workout &amp; Nutrition sheets unchanged. Any future coach edit (reps, sets, exercise swap, or meal tweak) will surface right here.</div>`;
+
+  const flagsHtml = (pchanges.active_flags || []).map(f =>
+    `<span><span class="sbl-badge ${esc(f.severity)}">${esc(f.tag)}</span> ${esc(f.text)}</span>`
+  ).join("");
 
   const dayTabsHtml = (plan.days || []).map((d, idx) => `
     <button class="sbl-day-btn ${d.is_rest ? "rest" : ""} ${idx === sblState.activeDayIdx ? "active" : ""}" data-day-idx="${idx}">
       ${esc(d.code)}${d.is_rest ? "·R" : ""}
     </button>`).join("");
 
-  const mealsHtml = (nutr.meals || []).map(m => `
-    <div class="sbl-nutr-block">
-      <div class="sbl-nutr-slot">${esc(m.slot)}</div>
-      <div class="sbl-nutr-text">${esc(m.items)}</div>
-      ${m.swap ? `<div class="sbl-nutr-swap">⇄ ${esc(m.swap)}</div>` : ""}
-    </div>`).join("");
-
-  const suppsHtml = (nutr.supplements || []).map(s => `
-    <div class="sbl-nutr-block">
-      <div class="sbl-nutr-slot">${esc(s.timing)}</div>
-      <div class="sbl-nutr-text">${esc(s.items)}</div>
-    </div>`).join("");
-
-  const tapeHtml = tape ? `
-    <div style="margin-top:10px;">
-      <div class="sbl-nutr-slot">W${tape.week} Tape Baseline (${esc(tape.date)}) — Re-Measure Due</div>
-      <div class="sbl-tape-strip">
-        <div class="sbl-tape-cell">Neck<strong>${tape.neck_cm ?? "—"} cm</strong></div>
-        <div class="sbl-tape-cell">Chest<strong>${tape.chest_cm ?? "—"} cm</strong></div>
-        <div class="sbl-tape-cell">Waist<strong>${tape.waist_cm ?? "—"} cm</strong></div>
-        <div class="sbl-tape-cell">Hips<strong>${tape.hips_cm ?? "—"} cm</strong></div>
-        <div class="sbl-tape-cell">Thighs<strong>${tape.thighs_cm ?? "—"} cm</strong></div>
-        <div class="sbl-tape-cell">Biceps<strong>${tape.biceps_cm ?? "—"} cm</strong></div>
-      </div>
-    </div>` : "";
-
-  const progressRowsHtml = (progress.latest_21_days || []).map(d => {
-    const macroStr = d.kcal != null
-      ? `${d.kcal} kcal · ${d.protein_g ?? "—"}P / ${d.carbs_g ?? "—"}C / ${d.fat_g ?? "—"}F`
-      : (d.macros_raw || "—");
-    const stepCls = (d.steps || 0) >= 20000 ? "sbl-neg" : (d.steps || 0) >= 14000 ? "sbl-pos" : "sbl-muted";
-    return `
-      <tr>
-        <td class="sbl-mono"><strong>${esc(d.date_short)}</strong> <span class="sbl-muted">W${d.week} ${esc(d.dow)}</span></td>
-        <td class="sbl-mono">${d.weight_kg != null ? d.weight_kg.toFixed(2) + " kg" : "—"}</td>
-        <td class="sbl-mono"><strong>${d.rolling_7d_kg != null ? d.rolling_7d_kg.toFixed(2) + " kg" : "—"}</strong></td>
-        <td class="sbl-mono">${esc(macroStr)}</td>
-        <td class="sbl-mono ${stepCls}">${d.steps != null ? Number(d.steps).toLocaleString() : "—"}</td>
-        <td>${esc(d.cardio || "—")}${d.notes ? ` · <span class="sbl-muted">${esc(d.notes)}</span>` : ""}</td>
-      </tr>`;
-  }).join("");
+  const tapeInline = tape
+    ? `<span class="sbl-mono sbl-muted" style="font-size:11px;">W${tape.week} Tape: Neck ${tape.neck_cm} · Chest ${tape.chest_cm} · Waist ${tape.waist_cm} · Hips ${tape.hips_cm} · Thigh ${tape.thighs_cm} · Bicep ${tape.biceps_cm} cm</span>`
+    : "";
 
   const renderRecs = list => list.map(r => `
-    <div class="sbl-rec-card ${esc(r.severity)}">
-      <span class="sbl-badge ${esc(r.severity)}">${esc(r.tag)}</span>
-      <h4>${esc(r.title)}</h4>
+    <div class="sbl-rec-compact ${esc(r.severity)}">
+      <div class="sbl-rec-compact-head"><span class="sbl-badge ${esc(r.severity)}">${esc(r.tag)}</span><span>${esc(r.title)}</span></div>
       <p>${esc(r.body)}</p>
     </div>`).join("");
 
@@ -893,82 +929,54 @@ function renderSblPage(data) {
         <h3 class="sbl-lit-title"><a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.title)}</a></h3>
         <div class="sbl-lit-cite">${esc(st.citation)}</div>
       </div>
-      <div class="sbl-lit-part"><strong>1. What They Did</strong>${esc(st.what_they_did)}</div>
-      <div class="sbl-lit-part"><strong>2. How They Did It</strong>${esc(st.how_they_did_it)}</div>
-      <div class="sbl-lit-part"><strong>3. Results</strong>${esc(st.results)}</div>
-      <div class="sbl-lit-part"><strong>4. Conclusion</strong>${esc(st.conclusion)}</div>
       <div class="sbl-lit-applied"><strong>Applied To Your Plan</strong>${esc(st.applied_to_plan)}</div>
+      <details class="sbl-lit-details">
+        <summary>▸ Read 4-Part Breakdown (What · How · Results · Conclusion)</summary>
+        <div class="sbl-lit-part"><strong>1. What They Did</strong>${esc(st.what_they_did)}</div>
+        <div class="sbl-lit-part"><strong>2. How They Did It</strong>${esc(st.how_they_did_it)}</div>
+        <div class="sbl-lit-part"><strong>3. Results</strong>${esc(st.results)}</div>
+        <div class="sbl-lit-part"><strong>4. Conclusion</strong>${esc(st.conclusion)}</div>
+      </details>
     </article>`).join("");
 
   const body = document.getElementById("newspaperBody");
   body.innerHTML = `
-    <!-- 1. Masthead Hero & KPI Ledger -->
+    <!-- 1. Compact Masthead & KPI Ledger -->
     <section class="hero-banner">
       <div class="kicker">${esc(data.section_name)} · ${esc(data.channel_badge)}</div>
       <h2 class="hero-headline">${esc(data.headline)}</h2>
-      <p class="hero-sub">${esc(data.subheadline)}</p>
 
       <div class="kpi-grid">
         <div class="kpi-card">
-          <div class="kpi-label">7-Day Rolling Avg Weight</div>
+          <div class="kpi-label">7-Day Rolling Weight</div>
           <div class="kpi-val money">${Number(k.rolling_7d_kg || 0).toFixed(2)} kg</div>
           <div class="kpi-sub">${deltaSign}${Number(k.delta_vs_w1_kg || 0).toFixed(2)} kg vs W1 (${Number(k.w1_avg_kg || 0).toFixed(2)}) · Scale ${Number(k.latest_scale_kg || 0).toFixed(2)} (${esc(k.latest_scale_date)})</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">Cycle Low &amp; Weekly Rate</div>
+          <div class="kpi-label">Cycle Low &amp; Rate</div>
           <div class="kpi-val">${Number(k.cycle_low_kg || 0).toFixed(2)} kg</div>
           <div class="kpi-sub">Low ${esc(k.cycle_low_date)} · ${rateSign}${Number(k.weekly_rate_kg || 0).toFixed(2)} kg/wk (${k.elapsed_weeks} wks)</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">7D Avg Calories &amp; Protein</div>
+          <div class="kpi-label">7D Avg Kcal &amp; Protein</div>
           <div class="kpi-val">${Number(k.avg_kcal_7d || 0).toLocaleString()} kcal</div>
           <div class="kpi-sub">${k.avg_protein_7d ?? 0}g P (${Number(k.protein_g_per_kg || 0).toFixed(2)} g/kg) · ${k.avg_carbs_7d ?? 0}C · ${k.avg_fat_7d ?? 0}F</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">7D Avg Steps vs 14k Target</div>
+          <div class="kpi-label">7D Steps vs 14k Target</div>
           <div class="kpi-val">${Number(k.avg_steps_7d || 0).toLocaleString()}</div>
-          <div class="kpi-sub">Target ${Number(k.step_target || 14000).toLocaleString()} (${(k.steps_delta || 0) >= 0 ? "+" : ""}${Number(k.steps_delta || 0).toLocaleString()}) · ${k.steps_20k_days || 0} days ≥20k</div>
-          <div class="geo-bar-wrap">
-            <div class="geo-bar-fill" style="width:${stepsPct}%;background:var(--accent-2)"></div>
-          </div>
+          <div class="kpi-sub">${(k.steps_delta || 0) >= 0 ? "+" : ""}${Number(k.steps_delta || 0).toLocaleString()} vs 14k · ${k.steps_20k_days || 0} days ≥20k</div>
+          <div class="geo-bar-wrap"><div class="geo-bar-fill" style="width:${stepsPct}%;background:var(--accent-2)"></div></div>
         </div>
       </div>
-
-      <div class="exchange-strip">
-        <div class="stock-pill"><span><strong>$CUT</strong> W${progress.current_week || 7}/24</span><span class="stock-up">${deltaSign}${Number(k.delta_vs_w1_kg || 0).toFixed(2)} KG</span></div>
-        <div class="stock-pill"><span><strong>$HEVY</strong> 12W Tonnage</span><span class="stock-up">${Number(hevy.summary?.total_tonnage_kg || 0).toLocaleString()} KG</span></div>
-        <div class="stock-pill"><span><strong>$PROT</strong> 7D Floor</span><span class="${(k.protein_g_per_kg || 0) >= 2.0 ? "stock-up" : "stock-down"}">${Number(k.protein_g_per_kg || 0).toFixed(2)} G/KG</span></div>
-        <div class="stock-pill"><span><strong>$LEGS</strong> Quads/Calves</span><span class="stock-down">UNDER-DOSED</span></div>
-      </div>
     </section>
 
-    <!-- 2. Breaking Special Dispatch — Hevy Labs €11,000 Hackathon -->
-    <section class="sbl-dispatch">
-      <div class="sbl-dispatch-top">
-        <span class="kicker">${esc(hk.kicker)}</span>
-        <span class="badge red">OPEN: ${esc(hk.window)} · WINNERS: ${esc(hk.winners_date)}</span>
-      </div>
-      <h3 class="sbl-dispatch-headline">${esc(hk.headline)}</h3>
-      <div class="sbl-dispatch-meta">
-        <span class="badge">PRIZE POOL: ${esc(hk.prize_pool)}</span>
-        <span class="badge">AUTH: HEVY OAUTH (SHARED) / PRO API-KEY (PERSONAL)</span>
-      </div>
-      <p style="margin:6px 0;">${esc(hk.summary)}</p>
-      <div class="sbl-pitch-box">
-        <strong>OUR SBL × HEVY LABS SUBMISSION PITCH ANGLE</strong>
-        ${esc(hk.pitch_angle)}
-      </div>
-      <div class="sbl-link-row">
-        ${(hk.links || []).map(l => `<a class="sbl-btn-link" href="${esc(l.url)}" target="_blank" rel="noopener">↗ ${esc(l.label)}</a>`).join("")}
-      </div>
-    </section>
-
-    <!-- 3. Interactive 24-Week Bodyweight & 7-Day Rolling Average SVG Chart -->
+    <!-- 2. Interactive 24-Week Bodyweight Chart -->
     <section class="chart-section">
       <div class="chart-head">
         <div>
-          <span class="kicker">BODYWEIGHT TELEMETRY · 24-WEEK CUT RUNWAY (W1 = NOV 2, 2026)</span>
-          <h3 class="chart-title">Daily Scale Weigh-Ins &amp; 7-Day Rolling Average</h3>
+          <span class="kicker">BODYWEIGHT TELEMETRY · W1 = NOV 2, 2026</span>
+          <h3 class="chart-title">Scale Weigh-Ins &amp; 7-Day Rolling Average</h3>
         </div>
         <div class="sbl-chart-controls" id="sblChartModes">
           <button class="sbl-toggle-btn ${sblState.chartMode === "w1" ? "active" : ""}" data-mode="w1">W1–CURRENT</button>
@@ -976,173 +984,132 @@ function renderSblPage(data) {
           <button class="sbl-toggle-btn ${sblState.chartMode === "24w" ? "active" : ""}" data-mode="24w">24-WEEK RUNWAY</button>
         </div>
       </div>
-      <div class="chart-legend" style="margin-bottom:8px;">
-        <span><i class="leg-dot solid"></i> 7-Day Rolling Avg</span>
-        <span>● Daily Weigh-In (hover for macros/notes)</span>
-        <span><i class="leg-dot dashed" style="border-color:var(--accent-2)"></i> Projected -0.30 kg/wk (Runway)</span>
-      </div>
       <div class="sbl-chart-stage" id="sblChartStage">
         <div id="sblChartSvgWrap">${renderSblChartSvg(progress, sblState.chartMode)}</div>
         <div class="sbl-tooltip" id="sblChartTooltip"></div>
       </div>
     </section>
 
-    <!-- 4. Spreadsheet Sync & Diff Ledger -->
+    <!-- 3. Program Changes & Drive Sync (Diff-Only!) -->
     <section class="sbl-section">
       <div class="sbl-section-head">
         <div>
-          <div class="kicker">GOOGLE DRIVE WIRE · REPEATABLE SYNC LEDGER</div>
-          <h2 class="sbl-section-title">Synced Sources &amp; Row-Diff Status</h2>
+          <div class="kicker">PROGRAM CHANGE MONITOR · DIFF-ONLY</div>
+          <h2 class="sbl-section-title">Sheet Sync &amp; Coach Edits</h2>
         </div>
-        <span class="badge">CLI: python sync_page3.py</span>
+        ${tapeInline}
       </div>
       <div class="sbl-sync-grid">${syncHtml}</div>
+      <div class="sbl-diff-box ${pchanges.has_changes ? "has-diff" : ""}">
+        ${diffFeedHtml}
+        <div class="sbl-flag-row">${flagsHtml}</div>
+      </div>
+      <details class="sbl-collapse">
+        <summary>▸ Open full base program reference only if needed (D1–D8 split &amp; nutrition swaps)</summary>
+        <div class="sbl-two-col">
+          <div>
+            <div class="sbl-day-tabs" id="sblDayTabs">${dayTabsHtml}</div>
+            <div id="sblDayPanel">${renderSblWorkoutDay(plan, sblState.activeDayIdx)}</div>
+          </div>
+          <div>
+            ${(nutr.meals || []).map(m => `<div class="sbl-nutr-block"><div class="sbl-nutr-slot">${esc(m.slot)}</div><div class="sbl-nutr-text">${esc(m.items)}</div>${m.swap ? `<div class="sbl-nutr-swap">⇄ ${esc(m.swap)}</div>` : ""}</div>`).join("")}
+            <ul class="sbl-rule-list">${(nutr.rules || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+          </div>
+        </div>
+      </details>
     </section>
 
-    <!-- 5. The Iron Desk (3-Column Broadsheet) -->
+    <!-- 4. Hevy 12-Week Engine & Tabbed Ledger -->
     <section class="sbl-section">
       <div class="sbl-section-head">
         <div>
-          <div class="kicker">THE IRON DESK · 8-DAY SPLIT · NUTRITION · HEVY 12W VOLUME</div>
-          <h2 class="sbl-section-title">Training, Fuel &amp; Fractional Volume Audit</h2>
+          <div class="kicker">HEVY 12-WEEK ENGINE · PELLAND FRACTIONAL VOLUME &amp; CUT-PHASE OVERLOAD</div>
+          <h2 class="sbl-section-title">Volume Audit &amp; Live Logbook</h2>
         </div>
-        <span class="badge">${esc(plan.split_name)}</span>
+        <span class="badge">LAST 84D · WARMUPS EXCLUDED</span>
       </div>
-
-      <div class="sbl-iron-grid">
-        <!-- Col 1: Interactive D1-D8 Workout Plan -->
-        <div class="col-box">
-          <h4 class="col-heading"><span>WORKOUT PLAN (D1–D8)</span><span>${plan.training_days || 5}T / ${plan.rest_days || 3}R</span></h4>
-          <div class="sbl-day-tabs" id="sblDayTabs">${dayTabsHtml}</div>
-          <div id="sblDayPanel">${renderSblWorkoutDay(plan, sblState.activeDayIdx)}</div>
-        </div>
-
-        <!-- Col 2: Daily Nutrition Plan -->
-        <div class="col-box">
-          <h4 class="col-heading"><span>NUTRITION &amp; SUPPLEMENTS</span><span>DAILY PROTOCOL</span></h4>
-          ${mealsHtml}
-          <h4 class="col-heading" style="margin-top:12px;"><span>AM / PRE-WO / PM STACK</span><span>TIMED</span></h4>
-          ${suppsHtml}
-          <h4 class="col-heading" style="margin-top:12px;"><span>CARDIO &amp; NON-NEGOTIABLES</span><span>4L · 8H · 14K</span></h4>
-          <ul class="sbl-rule-list">
-            ${(nutr.rules || []).map(r => `<li>${esc(r)}</li>`).join("")}
-          </ul>
-          ${tapeHtml}
-        </div>
-
-        <!-- Col 3: Hevy 12W Summary + CSV Dropzone + Fractional Volume -->
-        <div class="col-box">
-          <h4 class="col-heading"><span>HEVY 12-WEEK ENGINE</span><span>PELLAND 2026</span></h4>
+      <div class="sbl-hevy-grid">
+        <div>
           <div id="sblHevySummary">${hevyParts.summaryHtml}</div>
-
           <label class="sbl-dropzone" id="sblCsvDropzone">
             <input type="file" id="sblCsvInput" accept=".csv,text/csv" />
-            <strong>⬆ DROP OR CLICK TO LOAD <code>workouts.csv</code></strong>
-            <span class="sbl-drop-sub" id="sblDropStatus">Client-side override · Last 12W + Cut-Phase e1RM recalculated live</span>
+            <strong>⬆ DROP OR CLICK TO OVERRIDE <code>workouts.csv</code></strong>
+            <span class="sbl-drop-sub" id="sblDropStatus">Recalculates 12W volume + cut e1RM live in browser</span>
           </label>
-
           <div class="sbl-api-bar">
             <input type="password" class="sbl-api-input" id="sblHevyApiKey" placeholder="Hevy Pro api-key (api.hevyapp.com/v1/workouts)" />
-            <button class="btn-press" id="sblHevyApiBtn" title="Fetch directly from Hevy Pro API">SYNC API</button>
-            <button class="btn-press" id="sblHevyResetBtn" style="display:none;" title="Revert to synced page3.json">RESET</button>
+            <button class="btn-press" id="sblHevyApiBtn">SYNC API</button>
+            <button class="btn-press" id="sblHevyResetBtn" style="display:none;">RESET</button>
           </div>
-
           <h4 class="col-heading"><span>ACTUAL 12W FRACTIONAL SETS/WK</span><span>1.0D + 0.5I</span></h4>
           <div id="sblFractionalVol">${hevyParts.volHtml}</div>
         </div>
-      </div>
-    </section>
-
-    <!-- 6. 12-Week Hevy Logbook & Cut-Phase Progressive Overload Desk -->
-    <section class="sbl-section">
-      <div class="sbl-section-head">
         <div>
-          <div class="kicker">HEVY LOGBOOK · CUT PHASE MEASURED FROM NOV 2, 2026 ONWARD</div>
-          <h2 class="sbl-section-title">Cut-Phase Progressive Overload &amp; Last 10 Sessions</h2>
-        </div>
-        <span class="badge">WARMUPS EXCLUDED · EPLEY e1RM</span>
-      </div>
-      <div class="sbl-two-col">
-        <div>
-          <h4 class="col-heading"><span>CUT-PHASE PROGRESSION (NOV 2 → PRESENT)</span><span>${(hevy.cut_overload || []).length} LIFTS</span></h4>
-          <div class="sbl-table-scroll">
-            <table class="sbl-table">
-              <thead>
-                <tr><th>Exercise</th><th>First → Latest</th><th>Peak</th><th>e1RM Δ%</th></tr>
-              </thead>
-              <tbody id="sblCutOverloadBody">${hevyParts.ovRows}</tbody>
-            </table>
+          <div class="sbl-ledger-tabs">
+            <div class="sbl-tab-group" id="sblLedgerTabs">
+              <button class="sbl-toggle-btn ${sblState.ledgerTab === "overload" ? "active" : ""}" data-tab="overload">CUT OVERLOAD (${(hevy.cut_overload || []).length})</button>
+              <button class="sbl-toggle-btn ${sblState.ledgerTab === "sessions" ? "active" : ""}" data-tab="sessions">LAST 10 SESSIONS</button>
+              <button class="sbl-toggle-btn ${sblState.ledgerTab === "daily" ? "active" : ""}" data-tab="daily">LAST 21 DAYS</button>
+            </div>
+            <button class="sbl-toggle-btn ${sblState.stallsOnly ? "active" : ""}" id="sblStallsFilter" style="${sblState.ledgerTab === "overload" ? "" : "display:none;"}">STALLS &amp; ≤4R ONLY</button>
           </div>
-        </div>
-        <div>
-          <h4 class="col-heading"><span>LAST 10 HEVY SESSIONS</span><span>12-WEEK WINDOW</span></h4>
-          <div class="sbl-table-scroll">
-            <table class="sbl-table">
-              <thead>
-                <tr><th>Date</th><th>Session &amp; Lifts</th><th>Dur</th><th>Sets</th><th>Tonnage</th></tr>
-              </thead>
-              <tbody id="sblLast10Body">${hevyParts.sessRows}</tbody>
-            </table>
-          </div>
+          <div class="sbl-table-scroll compact" id="sblLedgerWrap">${renderSblLedgerTable(hevy, progress)}</div>
         </div>
       </div>
     </section>
 
-    <!-- 7. Daily Progress Ledger (Latest 21 Logged Days) -->
+    <!-- 5. Compact Science-Based Action Audits -->
     <section class="sbl-section">
       <div class="sbl-section-head">
         <div>
-          <div class="kicker">DAILY PROGRESS LEDGER · LATEST 21 LOGGED DAYS</div>
-          <h2 class="sbl-section-title">Scale, 7-Day Rolling Average, Macros, Steps &amp; Cardio</h2>
+          <div class="kicker">ACTIONABLE AUDITS · GROUNDED IN LIVE NUMBERS</div>
+          <h2 class="sbl-section-title">Diet &amp; Training Adjustments</h2>
         </div>
-        <span class="badge">${progress.logged_days_count || 0} TOTAL DAYS LOGGED</span>
-      </div>
-      <div class="sbl-table-scroll">
-        <table class="sbl-table">
-          <thead>
-            <tr>
-              <th>Date / Wk</th>
-              <th>Scale</th>
-              <th>7D Avg</th>
-              <th>Calories &amp; P / C / F</th>
-              <th>Steps</th>
-              <th>Cardio &amp; Notes</th>
-            </tr>
-          </thead>
-          <tbody>${progressRowsHtml}</tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 8. Science-Based Recommendations (Diet + Training) -->
-    <section class="sbl-section">
-      <div class="sbl-section-head">
-        <div>
-          <div class="kicker">COACHING &amp; ANALYTICS DESK · GROUNDED IN YOUR LIVE NUMBERS</div>
-          <h2 class="sbl-section-title">Science-Based Recommendations (Diet + Training)</h2>
-        </div>
-        <span class="badge red">DATA-DRIVEN AUDITS</span>
       </div>
       <div class="sbl-rec-grid">
         <div>
-          <h4 class="col-heading"><span>DIET, RECOVERY &amp; CARDIO AUDITS</span><span>${(recs.diet || []).length} ITEMS</span></h4>
+          <h4 class="col-heading"><span>DIET &amp; CARDIO</span><span>${(recs.diet || []).length}</span></h4>
           ${renderRecs(recs.diet || [])}
         </div>
         <div>
-          <h4 class="col-heading"><span>TRAINING, VOLUME &amp; OVERLOAD AUDITS</span><span>${(recs.training || []).length} ITEMS</span></h4>
+          <h4 class="col-heading"><span>TRAINING &amp; VOLUME</span><span>${(recs.training || []).length}</span></h4>
           ${renderRecs(recs.training || [])}
         </div>
       </div>
     </section>
 
-    <!-- 9. The SBL Literature Desk (Newest 2025-2026 Peer-Reviewed Research) -->
+    <!-- 6. Hevy Labs €11,000 Hackathon — What & How Playbook -->
+    <section class="sbl-dispatch">
+      <div class="sbl-dispatch-top">
+        <span class="kicker">${esc(hk.kicker)}</span>
+        <span class="badge red">OPEN: ${esc(hk.window)} · WINNERS: ${esc(hk.winners_date)}</span>
+      </div>
+      <h3 class="sbl-dispatch-headline">${esc(hk.headline)}</h3>
+      <div class="sbl-dispatch-meta">
+        <span class="badge">POOL: ${esc(hk.prize_pool)}</span>
+        <span class="badge">TARGET: ${esc(hk.best_category)}</span>
+      </div>
+      <div class="sbl-steps-grid">
+        ${(hk.steps || []).map(st => `
+          <div class="sbl-step-card">
+            <div class="sbl-step-tag">${esc(st.step)}</div>
+            <h4>${esc(st.title)}</h4>
+            <p>${esc(st.detail)}</p>
+          </div>`).join("")}
+      </div>
+      <div class="sbl-link-row">
+        ${(hk.links || []).map(l => `<a class="sbl-btn-link" href="${esc(l.url)}" target="_blank" rel="noopener">↗ ${esc(l.label)}</a>`).join("")}
+      </div>
+    </section>
+
+    <!-- 7. Compact SBL Literature Desk (2025–2026) -->
     <section class="sbl-section">
       <div class="sbl-section-head">
         <div>
-          <div class="kicker">THE SBL LITERATURE DESK · 2025–2026 PEER-REVIEWED RESISTANCE TRAINING</div>
-          <h2 class="sbl-section-title">Latest Hypertrophy &amp; Strength Science Applied To Your Plan</h2>
+          <div class="kicker">SBL LITERATURE DESK · 2025–2026 PEER-REVIEWED</div>
+          <h2 class="sbl-section-title">New Science Applied To Your Cut</h2>
         </div>
-        <span class="badge">${lit.length} PEER-REVIEWED STUDIES</span>
+        <span class="badge">${lit.length} STUDIES · CLICK TO EXPAND</span>
       </div>
       <div class="sbl-lit-grid">${litHtml}</div>
     </section>
@@ -1172,7 +1139,26 @@ function renderSblPage(data) {
     });
   });
 
-  // Wire client-side workouts.csv drag-and-drop & file input override
+  const stallsBtn = document.getElementById("sblStallsFilter");
+  document.querySelectorAll("#sblLedgerTabs .sbl-toggle-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      sblState.ledgerTab = btn.dataset.tab;
+      document.querySelectorAll("#sblLedgerTabs .sbl-toggle-btn").forEach(b => b.classList.toggle("active", b === btn));
+      if (stallsBtn) stallsBtn.style.display = sblState.ledgerTab === "overload" ? "" : "none";
+      const ledgerEl = document.getElementById("sblLedgerWrap");
+      if (ledgerEl) ledgerEl.innerHTML = renderSblLedgerTable(sblState.hevyOverride || hevy, progress);
+    });
+  });
+  if (stallsBtn) {
+    stallsBtn.addEventListener("click", () => {
+      sblState.stallsOnly = !sblState.stallsOnly;
+      stallsBtn.classList.toggle("active", sblState.stallsOnly);
+      const ledgerEl = document.getElementById("sblLedgerWrap");
+      if (ledgerEl) ledgerEl.innerHTML = renderSblLedgerTable(sblState.hevyOverride || hevy, progress);
+    });
+  }
+
+  // Client-side workouts.csv drag-and-drop override
   const dropzone = document.getElementById("sblCsvDropzone");
   const csvInput = document.getElementById("sblCsvInput");
   const dropStatus = document.getElementById("sblDropStatus");
@@ -1183,28 +1169,22 @@ function renderSblPage(data) {
     const reader = new FileReader();
     reader.onload = () => {
       const parsed = sblParseHevyCsvText(String(reader.result || ""));
-      if (!parsed) {
-        dropStatus.textContent = "Could not parse workouts.csv — check Hevy CSV headers.";
-        return;
-      }
+      if (!parsed) { dropStatus.textContent = "Could not parse workouts.csv — check Hevy headers."; return; }
       sblState.hevyOverride = parsed;
       updateSblHevyDom(parsed);
-      dropStatus.textContent = `Loaded ${file.name} (${parsed.summary.total_sessions} sessions / ${parsed.summary.working_sets} sets in last 12W)`;
+      dropStatus.textContent = `Loaded ${file.name} (${parsed.summary.total_sessions} sessions / ${parsed.summary.working_sets} sets in 12W)`;
       if (resetBtn) resetBtn.style.display = "inline-block";
     };
     reader.readAsText(file);
   };
 
-  if (csvInput) {
-    csvInput.addEventListener("change", e => handleCsvFile(e.target.files?.[0]));
-  }
+  if (csvInput) csvInput.addEventListener("change", e => handleCsvFile(e.target.files?.[0]));
   if (dropzone) {
     ["dragenter", "dragover"].forEach(ev => dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.add("dragover"); }));
     ["dragleave", "drop"].forEach(ev => dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.remove("dragover"); }));
     dropzone.addEventListener("drop", e => handleCsvFile(e.dataTransfer?.files?.[0]));
   }
 
-  // Wire ready-to-use Hevy Pro API button
   const apiBtn = document.getElementById("sblHevyApiBtn");
   const apiInput = document.getElementById("sblHevyApiKey");
   if (apiBtn && apiInput) {
