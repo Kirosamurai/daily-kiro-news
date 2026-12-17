@@ -5,9 +5,9 @@
   "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
   "edition_date": "Thursday, December 17, 2026",
   "edition_number": "VOL. I · NO. 17",
-  "updated_at": "2026-12-17 08:25 IST",
-  "headline": "6 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
-  "subheadline": "Next on the wire: What Is an Inverse Fair Value Gap? (NY Reversal Rule) 💰 #TJR · 37 clips pending on Content Rewards (0 approved, 0 rejected).",
+  "updated_at": "2026-12-17 09:01 IST",
+  "headline": "9 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
+  "subheadline": "Next on the wire: Liquidity Sweeps Explained in 15 Seconds 💰 #TJR · 37 clips pending on Content Rewards (0 approved, 0 rejected).",
   "kpis": {
     "money_generated_usd": 0.0,
     "money_pending_est_usd": 0.86,
@@ -18,7 +18,7 @@
     "cr_rejected_clips": 0,
     "tier1_pct": 15.8,
     "tier1_target_pct": 45.0,
-    "clips_queued": 6,
+    "clips_queued": 9,
     "storage_freed_mb": 145.7
   },
   "ticker_items": [
@@ -138,13 +138,22 @@
       "campaign_url": "https://contentrewards.com/c/campaigns/a2730f07-3202-4e24-8b92-9d7a34e29383",
       "queue": [
         {
-          "slug": "tjr-inverse-fvg-ny-reversal",
-          "title": "What Is an Inverse Fair Value Gap? (NY Reversal Rule) 💰 #TJR",
+          "slug": "tjr-liquidity-sweep-15-seconds",
+          "title": "Liquidity Sweeps Explained in 15 Seconds 💰 #TJR",
+          "scheduled_iso": "2026-12-17T20:00:00+05:30",
+          "ist_label": "Dec 17 · 20:00 IST",
+          "est_label": "09:30 AM EST",
+          "location": "Chicago IL, USA",
+          "format": "US TRADING"
+        },
+        {
+          "slug": "tjr-fair-value-gap-nasdaq",
+          "title": "How to Spot a Fair Value Gap on NASDAQ Futures 🔥 #TJR",
           "scheduled_iso": "2026-12-18T02:30:00+05:30",
           "ist_label": "Dec 18 · 02:30 IST",
           "est_label": "04:00 PM EST",
-          "location": "Chicago IL, USA",
-          "format": "US TRADING"
+          "location": "New York NY, USA",
+          "format": "MICRO-LOOP"
         },
         {
           "slug": "tjr-one-day-tokyo-empire",
@@ -154,15 +163,6 @@
           "est_label": "06:00 PM EST",
           "location": "Miami FL, USA",
           "format": "12s PHONK"
-        },
-        {
-          "slug": "tjr-tokyo-nobody-on-phone",
-          "title": "TJR in Tokyo: \"No One Is on Their Phone\" 💀 #TJR",
-          "scheduled_iso": "2026-12-18T23:30:00+05:30",
-          "ist_label": "Dec 18 · 23:30 IST",
-          "est_label": "01:00 PM EST",
-          "location": "Miami FL, USA",
-          "format": "VIRAL HOOK"
         }
       ],
       "trends": [
@@ -236,31 +236,31 @@
       "campaign_url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
       "queue": [
         {
-          "slug": "boxabl-one-house-per-minute",
-          "title": "Can BOXABL Build 1 House Per Minute Like a Tesla Factory? 💸 @boxabl",
+          "slug": "boxabl-elon-musk-50k-house",
+          "title": "Why Elon Musk Bought a $50,000 Foldable BOXABL House 🔥 @boxabl",
           "scheduled_iso": "2026-12-17T23:30:00+05:30",
           "ist_label": "Dec 17 · 23:30 IST",
           "est_label": "01:00 PM EST",
-          "location": "Las Vegas NV, USA",
-          "format": "MICRO-LOOP"
-        },
-        {
-          "slug": "boxabl-full-size-fridge-reveal",
-          "title": "Wait... a Full-Size Fridge Inside a Foldable BOXABL House? 💀 @boxabl",
-          "scheduled_iso": "2026-12-18T06:30:00+05:30",
-          "ist_label": "Dec 18 · 06:30 IST",
-          "est_label": "08:00 PM EST",
-          "location": "Las Vegas NV, USA",
+          "location": "Austin TX, USA",
           "format": "VIRAL HOOK"
         },
         {
           "slug": "boxabl-break-your-foot-walls",
           "title": "You'd Break Your Foot Kicking a $50,000 BOXABL Wall 🔥 @boxabl",
-          "scheduled_iso": "2026-12-19T02:30:00+05:30",
-          "ist_label": "Dec 19 · 02:30 IST",
-          "est_label": "04:00 PM EST",
+          "scheduled_iso": "2026-12-19T04:30:00+05:30",
+          "ist_label": "Dec 19 · 04:30 IST",
+          "est_label": "06:00 PM EST",
           "location": "Las Vegas NV, USA",
           "format": "DURABILITY"
+        },
+        {
+          "slug": "boxabl-full-size-fridge-reveal",
+          "title": "Wait... a Full-Size Fridge Inside a Foldable BOXABL House? 💀 @boxabl",
+          "scheduled_iso": "2026-12-19T23:30:00+05:30",
+          "ist_label": "Dec 19 · 23:30 IST",
+          "est_label": "01:00 PM EST",
+          "location": "Las Vegas NV, USA",
+          "format": "VIRAL HOOK"
         }
       ],
       "trends": [
