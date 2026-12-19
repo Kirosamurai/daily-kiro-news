@@ -5,14 +5,14 @@
   "channel_badge": "LIVE: crillick.crillick.workers.dev + kirosamurai.itch.io/crillick · Next Reel: HINDI / HINGLISH (Day A)",
   "edition_date": "Saturday, December 19, 2026",
   "edition_number": "CRILLICK · NO. 19",
-  "updated_at": "2026-12-19 11:46 IST",
+  "updated_at": "2026-12-19 14:02 IST",
   "headline": "OVERS JUMP TO 118 (+413%) AS 2-INNINGS ODI BOWL-FIRST GOES LIVE",
-  "subheadline": "478 balls played · 16 #1 Rarest No-Balls · High score 24 · 3 organic Pass clicks BEFORE paywall is even turned on · 139 verified questions queued · 57/57 tests green.",
+  "subheadline": "478 balls played · 16 #1 Rarest No-Balls · High score 24 · 3 organic Pass clicks BEFORE paywall is even turned on · 150 verified questions queued · 57/57 tests green.",
   "kpis": {
     "money_generated_usd": 0.0,
     "money_label": "Revenue (Pre-Paywall · 3 Pass Clicks)",
-    "total_views_28d": 962,
-    "total_views": 962,
+    "total_views_28d": 964,
+    "total_views": 964,
     "tier1_pct": null,
     "tier1_target_pct": null,
     "clips_live": 1,
@@ -20,11 +20,11 @@
   },
   "ticker_items": [
     "LIVE TRAFFIC: 118 OVERS STARTED · 42 COMPLETED · 478 BALLS PLAYED",
-    "REEL VIEWS: 484 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
+    "REEL VIEWS: 486 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
     "REVENUE: $0.00 (INTENTIONAL FREE GROWTH PHASE · 3 ORGANIC PASS CLICKS ALREADY!)",
     "JUST SHIPPED: 2-INNINGS ODI BOWLING-FIRST (NOILLIRK) + STRICT 3-CHAR AUTOCOMPLETE",
     "LIVE ON ITCH.IO TOO: https://kirosamurai.itch.io/crillick (Web: 18 ov (47b) · itch.io: 17 ov (93b))",
-    "QUESTION BANK: 139 VERIFIED GENERAL PROMPTS · 17+ DAYS RUNWAY",
+    "QUESTION BANK: 150 VERIFIED GENERAL PROMPTS · 17+ DAYS RUNWAY",
     "TOP KITS: CHE (58), MUM (12), BLR (12), IND (11)",
     "TODAY'S REEL LANGUAGE: HINDI / HINGLISH (Day A)"
   ],
@@ -61,7 +61,7 @@
     },
     {
       "sym": "$REELS",
-      "label": "484 YT Views",
+      "label": "486 YT Views",
       "delta": "1 LIVE",
       "up": true
     }
@@ -135,7 +135,7 @@
     {
       "date": "Dec 19",
       "iso": "2026-12-19",
-      "views": 962
+      "views": 964
     }
   ],
   "channels": [
@@ -188,7 +188,7 @@
           "velocity_vph": "3 clicks",
           "views": "5 shares",
           "like_pct": "100",
-          "duration_s": 139,
+          "duration_s": 150,
           "outlier_x": "PRE-UPI",
           "title": "Monetization Signal: 3 players already clicked ODI/Test Pass before Razorpay is even live!",
           "url": "https://crillick.crillick.workers.dev/?admin=1"
@@ -205,6 +205,13 @@
       ],
       "previous_drops": [
         {
+          "title": "feat(questions): add cricket techniques, 36 creative player archetypes, ",
+          "url": "https://github.com/Kirosamurai/crillick/commit/546fbcb",
+          "date": "2026-12-19",
+          "duration": "546fbcb",
+          "views": "LIVE"
+        },
+        {
           "title": "fix(stage): keep stadium background animation alive during post-ball rev",
           "url": "https://github.com/Kirosamurai/crillick/commit/95288f6",
           "date": "2026-12-17",
@@ -217,13 +224,6 @@
           "date": "2026-12-17",
           "duration": "dec0afe",
           "views": "LIVE"
-        },
-        {
-          "title": "feat(gazette): add 0-token live YouTube Shorts view tracking for @clips.",
-          "url": "https://github.com/Kirosamurai/crillick/commit/ab9f2bf",
-          "date": "2026-12-17",
-          "duration": "ab9f2bf",
-          "views": "LIVE"
         }
       ]
     },
@@ -232,7 +232,7 @@
       "name": "Reels & Social Distribution Tracker",
       "category": "Clips Produced by Dedicated Reels Agent · Tracked Live Here",
       "handle": "YT: @clips.dailycrillick · Desktop\\clips\\crillick",
-      "cpm": "484 Views (1 Live)",
+      "cpm": "486 Views (1 Live)",
       "queue": [
         {
           "slug": "reel-day-a-hindi",
@@ -297,7 +297,7 @@
           "url": "https://www.youtube.com/shorts/B0yvT3GGny0",
           "date": "2026-12-19",
           "duration": "YT Short",
-          "views": "484"
+          "views": "486"
         },
         {
           "title": "[READY TO POST] 2026-12-16_hi_wrong_guess_trap.mp4",
