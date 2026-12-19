@@ -3,28 +3,28 @@
   "owner": "Orchestrator — Account #1",
   "section_name": "FINANCE, BUSINESS & LIFESTYLE",
   "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
-  "edition_date": "Friday, December 18, 2026",
-  "edition_number": "VOL. I · NO. 18",
-  "updated_at": "2026-12-18 08:27 IST",
-  "headline": "8 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
-  "subheadline": "Next on the wire: Naming Faf du Plessis gets you OUT in this cricket game 💀 #cricket · 43 clips pending on Content Rewards (0 approved, 0 rejected).",
+  "edition_date": "Saturday, December 19, 2026",
+  "edition_number": "VOL. I · NO. 19",
+  "updated_at": "2026-12-19 08:28 IST",
+  "headline": "2 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
+  "subheadline": "Next on the wire: Wait... a Full-Size Fridge Inside a Foldable BOXABL House? 💀 @boxabl · 46 clips pending on Content Rewards (0 approved, 0 rejected).",
   "kpis": {
     "money_generated_usd": 0.0,
-    "money_pending_est_usd": 1.22,
-    "money_label": "Approved Payout (43 Pending)",
-    "total_views_28d": 8570,
-    "cr_pending_clips": 43,
+    "money_pending_est_usd": 1.39,
+    "money_label": "Approved Payout (46 Pending)",
+    "total_views_28d": 8128,
+    "cr_pending_clips": 46,
     "cr_approved_clips": 0,
     "cr_rejected_clips": 0,
     "tier1_pct": 15.8,
     "tier1_target_pct": 45.0,
-    "clips_queued": 8,
+    "clips_queued": 2,
     "storage_freed_mb": 145.7
   },
   "ticker_items": [
     "TJR $100K POOL · ACTIVE",
     "BOXABL $117,244 REMAINING · $1.00 / 1K CPM",
-    "CONTENT REWARDS: 43 PENDING · 0 REJECTED",
+    "CONTENT REWARDS: 46 PENDING · 0 REJECTED",
     "US-AWAKE SLOTS LOCKED: 23:30 / 02:30 / 04:30 / 06:30 IST",
     "$EMPIRE-12S ▲ +340% VELOCITY",
     "#MOTIVATION ▼ DELISTED (NON-T1 LEAK PLUGGED)",
@@ -58,11 +58,6 @@
   ],
   "rolling_daily_views": [
     {
-      "date": "Dec 05",
-      "iso": "2026-12-05",
-      "views": 620
-    },
-    {
       "date": "Dec 06",
       "iso": "2026-12-06",
       "views": 2163
@@ -75,7 +70,7 @@
     {
       "date": "Dec 08",
       "iso": "2026-12-08",
-      "views": 1266
+      "views": 1267
     },
     {
       "date": "Dec 09",
@@ -105,27 +100,32 @@
     {
       "date": "Dec 14",
       "iso": "2026-12-14",
-      "views": 83
+      "views": 42
     },
     {
       "date": "Dec 15",
       "iso": "2026-12-15",
-      "views": 439
+      "views": 421
     },
     {
       "date": "Dec 16",
       "iso": "2026-12-16",
-      "views": 345
+      "views": 371
     },
     {
       "date": "Dec 17",
       "iso": "2026-12-17",
-      "views": 220
+      "views": 243
     },
     {
       "date": "Dec 18",
       "iso": "2026-12-18",
-      "views": 256
+      "views": 284
+    },
+    {
+      "date": "Dec 19",
+      "iso": "2026-12-19",
+      "views": 159
     }
   ],
   "channels": [
@@ -136,65 +136,37 @@
       "handle": "YT: clips.dailyharden · IG: @daily.clipharden",
       "cpm": "$100K Pool · 50%+ T1 Req",
       "campaign_url": "https://contentrewards.com/c/campaigns/a2730f07-3202-4e24-8b92-9d7a34e29383",
-      "queue": [
-        {
-          "slug": "crillick-en-famous-out-vs-mega-six",
-          "title": "Naming Faf du Plessis gets you OUT in this cricket game 💀 #cricket",
-          "scheduled_iso": "2026-12-18T19:30:00+05:30",
-          "ist_label": "Dec 18 · 19:30 IST",
-          "est_label": "09:00 AM EST",
-          "location": "Mumbai, India",
-          "format": "MICRO-LOOP"
-        },
-        {
-          "slug": "tjr-inverse-fvg-ny-reversal",
-          "title": "What Is an Inverse Fair Value Gap? (NY Reversal Rule) 💰 #TJR",
-          "scheduled_iso": "2026-12-18T20:00:00+05:30",
-          "ist_label": "Dec 18 · 20:00 IST",
-          "est_label": "09:30 AM EST",
-          "location": "Chicago IL, USA",
-          "format": "US TRADING"
-        },
-        {
-          "slug": "turok-nickeh30-called-it",
-          "title": "NickEh30 called the Turok Origins reveal before anyone else #turok #dinohunter",
-          "scheduled_iso": "2026-12-18T21:30:00+05:30",
-          "ist_label": "Dec 18 · 21:30 IST",
-          "est_label": "11:00 AM EST",
-          "location": "Los Angeles, CA",
-          "format": "MICRO-LOOP"
-        }
-      ],
+      "queue": [],
       "trends": [
         {
-          "velocity_vph": "4,138.9",
-          "views": "2,418,894",
+          "velocity_vph": "4,000.4",
+          "views": "2,434,060",
           "like_pct": "0.57",
           "duration_s": 29.0,
-          "outlier_x": "230.37",
+          "outlier_x": "231.82",
           "title": "Streamer against evil dad 🤔 #tapcap #clix",
           "date": "20261124",
           "url": "https://www.youtube.com/shorts/E3F3UnY9E0U"
         },
         {
-          "velocity_vph": "2,837.0",
-          "views": "1,045,221",
+          "velocity_vph": "2,664.7",
+          "views": "1,045,774",
           "like_pct": "0.93",
           "duration_s": 12.0,
-          "outlier_x": "181.46",
+          "outlier_x": "181.24",
           "title": "One day 💸 @TJRTrades",
           "date": "20261203",
           "url": "https://www.youtube.com/shorts/A2oMuvTEYUc"
         },
         {
-          "velocity_vph": "2,224.3",
-          "views": "1,833,794",
-          "like_pct": "1.15",
+          "velocity_vph": "729.1",
+          "views": "163,655",
+          "like_pct": "1.44",
           "duration_s": 12.0,
-          "outlier_x": "436.62",
-          "title": "goal for 2027 @TJRTrades  #tjr #wealth #motivation #success #millionaire #discipline",
-          "date": "20261114",
-          "url": "https://www.youtube.com/shorts/rfI-hr_67YM"
+          "outlier_x": "84.36",
+          "title": "Success 🔥 #tjr #success #wealth #moneymindset",
+          "date": "20261210",
+          "url": "https://www.youtube.com/shorts/YMIWj2CUupg"
         }
       ],
       "previous_drops": [
@@ -203,7 +175,7 @@
           "title": "TJR's Exact 50% TradingView Gann Box Settings 🔥 #TJR",
           "duration": "0:24",
           "date": "16 Dec 2026",
-          "views": 57,
+          "views": 70,
           "url": "https://youtube.com/shorts/FFdcIemdam8",
           "status": "LIVE"
         },
@@ -236,15 +208,6 @@
       "campaign_url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
       "queue": [
         {
-          "slug": "boxabl-break-your-foot-walls",
-          "title": "You'd Break Your Foot Kicking a $50,000 BOXABL Wall 🔥 @boxabl",
-          "scheduled_iso": "2026-12-19T04:30:00+05:30",
-          "ist_label": "Dec 19 · 04:30 IST",
-          "est_label": "06:00 PM EST",
-          "location": "Las Vegas NV, USA",
-          "format": "DURABILITY"
-        },
-        {
           "slug": "boxabl-full-size-fridge-reveal",
           "title": "Wait... a Full-Size Fridge Inside a Foldable BOXABL House? 💀 @boxabl",
           "scheduled_iso": "2026-12-19T23:30:00+05:30",
@@ -265,34 +228,34 @@
       ],
       "trends": [
         {
-          "velocity_vph": "387.5",
-          "views": "31,171",
-          "like_pct": "0.42",
+          "velocity_vph": "303.3",
+          "views": "31,682",
+          "like_pct": "0.43",
           "duration_s": 15.0,
-          "outlier_x": "410.14",
+          "outlier_x": "377.17",
           "title": "He pressed the button. Santa gave him a home 🎁🎄 @BOXABL",
           "date": "20261215",
           "url": "https://www.youtube.com/shorts/h0-Kahp7zcc"
         },
         {
-          "velocity_vph": "26.9",
-          "views": "4,747",
-          "like_pct": "1.5",
-          "duration_s": 25.0,
-          "outlier_x": "35.43",
-          "title": "The kids kept her secret ❤️ Normal house or Boxabl? @BOXABL",
-          "date": "20261211",
-          "url": "https://www.youtube.com/shorts/CphMn3EX1vQ"
+          "velocity_vph": "90.2",
+          "views": "9,419",
+          "like_pct": "1.4",
+          "duration_s": 20.0,
+          "outlier_x": "125.59",
+          "title": "A veteran got a home for Christmas @BOXABL",
+          "date": "20261215",
+          "url": "https://www.youtube.com/shorts/uJlI_nMoZa4"
         },
         {
-          "velocity_vph": "19.5",
-          "views": "2,971",
-          "like_pct": "2.86",
-          "duration_s": 33.0,
-          "outlier_x": "22.17",
-          "title": "Rent or a home you own? 🏠 Which would you pick? @BOXABL",
-          "date": "20261212",
-          "url": "https://www.youtube.com/shorts/cXoWtOWyMHc"
+          "velocity_vph": "52.8",
+          "views": "11,843",
+          "like_pct": "0.48",
+          "duration_s": 10.0,
+          "outlier_x": "140.99",
+          "title": "He ordered a Christmas tree... he got a whole house 🎄😱",
+          "date": "20261210",
+          "url": "https://www.youtube.com/shorts/mXobgexgcQo"
         }
       ],
       "previous_drops": [
