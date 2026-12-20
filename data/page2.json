@@ -5,39 +5,39 @@
   "channel_badge": "LIVE: crillick.crillick.workers.dev + kirosamurai.itch.io/crillick · Next Reel: HINDI / HINGLISH (Day A)",
   "edition_date": "Sunday, December 20, 2026",
   "edition_number": "CRILLICK · NO. 20",
-  "updated_at": "2026-12-20 11:56 IST",
-  "headline": "OVERS JUMP TO 128 (+457%) AS 2-INNINGS ODI BOWL-FIRST GOES LIVE",
-  "subheadline": "543 balls played · 21 #1 Rarest No-Balls · High score 24 · 3 organic Pass clicks BEFORE paywall is even turned on · 150 verified questions queued · 57/57 tests green.",
+  "updated_at": "2026-12-20 12:07 IST",
+  "headline": "OVERS JUMP TO 136 (+491%) AS 2-INNINGS ODI BOWL-FIRST GOES LIVE",
+  "subheadline": "549 balls played · 21 #1 Rarest No-Balls · High score 24 · 3 organic Pass clicks BEFORE paywall is even turned on · 150 verified questions queued · 57/57 tests green.",
   "kpis": {
     "money_generated_usd": 0.0,
     "money_label": "Revenue (Pre-Paywall · 3 Pass Clicks)",
-    "total_views_28d": 1866,
-    "total_views": 1866,
+    "total_views_28d": 1872,
+    "total_views": 1872,
     "tier1_pct": null,
     "tier1_target_pct": null,
     "clips_live": 2,
     "clips_queued": 3
   },
   "ticker_items": [
-    "LIVE TRAFFIC: 128 OVERS STARTED · 49 COMPLETED · 543 BALLS PLAYED",
+    "LIVE TRAFFIC: 136 OVERS STARTED · 49 COMPLETED · 549 BALLS PLAYED",
     "REEL VIEWS: 1,323 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
     "REVENUE: $0.00 (INTENTIONAL FREE GROWTH PHASE · 3 ORGANIC PASS CLICKS ALREADY!)",
     "JUST SHIPPED: 2-INNINGS ODI BOWLING-FIRST (NOILLIRK) + STRICT 3-CHAR AUTOCOMPLETE",
-    "LIVE ON ITCH.IO TOO: https://kirosamurai.itch.io/crillick (Web: 26 ov (94b) · itch.io: 19 ov (111b))",
+    "LIVE ON ITCH.IO TOO: https://kirosamurai.itch.io/crillick (Web: 34 ov (100b) · itch.io: 19 ov (111b))",
     "QUESTION BANK: 150 VERIFIED GENERAL PROMPTS · 17+ DAYS RUNWAY",
-    "TOP KITS: CHE (60), IND (13), MUM (12), BLR (12)",
+    "TOP KITS: CHE (68), IND (13), MUM (12), BLR (12)",
     "TODAY'S REEL LANGUAGE: HINDI / HINGLISH (Day A)"
   ],
   "stock_exchange": [
     {
       "sym": "$OVERS",
-      "label": "128 Live Overs",
-      "delta": "+457%",
+      "label": "136 Live Overs",
+      "delta": "+491%",
       "up": true
     },
     {
       "sym": "$BALLS",
-      "label": "543 Played",
+      "label": "549 Played",
       "delta": "21 #1 NB",
       "up": true
     },
@@ -135,7 +135,7 @@
     {
       "date": "Dec 20",
       "iso": "2026-12-20",
-      "views": 1866
+      "views": 1872
     }
   ],
   "channels": [
@@ -144,7 +144,7 @@
       "name": "Morning To-Do List & Live Game Traffic",
       "category": "Today's Chill Action Plan · Zero-Stress Founder Briefing",
       "handle": "crillick.crillick.workers.dev",
-      "cpm": "128 Overs · 543 Balls",
+      "cpm": "136 Overs · 549 Balls",
       "queue": [
         {
           "slug": "todo-1-daily-reel",
@@ -176,12 +176,12 @@
       ],
       "trends": [
         {
-          "velocity_vph": "128 overs",
-          "views": "543 balls",
-          "like_pct": "38",
+          "velocity_vph": "136 overs",
+          "views": "549 balls",
+          "like_pct": "36",
           "duration_s": 24,
           "outlier_x": "21 #1 NB",
-          "title": "Live Funnel: 92 Daily T20 starts · 31 finished · Avg 7.9 runs · Top 24",
+          "title": "Live Funnel: 100 Daily T20 starts · 31 finished · Avg 7.9 runs · Top 24",
           "url": "https://crillick.crillick.workers.dev/?admin=1"
         },
         {
@@ -195,11 +195,11 @@
         },
         {
           "velocity_vph": "Top Kits",
-          "views": "CHE (60), IND (13), MUM (12), BLR (12)",
+          "views": "CHE (68), IND (13), MUM (12), BLR (12)",
           "like_pct": "99",
           "duration_s": 10,
           "outlier_x": "IND ODI",
-          "title": "Traffic Sources: Web: 26 ov (94b) · itch.io: 19 ov (111b) · Top Kits: CHE (60), IND (13), MUM (12), BLR (12)",
+          "title": "Traffic Sources: Web: 34 ov (100b) · itch.io: 19 ov (111b) · Top Kits: CHE (68), IND (13), MUM (12), BLR (12)",
           "url": "https://crillick.crillick.workers.dev/"
         }
       ],
@@ -318,7 +318,7 @@
   ],
   "editorial_notes": {
     "forecast": "Sunny & calm chai weather ☕ — Traffic nearly 3x'd overnight, 0 crashes, zero reason to stress.",
-    "market_brief": "Good morning! Deep breath — you are WAY ahead of where most indie games ever get. Crillick is LIVE on Cloudflare Workers with 57/57 passing tests, 121 verified questions, and real people ALREADY playing: 128 overs started (up from 23 yesterday!), 543 balls bowled, 30 sixes, 21 #1 Rarest No-Balls, and 3 organic clicks on the ODI/Test Pass CTA even though you intentionally kept paywalls off to grow first! Today's Revenue shows $0.00 ONLY because you chose to gather recurring players before switching on Razorpay — that's discipline, not a problem. All you need to do today is TWO chill 5-minute wins: post 1 Reel from Desktop\\clips\\crillick and drop 1 pre-written message from docs/SOCIAL_POSTS_PACK.md. That's it!",
+    "market_brief": "Good morning! Deep breath — you are WAY ahead of where most indie games ever get. Crillick is LIVE on Cloudflare Workers with 57/57 passing tests, 121 verified questions, and real people ALREADY playing: 136 overs started (up from 23 yesterday!), 549 balls bowled, 33 sixes, 21 #1 Rarest No-Balls, and 3 organic clicks on the ODI/Test Pass CTA even though you intentionally kept paywalls off to grow first! Today's Revenue shows $0.00 ONLY because you chose to gather recurring players before switching on Razorpay — that's discipline, not a problem. All you need to do today is TWO chill 5-minute wins: post 1 Reel from Desktop\\clips\\crillick and drop 1 pre-written message from docs/SOCIAL_POSTS_PACK.md. That's it!",
     "algorithm_horoscope": "You built the stadium, stocked 15+ days of questions, and even shipped 2-Innings ODI Bowling-First. Don't build 10 new features today — let 1 punchy Hinglish Reel reach bored auto drivers, shopkeepers, and IPL WhatsApp groups. One 15-second clip showing Virat Kohli getting CLEAN BOWLED is worth 100 hours of extra coding. Sip your chai, ship 1 clip, and enjoy the ride! 🏏✨",
     "low_view_bench": []
   }
