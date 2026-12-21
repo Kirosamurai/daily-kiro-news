@@ -5,14 +5,14 @@
   "channel_badge": "LIVE: crillick.crillick.workers.dev + kirosamurai.itch.io/crillick · Next Reel: HINDI / HINGLISH (Day A)",
   "edition_date": "Monday, December 21, 2026",
   "edition_number": "CRILLICK · NO. 21",
-  "updated_at": "2026-12-21 21:55 IST",
+  "updated_at": "2026-12-21 22:19 IST",
   "headline": "OVERS JUMP TO 160 (+596%) AS 2-INNINGS ODI BOWL-FIRST GOES LIVE",
   "subheadline": "737 balls played · 28 #1 Rarest No-Balls · High score 24 · 3 organic Pass clicks BEFORE paywall is even turned on · 150 verified questions queued · 57/57 tests green.",
   "kpis": {
     "money_generated_usd": 0.0,
     "money_label": "Revenue (Pre-Paywall · 3 Pass Clicks)",
-    "total_views_28d": 3871,
-    "total_views": 3871,
+    "total_views_28d": 3872,
+    "total_views": 3872,
     "tier1_pct": null,
     "tier1_target_pct": null,
     "clips_live": 5,
@@ -20,7 +20,7 @@
   },
   "ticker_items": [
     "LIVE TRAFFIC: 160 OVERS STARTED · 62 COMPLETED · 737 BALLS PLAYED",
-    "REEL VIEWS: 3,134 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
+    "REEL VIEWS: 3,135 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
     "REVENUE: $0.00 (INTENTIONAL FREE GROWTH PHASE · 3 ORGANIC PASS CLICKS ALREADY!)",
     "JUST SHIPPED: 2-INNINGS ODI BOWLING-FIRST (NOILLIRK) + STRICT 3-CHAR AUTOCOMPLETE",
     "LIVE ON ITCH.IO TOO: https://kirosamurai.itch.io/crillick (Web: 46 ov (141b) · itch.io: 31 ov (258b))",
@@ -61,7 +61,7 @@
     },
     {
       "sym": "$REELS",
-      "label": "3,134 YT Views",
+      "label": "3,135 YT Views",
       "delta": "5 LIVE",
       "up": true
     }
@@ -135,7 +135,7 @@
     {
       "date": "Dec 21",
       "iso": "2026-12-21",
-      "views": 3871
+      "views": 3872
     }
   ],
   "channels": [
@@ -205,6 +205,13 @@
       ],
       "previous_drops": [
         {
+          "title": "feat(payments,kyc): add Razorpay KYC policy pages, server-side orders, H",
+          "url": "https://github.com/Kirosamurai/crillick/commit/31ed781",
+          "date": "2026-12-21",
+          "duration": "31ed781",
+          "views": "LIVE"
+        },
+        {
           "title": "feat(pwa,archive): add Past Daily Archive Coming Soon paywall and 1-tap ",
           "url": "https://github.com/Kirosamurai/crillick/commit/9e9961a",
           "date": "2026-12-20",
@@ -217,13 +224,6 @@
           "date": "2026-12-19",
           "duration": "546fbcb",
           "views": "LIVE"
-        },
-        {
-          "title": "fix(stage): keep stadium background animation alive during post-ball rev",
-          "url": "https://github.com/Kirosamurai/crillick/commit/95288f6",
-          "date": "2026-12-17",
-          "duration": "95288f6",
-          "views": "LIVE"
         }
       ]
     },
@@ -232,7 +232,7 @@
       "name": "Reels & Social Distribution Tracker",
       "category": "Clips Produced by Dedicated Reels Agent · Tracked Live Here",
       "handle": "YT: @clips.dailycrillick · Desktop\\clips\\crillick",
-      "cpm": "3,134 Views (5 Live)",
+      "cpm": "3,135 Views (5 Live)",
       "queue": [
         {
           "slug": "reel-day-a-hindi",
@@ -297,7 +297,7 @@
           "url": "https://www.youtube.com/shorts/luUpSDmrhoM",
           "date": "2026-12-21",
           "duration": "YT Short",
-          "views": "3"
+          "views": "4"
         },
         {
           "title": "Chris Gayle gets you OUT in this cricket rarity game 💀 #cricket",
