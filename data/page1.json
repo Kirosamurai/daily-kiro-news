@@ -3,22 +3,22 @@
   "owner": "Orchestrator — Account #1",
   "section_name": "FINANCE, BUSINESS & LIFESTYLE",
   "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
-  "edition_date": "Saturday, December 19, 2026",
-  "edition_number": "VOL. I · NO. 19",
-  "updated_at": "2026-12-19 08:28 IST",
-  "headline": "2 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
-  "subheadline": "Next on the wire: Wait... a Full-Size Fridge Inside a Foldable BOXABL House? 💀 @boxabl · 46 clips pending on Content Rewards (0 approved, 0 rejected).",
+  "edition_date": "Monday, December 21, 2026",
+  "edition_number": "VOL. I · NO. 21",
+  "updated_at": "2026-12-21 08:26 IST",
+  "headline": "0 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
+  "subheadline": "Next on the wire: Awaiting next batch · 46 clips pending on Content Rewards (0 approved, 0 rejected).",
   "kpis": {
     "money_generated_usd": 0.0,
-    "money_pending_est_usd": 1.39,
+    "money_pending_est_usd": 1.41,
     "money_label": "Approved Payout (46 Pending)",
-    "total_views_28d": 8128,
+    "total_views_28d": 6318,
     "cr_pending_clips": 46,
     "cr_approved_clips": 0,
     "cr_rejected_clips": 0,
     "tier1_pct": 15.8,
     "tier1_target_pct": 45.0,
-    "clips_queued": 2,
+    "clips_queued": 0,
     "storage_freed_mb": 145.7
   },
   "ticker_items": [
@@ -58,24 +58,14 @@
   ],
   "rolling_daily_views": [
     {
-      "date": "Dec 06",
-      "iso": "2026-12-06",
-      "views": 2163
-    },
-    {
-      "date": "Dec 07",
-      "iso": "2026-12-07",
-      "views": 1020
-    },
-    {
       "date": "Dec 08",
       "iso": "2026-12-08",
-      "views": 1267
+      "views": 1408
     },
     {
       "date": "Dec 09",
       "iso": "2026-12-09",
-      "views": 1246
+      "views": 1105
     },
     {
       "date": "Dec 10",
@@ -110,7 +100,7 @@
     {
       "date": "Dec 16",
       "iso": "2026-12-16",
-      "views": 371
+      "views": 403
     },
     {
       "date": "Dec 17",
@@ -120,12 +110,22 @@
     {
       "date": "Dec 18",
       "iso": "2026-12-18",
-      "views": 284
+      "views": 297
     },
     {
       "date": "Dec 19",
       "iso": "2026-12-19",
-      "views": 159
+      "views": 163
+    },
+    {
+      "date": "Dec 20",
+      "iso": "2026-12-20",
+      "views": 0
+    },
+    {
+      "date": "Dec 21",
+      "iso": "2026-12-21",
+      "views": 0
     }
   ],
   "channels": [
@@ -175,7 +175,7 @@
           "title": "TJR's Exact 50% TradingView Gann Box Settings 🔥 #TJR",
           "duration": "0:24",
           "date": "16 Dec 2026",
-          "views": 70,
+          "views": 91,
           "url": "https://youtube.com/shorts/FFdcIemdam8",
           "status": "LIVE"
         },
@@ -206,26 +206,7 @@
       "handle": "YT: clips.dailyharden · IG: @daily.clipharden",
       "cpm": "$1.00 / 1K · $117K Left · 40%+ T1 Req",
       "campaign_url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
-      "queue": [
-        {
-          "slug": "boxabl-full-size-fridge-reveal",
-          "title": "Wait... a Full-Size Fridge Inside a Foldable BOXABL House? 💀 @boxabl",
-          "scheduled_iso": "2026-12-19T23:30:00+05:30",
-          "ist_label": "Dec 19 · 23:30 IST",
-          "est_label": "01:00 PM EST",
-          "location": "Las Vegas NV, USA",
-          "format": "VIRAL HOOK"
-        },
-        {
-          "slug": "boxabl-one-house-per-minute",
-          "title": "Can BOXABL Build 1 House Per Minute Like a Tesla Factory? 💸 @boxabl",
-          "scheduled_iso": "2026-12-20T04:30:00+05:30",
-          "ist_label": "Dec 20 · 04:30 IST",
-          "est_label": "06:00 PM EST",
-          "location": "Las Vegas NV, USA",
-          "format": "MICRO-LOOP"
-        }
-      ],
+      "queue": [],
       "trends": [
         {
           "velocity_vph": "303.3",
