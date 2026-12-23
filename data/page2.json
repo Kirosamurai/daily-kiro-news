@@ -5,40 +5,40 @@
   "channel_badge": "LIVE: crillick.crillick.workers.dev + kirosamurai.itch.io/crillick · Next Reel: HINDI / HINGLISH (Day A)",
   "edition_date": "Wednesday, December 23, 2026",
   "edition_number": "CRILLICK · NO. 23",
-  "updated_at": "2026-12-23 08:30 IST",
-  "headline": "OVERS JUMP TO 195 (+748%) AS 2-INNINGS ODI BOWL-FIRST GOES LIVE",
-  "subheadline": "814 balls played · 31 #1 Rarest No-Balls · High score 24 · 3 organic Pass clicks BEFORE paywall is even turned on · 150 verified questions queued · 57/57 tests green.",
+  "updated_at": "2026-12-23 20:51 IST",
+  "headline": "OVERS JUMP TO 246 (+970%) AS 2-INNINGS ODI BOWL-FIRST GOES LIVE",
+  "subheadline": "946 balls played · 39 #1 Rarest No-Balls · High score 24 · 6 organic Pass clicks BEFORE paywall is even turned on · 182 verified questions queued · 57/57 tests green.",
   "kpis": {
     "money_generated_usd": 0.0,
-    "money_label": "Revenue (Pre-Paywall · 3 Pass Clicks)",
-    "total_views_28d": 7148,
-    "total_views": 7148,
+    "money_label": "Revenue (Pre-Paywall · 6 Pass Clicks)",
+    "total_views_28d": 7359,
+    "total_views": 7359,
     "tier1_pct": null,
     "tier1_target_pct": null,
-    "clips_live": 8,
+    "clips_live": 10,
     "clips_queued": 3
   },
   "ticker_items": [
-    "LIVE TRAFFIC: 195 OVERS STARTED · 69 COMPLETED · 814 BALLS PLAYED",
-    "REEL VIEWS: 6,334 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
-    "REVENUE: $0.00 (INTENTIONAL FREE GROWTH PHASE · 3 ORGANIC PASS CLICKS ALREADY!)",
+    "LIVE TRAFFIC: 246 OVERS STARTED · 82 COMPLETED · 946 BALLS PLAYED",
+    "REEL VIEWS: 6,413 TOTAL · 1 CLIP(S) IN DESKTOP/CLIPS/CRILLICK (2-DAY AUTO-CLEAN)",
+    "REVENUE: $0.00 (INTENTIONAL FREE GROWTH PHASE · 6 ORGANIC PASS CLICKS ALREADY!)",
     "JUST SHIPPED: 2-INNINGS ODI BOWLING-FIRST (NOILLIRK) + STRICT 3-CHAR AUTOCOMPLETE",
-    "LIVE ON ITCH.IO TOO: https://kirosamurai.itch.io/crillick (Web: 71 ov (165b) · itch.io: 41 ov (311b))",
-    "QUESTION BANK: 150 VERIFIED GENERAL PROMPTS · 17+ DAYS RUNWAY",
-    "TOP KITS: CHE (98), IND (21), MUM (20), BLR (15)",
+    "LIVE ON ITCH.IO TOO: https://kirosamurai.itch.io/crillick (Web: 112 ov (238b) · itch.io: 51 ov (370b))",
+    "QUESTION BANK: 182 VERIFIED GENERAL PROMPTS · 17+ DAYS RUNWAY",
+    "TOP KITS: CHE (133), IND (25), BLR (22), MUM (20)",
     "TODAY'S REEL LANGUAGE: HINDI / HINGLISH (Day A)"
   ],
   "stock_exchange": [
     {
       "sym": "$OVERS",
-      "label": "195 Live Overs",
-      "delta": "+748%",
+      "label": "246 Live Overs",
+      "delta": "+970%",
       "up": true
     },
     {
       "sym": "$BALLS",
-      "label": "814 Played",
-      "delta": "31 #1 NB",
+      "label": "946 Played",
+      "delta": "39 #1 NB",
       "up": true
     },
     {
@@ -50,19 +50,19 @@
     {
       "sym": "$PASS",
       "label": "Paywall Demand",
-      "delta": "3 CLICKS",
+      "delta": "6 CLICKS",
       "up": true
     },
     {
       "sym": "$ITCH",
-      "label": "41 itch.io Ov",
-      "delta": "311 BALLS",
+      "label": "51 itch.io Ov",
+      "delta": "370 BALLS",
       "up": true
     },
     {
       "sym": "$REELS",
-      "label": "6,334 YT Views",
-      "delta": "8 LIVE",
+      "label": "6,413 YT Views",
+      "delta": "10 LIVE",
       "up": true
     }
   ],
@@ -135,7 +135,7 @@
     {
       "date": "Dec 23",
       "iso": "2026-12-23",
-      "views": 7148
+      "views": 7359
     }
   ],
   "channels": [
@@ -144,12 +144,12 @@
       "name": "Morning To-Do List & Live Game Traffic",
       "category": "Today's Chill Action Plan · Zero-Stress Founder Briefing",
       "handle": "crillick.crillick.workers.dev",
-      "cpm": "195 Overs · 814 Balls",
+      "cpm": "246 Overs · 946 Balls",
       "queue": [
         {
           "slug": "todo-1-daily-reel",
           "title": "1. Review & post today's HINDI / HINGLISH (Day A) Reel (1 clip ready in Desktop\\clips\\crillick)",
-          "scheduled_iso": "2026-12-23T19:00:00+05:30",
+          "scheduled_iso": "2026-12-24T10:00:00+05:30",
           "ist_label": "5 min · Highest-leverage growth move",
           "est_label": "WIN #1",
           "location": "Desktop\\clips\\crillick -> IG Reels + YT Shorts",
@@ -158,7 +158,7 @@
         {
           "slug": "todo-2-social-drop",
           "title": "2. Copy-paste 1 post from docs/SOCIAL_POSTS_PACK.md to WhatsApp / X / r/WebGames",
-          "scheduled_iso": "2026-12-23T20:30:00+05:30",
+          "scheduled_iso": "2026-12-24T19:00:00+05:30",
           "ist_label": "4 min · Auto-stand / Dukaan / Friends groups",
           "est_label": "WIN #2",
           "location": "docs/SOCIAL_POSTS_PACK.md",
@@ -167,7 +167,7 @@
         {
           "slug": "todo-3-odi-playtest",
           "title": "3. Play 1 quick 2-Innings ODI (Bowl 1st -> Bat Chase) on your phone & check Admin Health",
-          "scheduled_iso": "2026-12-24T09:00:00+05:30",
+          "scheduled_iso": "2026-12-24T20:30:00+05:30",
           "ist_label": "3 min · Pure fun QA over morning chai",
           "est_label": "WIN #3",
           "location": "crillick.crillick.workers.dev/?admin=1",
@@ -176,34 +176,41 @@
       ],
       "trends": [
         {
-          "velocity_vph": "195 overs",
-          "views": "814 balls",
-          "like_pct": "35",
+          "velocity_vph": "246 overs",
+          "views": "946 balls",
+          "like_pct": "33",
           "duration_s": 24,
-          "outlier_x": "31 #1 NB",
-          "title": "Live Funnel: 143 Daily T20 starts · 41 finished · Avg 8.8 runs · Top 24",
+          "outlier_x": "39 #1 NB",
+          "title": "Live Funnel: 183 Daily T20 starts · 47 finished · Avg 8.9 runs · Top 24",
           "url": "https://crillick.crillick.workers.dev/?admin=1"
         },
         {
-          "velocity_vph": "3 clicks",
+          "velocity_vph": "6 clicks",
           "views": "5 shares",
           "like_pct": "100",
-          "duration_s": 150,
+          "duration_s": 182,
           "outlier_x": "PRE-UPI",
-          "title": "Monetization Signal: 3 players already clicked ODI/Test Pass before Razorpay is even live!",
+          "title": "Monetization Signal: 6 players already clicked ODI/Test Pass before Razorpay is even live!",
           "url": "https://crillick.crillick.workers.dev/?admin=1"
         },
         {
           "velocity_vph": "Top Kits",
-          "views": "CHE (98), IND (21), MUM (20), BLR (15)",
+          "views": "CHE (133), IND (25), BLR (22), MUM (20)",
           "like_pct": "99",
           "duration_s": 10,
           "outlier_x": "IND ODI",
-          "title": "Traffic Sources: Web: 71 ov (165b) · itch.io: 41 ov (311b) · Top Kits: CHE (98), IND (21), MUM (20), BLR (15)",
+          "title": "Traffic Sources: Web: 112 ov (238b) · itch.io: 51 ov (370b) · Top Kits: CHE (133), IND (25), BLR (22), MUM (20)",
           "url": "https://crillick.crillick.workers.dev/"
         }
       ],
       "previous_drops": [
+        {
+          "title": "feat(pinpoint,questions): add 2007-2026 Pinpoint Ball keypad, +32 top-up",
+          "url": "https://github.com/Kirosamurai/crillick/commit/a61b0f0",
+          "date": "2026-12-23",
+          "duration": "a61b0f0",
+          "views": "LIVE"
+        },
         {
           "title": "feat(payments,kyc): add Razorpay KYC policy pages, server-side orders, H",
           "url": "https://github.com/Kirosamurai/crillick/commit/31ed781",
@@ -217,13 +224,6 @@
           "date": "2026-12-20",
           "duration": "9e9961a",
           "views": "LIVE"
-        },
-        {
-          "title": "feat(questions): add cricket techniques, 36 creative player archetypes, ",
-          "url": "https://github.com/Kirosamurai/crillick/commit/546fbcb",
-          "date": "2026-12-19",
-          "duration": "546fbcb",
-          "views": "LIVE"
         }
       ]
     },
@@ -232,12 +232,12 @@
       "name": "Reels & Social Distribution Tracker",
       "category": "Clips Produced by Dedicated Reels Agent · Tracked Live Here",
       "handle": "YT: @clips.dailycrillick · Desktop\\clips\\crillick",
-      "cpm": "6,334 Views (8 Live)",
+      "cpm": "6,413 Views (10 Live)",
       "queue": [
         {
           "slug": "reel-day-a-hindi",
           "title": "Day A (Hindi/Hinglish): 'Dukaan / Auto Stand pe khali baithe ho? Kohli bol diya toh CLEAN BOWLED!'",
-          "scheduled_iso": "2026-12-23T19:00:00+05:30",
+          "scheduled_iso": "2026-12-24T10:00:00+05:30",
           "ist_label": "Target: 19:00 IST prime India scroll",
           "est_label": "DAY A · HI",
           "location": "Desktop\\clips\\crillick (auto-deletes >2d)",
@@ -255,7 +255,7 @@
         {
           "slug": "social-reddit-x-pack",
           "title": "Reddit (r/WebGames, r/IPL, r/CricketShitpost) + X Templates Ready (HITL script armed)",
-          "scheduled_iso": "2026-12-23T20:30:00+05:30",
+          "scheduled_iso": "2026-12-24T19:00:00+05:30",
           "ist_label": "Add keys in .env.social when ready",
           "est_label": "SOCIAL PACK",
           "location": "scripts/social-post.py",
@@ -293,22 +293,22 @@
       ],
       "previous_drops": [
         {
+          "title": "Shreyas Iyer = CLEAN BOWLED 💀 vs 1% KKR Pick = MAXIMUM SIX! #cricket",
+          "url": "https://www.youtube.com/shorts/hKUf9bE0g5I",
+          "date": "2026-12-23",
+          "duration": "YT Short",
+          "views": "69"
+        },
+        {
+          "title": "Gautam Gambhir OUT 💀 vs 1% KKR Pick = MEGA SIX! Over #23 #cricket",
+          "url": "https://www.youtube.com/shorts/fd_Oi2LCp38",
+          "date": "2026-12-23",
+          "duration": "YT Short",
+          "views": "5"
+        },
+        {
           "title": "KL Rahul = 98.2% OUT 💀 vs #1 Rarest IPL Pick = +7 NO-BALL SIX! #cricket",
           "url": "https://www.youtube.com/shorts/iww6ru4arNM",
-          "date": "2026-12-23",
-          "duration": "YT Short",
-          "views": "1000"
-        },
-        {
-          "title": "3-2-1! Rohit Sharma bola aur OUT 💀 1% IPL Pick = MEGA SIX! #cricket",
-          "url": "https://www.youtube.com/shorts/Yq0nB1rDdMY",
-          "date": "2026-12-23",
-          "duration": "YT Short",
-          "views": "1100"
-        },
-        {
-          "title": "MS Dhoni gets you OUT in this India ODI rarity game 💀 #cricket",
-          "url": "https://www.youtube.com/shorts/CzexAyC6ObY",
           "date": "2026-12-23",
           "duration": "YT Short",
           "views": "1000"
@@ -318,7 +318,7 @@
   ],
   "editorial_notes": {
     "forecast": "Sunny & calm chai weather ☕ — Traffic nearly 3x'd overnight, 0 crashes, zero reason to stress.",
-    "market_brief": "Good morning! Deep breath — you are WAY ahead of where most indie games ever get. Crillick is LIVE on Cloudflare Workers with 57/57 passing tests, 121 verified questions, and real people ALREADY playing: 195 overs started (up from 23 yesterday!), 814 balls bowled, 66 sixes, 31 #1 Rarest No-Balls, and 3 organic clicks on the ODI/Test Pass CTA even though you intentionally kept paywalls off to grow first! Today's Revenue shows $0.00 ONLY because you chose to gather recurring players before switching on Razorpay — that's discipline, not a problem. All you need to do today is TWO chill 5-minute wins: post 1 Reel from Desktop\\clips\\crillick and drop 1 pre-written message from docs/SOCIAL_POSTS_PACK.md. That's it!",
+    "market_brief": "Good morning! Deep breath — you are WAY ahead of where most indie games ever get. Crillick is LIVE on Cloudflare Workers with 57/57 passing tests, 121 verified questions, and real people ALREADY playing: 246 overs started (up from 23 yesterday!), 946 balls bowled, 88 sixes, 39 #1 Rarest No-Balls, and 6 organic clicks on the ODI/Test Pass CTA even though you intentionally kept paywalls off to grow first! Today's Revenue shows $0.00 ONLY because you chose to gather recurring players before switching on Razorpay — that's discipline, not a problem. All you need to do today is TWO chill 5-minute wins: post 1 Reel from Desktop\\clips\\crillick and drop 1 pre-written message from docs/SOCIAL_POSTS_PACK.md. That's it!",
     "algorithm_horoscope": "You built the stadium, stocked 15+ days of questions, and even shipped 2-Innings ODI Bowling-First. Don't build 10 new features today — let 1 punchy Hinglish Reel reach bored auto drivers, shopkeepers, and IPL WhatsApp groups. One 15-second clip showing Virat Kohli getting CLEAN BOWLED is worth 100 hours of extra coding. Sip your chai, ship 1 clip, and enjoy the ride! 🏏✨",
     "low_view_bench": []
   }
