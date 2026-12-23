@@ -3,17 +3,17 @@
   "owner": "Orchestrator — Account #1",
   "section_name": "FINANCE, BUSINESS & LIFESTYLE",
   "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
-  "edition_date": "Tuesday, December 22, 2026",
-  "edition_number": "VOL. I · NO. 22",
-  "updated_at": "2026-12-22 08:26 IST",
+  "edition_date": "Wednesday, December 23, 2026",
+  "edition_number": "VOL. I · NO. 23",
+  "updated_at": "2026-12-23 08:26 IST",
   "headline": "0 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
-  "subheadline": "Next on the wire: Awaiting next batch · 48 clips pending on Content Rewards (0 approved, 0 rejected).",
+  "subheadline": "Next on the wire: Awaiting next batch · 52 clips pending on Content Rewards (0 approved, 0 rejected).",
   "kpis": {
     "money_generated_usd": 0.0,
-    "money_pending_est_usd": 1.18,
-    "money_label": "Approved Payout (48 Pending)",
+    "money_pending_est_usd": 1.14,
+    "money_label": "Approved Payout (52 Pending)",
     "total_views_28d": 6318,
-    "cr_pending_clips": 48,
+    "cr_pending_clips": 52,
     "cr_approved_clips": 0,
     "cr_rejected_clips": 0,
     "tier1_pct": 15.8,
@@ -24,7 +24,7 @@
   "ticker_items": [
     "TJR $100K POOL · ACTIVE",
     "BOXABL $117,244 REMAINING · $1.00 / 1K CPM",
-    "CONTENT REWARDS: 48 PENDING · 0 REJECTED",
+    "CONTENT REWARDS: 52 PENDING · 0 REJECTED",
     "US-AWAKE SLOTS LOCKED: 23:30 / 02:30 / 04:30 / 06:30 IST",
     "$EMPIRE-12S ▲ +340% VELOCITY",
     "#MOTIVATION ▼ DELISTED (NON-T1 LEAK PLUGGED)",
@@ -58,11 +58,6 @@
   ],
   "rolling_daily_views": [
     {
-      "date": "Dec 09",
-      "iso": "2026-12-09",
-      "views": 1105
-    },
-    {
       "date": "Dec 10",
       "iso": "2026-12-10",
       "views": 589
@@ -90,12 +85,12 @@
     {
       "date": "Dec 15",
       "iso": "2026-12-15",
-      "views": 166
+      "views": 23
     },
     {
       "date": "Dec 16",
       "iso": "2026-12-16",
-      "views": 425
+      "views": 408
     },
     {
       "date": "Dec 17",
@@ -120,12 +115,17 @@
     {
       "date": "Dec 21",
       "iso": "2026-12-21",
-      "views": 11
+      "views": 13
     },
     {
       "date": "Dec 22",
       "iso": "2026-12-22",
-      "views": 1
+      "views": 242
+    },
+    {
+      "date": "Dec 23",
+      "iso": "2026-12-23",
+      "views": 2
     }
   ],
   "channels": [
@@ -171,30 +171,30 @@
       ],
       "previous_drops": [
         {
+          "id": "mMoPexa9J4w",
+          "title": "Robert McGee setting the standard in Chicago 🔥 @iamrobertmcgee @craftmedia_studio #ad",
+          "duration": "0:14",
+          "date": "22 Dec 2026",
+          "views": 1,
+          "url": "https://youtube.com/shorts/mMoPexa9J4w",
+          "status": "LIVE"
+        },
+        {
+          "id": "a4t4op0nmoI",
+          "title": "Inside the CraftMedia Holiday Dinner in Chicago 🥂 @craftmedia_studio #ad",
+          "duration": "0:16",
+          "date": "22 Dec 2026",
+          "views": 113,
+          "url": "https://youtube.com/shorts/a4t4op0nmoI",
+          "status": "LIVE"
+        },
+        {
           "id": "FFdcIemdam8",
           "title": "TJR's Exact 50% TradingView Gann Box Settings 🔥 #TJR",
           "duration": "0:24",
           "date": "16 Dec 2026",
-          "views": 102,
+          "views": 111,
           "url": "https://youtube.com/shorts/FFdcIemdam8",
-          "status": "LIVE"
-        },
-        {
-          "id": "Ogb4qTnjPys",
-          "title": "Do Not Say You Will Start Tomorrow #TJR",
-          "duration": "0:26",
-          "date": "16 Dec 2026",
-          "views": 0,
-          "url": "https://youtube.com/shorts/Ogb4qTnjPys",
-          "status": "LIVE"
-        },
-        {
-          "id": "TF4-ALOlmAk",
-          "title": "Stop Falling For This 5-Minute Chart Trap #TJR",
-          "duration": "0:20",
-          "date": "15 Dec 2026",
-          "views": 2,
-          "url": "https://youtube.com/shorts/TF4-ALOlmAk",
           "status": "LIVE"
         }
       ]
