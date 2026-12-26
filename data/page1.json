@@ -3,9 +3,9 @@
   "owner": "Orchestrator — Account #1",
   "section_name": "FINANCE, BUSINESS & LIFESTYLE",
   "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
-  "edition_date": "Friday, December 25, 2026",
-  "edition_number": "VOL. I · NO. 25",
-  "updated_at": "2026-12-25 08:26 IST",
+  "edition_date": "Saturday, December 26, 2026",
+  "edition_number": "VOL. I · NO. 26",
+  "updated_at": "2026-12-26 08:27 IST",
   "headline": "0 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
   "subheadline": "Next on the wire: Awaiting next batch · 56 clips pending on Content Rewards (0 approved, 0 rejected).",
   "kpis": {
@@ -57,11 +57,6 @@
     }
   ],
   "rolling_daily_views": [
-    {
-      "date": "Dec 12",
-      "iso": "2026-12-12",
-      "views": 180
-    },
     {
       "date": "Dec 13",
       "iso": "2026-12-13",
@@ -115,7 +110,7 @@
     {
       "date": "Dec 23",
       "iso": "2026-12-23",
-      "views": 101
+      "views": 100
     },
     {
       "date": "Dec 24",
@@ -125,6 +120,11 @@
     {
       "date": "Dec 25",
       "iso": "2026-12-25",
+      "views": 0
+    },
+    {
+      "date": "Dec 26",
+      "iso": "2026-12-26",
       "views": 0
     }
   ],
@@ -137,38 +137,7 @@
       "cpm": "$100K Pool · 50%+ T1 Req",
       "campaign_url": "https://contentrewards.com/c/campaigns/a2730f07-3202-4e24-8b92-9d7a34e29383",
       "queue": [],
-      "trends": [
-        {
-          "velocity_vph": "4,000.4",
-          "views": "2,434,060",
-          "like_pct": "0.57",
-          "duration_s": 29.0,
-          "outlier_x": "231.82",
-          "title": "Streamer against evil dad 🤔 #tapcap #clix",
-          "date": "20261124",
-          "url": "https://www.youtube.com/shorts/E3F3UnY9E0U"
-        },
-        {
-          "velocity_vph": "2,664.7",
-          "views": "1,045,774",
-          "like_pct": "0.93",
-          "duration_s": 12.0,
-          "outlier_x": "181.24",
-          "title": "One day 💸 @TJRTrades",
-          "date": "20261203",
-          "url": "https://www.youtube.com/shorts/A2oMuvTEYUc"
-        },
-        {
-          "velocity_vph": "729.1",
-          "views": "163,655",
-          "like_pct": "1.44",
-          "duration_s": 12.0,
-          "outlier_x": "84.36",
-          "title": "Success 🔥 #tjr #success #wealth #moneymindset",
-          "date": "20261210",
-          "url": "https://www.youtube.com/shorts/YMIWj2CUupg"
-        }
-      ],
+      "trends": [],
       "previous_drops": [
         {
           "id": "XCHRIzl4Sbs",
@@ -207,38 +176,7 @@
       "cpm": "$1.00 / 1K · $117K Left · 40%+ T1 Req",
       "campaign_url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
       "queue": [],
-      "trends": [
-        {
-          "velocity_vph": "303.3",
-          "views": "31,682",
-          "like_pct": "0.43",
-          "duration_s": 15.0,
-          "outlier_x": "377.17",
-          "title": "He pressed the button. Santa gave him a home 🎁🎄 @BOXABL",
-          "date": "20261215",
-          "url": "https://www.youtube.com/shorts/h0-Kahp7zcc"
-        },
-        {
-          "velocity_vph": "90.2",
-          "views": "9,419",
-          "like_pct": "1.4",
-          "duration_s": 20.0,
-          "outlier_x": "125.59",
-          "title": "A veteran got a home for Christmas @BOXABL",
-          "date": "20261215",
-          "url": "https://www.youtube.com/shorts/uJlI_nMoZa4"
-        },
-        {
-          "velocity_vph": "52.8",
-          "views": "11,843",
-          "like_pct": "0.48",
-          "duration_s": 10.0,
-          "outlier_x": "140.99",
-          "title": "He ordered a Christmas tree... he got a whole house 🎄😱",
-          "date": "20261210",
-          "url": "https://www.youtube.com/shorts/mXobgexgcQo"
-        }
-      ],
+      "trends": [],
       "previous_drops": [
         {
           "id": "EeTn7E6dHtc",
