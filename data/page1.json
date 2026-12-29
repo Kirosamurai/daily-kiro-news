@@ -3,17 +3,17 @@
   "owner": "Orchestrator — Account #1",
   "section_name": "FINANCE, BUSINESS & LIFESTYLE",
   "channel_badge": "YT: clips.dailyharden · IG: @daily.clipharden",
-  "edition_date": "Monday, December 28, 2026",
-  "edition_number": "VOL. I · NO. 28",
-  "updated_at": "2026-12-28 08:27 IST",
+  "edition_date": "Tuesday, December 29, 2026",
+  "edition_number": "VOL. I · NO. 29",
+  "updated_at": "2026-12-29 08:28 IST",
   "headline": "0 US PRIME-TIME DROPS ARMED AS TJR & BOXABL RUN SIMULTANEOUSLY",
-  "subheadline": "Next on the wire: Awaiting next batch · 48 clips pending on Content Rewards (0 approved, 8 rejected).",
+  "subheadline": "Next on the wire: Awaiting next batch · 49 clips pending on Content Rewards (0 approved, 8 rejected).",
   "kpis": {
     "money_generated_usd": 0.0,
-    "money_pending_est_usd": 1.21,
-    "money_label": "Approved Payout (48 Pending)",
+    "money_pending_est_usd": 1.39,
+    "money_label": "Approved Payout (49 Pending)",
     "total_views_28d": 6318,
-    "cr_pending_clips": 48,
+    "cr_pending_clips": 49,
     "cr_approved_clips": 0,
     "cr_rejected_clips": 8,
     "tier1_pct": 15.8,
@@ -24,7 +24,7 @@
   "ticker_items": [
     "TJR $100K POOL · ACTIVE",
     "BOXABL $117,244 REMAINING · $1.00 / 1K CPM",
-    "CONTENT REWARDS: 48 PENDING · 0 REJECTED",
+    "CONTENT REWARDS: 49 PENDING · 0 REJECTED",
     "US-AWAKE SLOTS LOCKED: 23:30 / 02:30 / 04:30 / 06:30 IST",
     "$EMPIRE-12S ▲ +340% VELOCITY",
     "#MOTIVATION ▼ DELISTED (NON-T1 LEAK PLUGGED)",
@@ -58,14 +58,9 @@
   ],
   "rolling_daily_views": [
     {
-      "date": "Dec 15",
-      "iso": "2026-12-15",
-      "views": 168
-    },
-    {
       "date": "Dec 16",
       "iso": "2026-12-16",
-      "views": 496
+      "views": 504
     },
     {
       "date": "Dec 17",
@@ -95,17 +90,17 @@
     {
       "date": "Dec 22",
       "iso": "2026-12-22",
-      "views": 116
+      "views": 114
     },
     {
       "date": "Dec 23",
       "iso": "2026-12-23",
-      "views": 50
+      "views": 52
     },
     {
       "date": "Dec 24",
       "iso": "2026-12-24",
-      "views": 6
+      "views": 7
     },
     {
       "date": "Dec 25",
@@ -126,6 +121,11 @@
       "date": "Dec 28",
       "iso": "2026-12-28",
       "views": 0
+    },
+    {
+      "date": "Dec 29",
+      "iso": "2026-12-29",
+      "views": 179
     }
   ],
   "channels": [
@@ -144,7 +144,7 @@
           "title": "Candlelight & Champagne at Tre Dita Chicago 🥂 @craftmedia_studio @iamrobertmcgee #ad",
           "duration": "0:15",
           "date": "24 Dec 2026",
-          "views": 4,
+          "views": 5,
           "url": "https://youtube.com/shorts/XCHRIzl4Sbs",
           "status": "LIVE"
         },
